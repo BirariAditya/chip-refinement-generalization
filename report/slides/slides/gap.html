@@ -1,6 +1,6 @@
 <section id="gap" class="statement">
 <p class="eyebrow">Why timing is missed</p>
 <h2 style="width:1600px;">MaskRegulate’s wire mask sees 576 of superblue4’s 802,513 nets, and none of its 6,623 IO pins.</h2>
-<p style="font-size:32px; width:1500px;">Its wire term counts only nets joining two of the 512 placed macros. The paths that set WNS run from IO pins to registers, so the policy never sees them.</p>
+<p style="font-size:32px; width:1500px;">Its wire term counts only nets joining two of the 512 placed macros. In three of four unmasked superblue4 routes, the worst path starts at an IO port, which the policy never sees.</p>
 <aside>196 of the 512 “macros” are large standard cells (NOR4 and NAND4 of size Z80). port_info is empty in MaskRegulate’s problem instance, so no port enters its wire mask. This is the gap the timing and congestion masks are meant to close, without retraining.</aside>
 </section>
