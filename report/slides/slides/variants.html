@@ -1,0 +1,19 @@
+<section id="variants" class="alt">
+<div class="head">
+<p class="eyebrow">E2 · E3 · E4 · superblue4, first run of each</p>
+<h2>Mask weights change the routed result in different directions</h2>
+</div>
+<table style="font-size:25px;">
+<tr><th style="width:24%;">Variant</th><th style="text-align:right;">λt</th><th style="text-align:right;">λc</th><th style="text-align:right;">Routed WL</th><th style="text-align:right;">Signal overflow</th><th style="text-align:right;">GR WNS (ns)</th><th style="text-align:right;">GR TNS (µs)</th></tr>
+<tr class="base"><td>ctrl (no masks)</td><td style="text-align:right;">0</td><td style="text-align:right;">0</td><td style="text-align:right;">105.1 m</td><td style="text-align:right;">3.28 M</td><td style="text-align:right;">−53.8</td><td style="text-align:right;">−78.4</td></tr>
+<tr><td>unmasked range, 4 runs</td><td style="text-align:right;">0</td><td style="text-align:right;">0</td><td style="text-align:right;">−0.8 to +1.7%</td><td style="text-align:right;">−3.2 to 0%</td><td style="text-align:right;">−5.1 to +22.9</td><td style="text-align:right;">0 to +13.4</td></tr>
+<tr><td>t05, sta</td><td style="text-align:right;">0.5</td><td style="text-align:right;">0</td><td style="text-align:right;">−2.4%</td><td style="text-align:right;">−7.3%</td><td style="text-align:right;">−19.4</td><td style="text-align:right;">−1.0</td></tr>
+<tr><td>tu05, unweighted</td><td style="text-align:right;">0.5</td><td style="text-align:right;">0</td><td style="text-align:right;">+0.2%</td><td style="text-align:right;">−6.9%</td><td style="text-align:right;">−1.6</td><td style="text-align:right;">+6.8</td></tr>
+<tr class="hi"><td>t2, sta (selected)</td><td style="text-align:right;">2</td><td style="text-align:right;">0</td><td style="text-align:right;">−2.3%</td><td style="text-align:right;">−27.1%</td><td style="text-align:right;">+11.7</td><td style="text-align:right;">+1.3</td></tr>
+<tr><td>c05</td><td style="text-align:right;">0</td><td style="text-align:right;">0.5</td><td style="text-align:right;">−2.1%</td><td style="text-align:right;">−7.5%</td><td style="text-align:right;">+16.0</td><td style="text-align:right;">+8.5</td></tr>
+<tr><td>c2</td><td style="text-align:right;">0</td><td style="text-align:right;">2</td><td style="text-align:right;">+6.7%</td><td style="text-align:right;">+27.0%</td><td style="text-align:right;">+2.1</td><td style="text-align:right;">+16.1</td></tr>
+<tr><td>t05c05</td><td style="text-align:right;">0.5</td><td style="text-align:right;">0.5</td><td style="text-align:right;">+4.4%</td><td style="text-align:right;">+9.4%</td><td style="text-align:right;">−22.9</td><td style="text-align:right;">−10.8</td></tr>
+</table>
+<p class="note">Changes against ctrl. Slack changes are signed: positive is better. Four routed unmasked runs set the noise range. Only WL and overflow changes clear it; no slack gain does, apart from c2’s TNS by 2.7 µs.</p>
+<aside>Ten-iteration protocol throughout. GP HPWL: t2 −4.9%, t05 −2.8%, c05 −2.4%, c2 +6.3%; four unmasked runs span 4.012 to 4.084 ×1e8. Regularity moves by at most 1.6%. DREAMPlace on CPU is not bit-reproducible: its start varied from 6.40 to 7.06 ×1e8 in all runs but one. The unmasked WNS spread is 28 ns.</aside>
+</section>

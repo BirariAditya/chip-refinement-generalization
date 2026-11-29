@@ -1,0 +1,13 @@
+<section id="question">
+<div class="head">
+<p class="eyebrow">The question</p>
+<h2>Can a wirelength-trained regulator also serve timing and congestion?</h2>
+</div>
+<div class="row">
+<div class="card rise" style="--i:0;"><p class="tag">E1</p><h3>Reproduce</h3><p class="body">Official MaskRegulate code and released policy on superblue1/3/4/5, against the paper’s Table 1</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">E2 · E3 · E4</p><h3>Add masks</h3><p class="body">Timing and congestion masks at inference time, routed and timed on superblue4</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">E7</p><h3>Unseen chips</h3><p class="body">Frozen policy and frozen mask weights on superblue7/10/16/18</p></div>
+</div>
+<p class="small">Out of scope in the three-day window: retraining the policy, and E5 and E6 on physical inputs. The synthetic E5 and E6 results are in the evaluation report.</p>
+<aside>Four objectives: wirelength, regularity, timing, congestion. MaskRegulate optimises the first two. We test whether masks built from the full netlist can add the other two without retraining.</aside>
+</section>

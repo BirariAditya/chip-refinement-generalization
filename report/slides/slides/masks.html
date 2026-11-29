@@ -1,0 +1,13 @@
+<section id="masks">
+<div class="head">
+<p class="eyebrow">Method · no retraining</p>
+<h2>Two masks join the actor’s action filter at inference time</h2>
+</div>
+<div class="card" style="flex:0; background:#14213D;"><p style="font-size:30px; color:#F7F6F2;">0.7 · wire + 0.3 · regular + 10 · position + <span style="color:#F2A65A;"><b>λt · T + λc · C</b></span></p><p class="small" style="color:#C9D3E3;">The actor picks the best-scored grid cell among those within 1 of the minimum. With λt = λc = 0 the code path is unchanged.</p></div>
+<div class="row">
+<div class="card"><p class="tag">T · TimingMask</p><p class="body">For each macro pin, distance from the pin (macro at the candidate cell) to the bounding box of its net’s other pins, including IO ports.</p><p class="body"><b>sta:</b> weight min(1, slack / WNS), negative-slack pins only. <b>unweighted:</b> weight 1, no STA.</p></div>
+<div class="card"><p class="tag">C · CongestionMask</p><p class="body">RUDY demand of all signal nets inside the macro footprint, above the capacity left over a macro.</p><p class="body">Capacity from LEF pitches: 10.5 µm/µm² total, 3.5 over a macro (only metal5–6 outside block OBS).</p></div>
+</div>
+<p class="note">Both come from the full netlist of the DREAMPlace start, dumped by OpenROAD after placement STA. Each is scaled to [0, 1] per macro.</p>
+<aside>Guidance extraction takes 4 to 10 minutes per chip. On superblue4: 365 macros get a non-zero sta timing mask, 383 unweighted. RUDY reads mean demand at 0.68 of capacity, while global routing measures 1.20 on the same placement, so the congestion estimate is optimistic.</aside>
+</section>

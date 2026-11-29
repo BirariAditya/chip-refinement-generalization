@@ -1,0 +1,17 @@
+<section id="milestone" class="alt">
+<div class="head">
+<p class="eyebrow">First milestone · superblue4</p>
+<h2>MaskRegulate wins on wirelength and congestion, not on timing</h2>
+</div>
+<table>
+<tr><th style="width:26%;">Placement</th><th style="text-align:right;">Routed WL</th><th style="text-align:right;">Signal overflow</th><th style="text-align:right;">GR WNS</th><th style="text-align:right;">GR TNS</th><th style="text-align:right;">Violating endpoints</th></tr>
+<tr><td>Contest (timing-optimised)</td><td style="text-align:right;">98.4 m</td><td style="text-align:right;">1.92 M</td><td style="text-align:right;">−9.65 ns</td><td style="text-align:right;">−11.4 µs</td><td style="text-align:right;">4,210</td></tr>
+<tr class="base"><td>DREAMPlace reference</td><td style="text-align:right;">174.8 m</td><td style="text-align:right;">15.35 M</td><td style="text-align:right;">−35.6 ns</td><td style="text-align:right;">−49.4 µs</td><td style="text-align:right;">9,652</td></tr>
+<tr class="hi"><td>MaskRegulate</td><td style="text-align:right;">105.2 m</td><td style="text-align:right;">3.20 M</td><td style="text-align:right;">−58.9 ns</td><td style="text-align:right;">−75.3 µs</td><td style="text-align:right;">8,345</td></tr>
+</table>
+<div class="row">
+<div class="card"><p class="tag">Wirelength and congestion</p><p class="body">Against its own DREAMPlace start: routed WL −40%, signal-layer overflow −79%. The routed ratio (0.60) matches the HPWL ratio (0.61).</p></div>
+<div class="card"><p class="tag">Timing</p><p class="body">WNS and TNS after global routing are worse than the start’s. The worst paths run between IO ports and registers.</p></div>
+</div>
+<aside>All three placements finished placement, global routing and setup timing, each marked complete. Settings: 10 congestion iterations, layer adjustment 0.5, Late corner, ideal clocks, no buffering. The contest placement is the timing-optimised start whose cells were never moved, so it is a reference point, not a competitor.</aside>
+</section>

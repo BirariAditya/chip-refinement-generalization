@@ -1,0 +1,44 @@
+{
+  "report": "C:\\Users\\adity\\Downloads\\RL_midsem_report.pdf",
+  "report_sha256": "134b4a11924dc44cb28c03b602606804a2b1ac91eef862e9fc37a7e6e53b9518",
+  "industrial_experiments_complete": false,
+  "experiments": {
+    "E1": {
+      "industrial_status": "blocked",
+      "completed": "Official checkpoint and same-start greedy component pass on superblue18",
+      "remaining": "Compiled DREAMPlace, official starts and global HPWL/regularity on sb1/3/4/5; within-5% comparison"
+    },
+    "E2": {
+      "industrial_status": "blocked",
+      "completed": "Path-delay and critical-net variants implemented and trained on synthetic netlists",
+      "remaining": "STA path extraction/refresh, technology-calibrated delay, routed WNS/TNS/NVP"
+    },
+    "E3": {
+      "industrial_status": "blocked",
+      "completed": "Full RUDY demand plus macro-blocked capacity mask/reward and synthetic PPO ablation",
+      "remaining": "Integration with full native regulator, real routing capacity and overflow comparison"
+    },
+    "E4": {
+      "industrial_status": "blocked",
+      "completed": "Four-objective synthetic weights sweep and per-objective results",
+      "remaining": "Physical timing/congestion trade-offs under routed evaluation"
+    },
+    "E5": {
+      "industrial_status": "blocked",
+      "completed": "35 specialists, FiLM-conditioned PPO and terminal Chebyshev PPO; matched aggregate training transitions; exact 4D hypervolume",
+      "remaining": "Converged industrial-scale training with native ResNet and routing metrics"
+    },
+    "E6": {
+      "industrial_status": "not_executed",
+      "completed": "Verified official diffusion code/checkpoint documentation",
+      "remaining": "Obtain checkpoint, compatible runtime, circuit identity/coordinate adapter and legalization; compare real DREAMPlace/diffusion/random starts"
+    },
+    "E7": {
+      "industrial_status": "blocked",
+      "completed": "Frozen synthetic policies evaluated on four held-out netlists; released policy component rerun on sb18",
+      "remaining": "Train extensions on sb1/3/4/5 and evaluate all sb7/10/16/18 through the full flow"
+    }
+  },
+  "user_environment": "User confirmed no separate Linux/NVIDIA or configured EDA environment",
+  "validation": "8 unit tests passed; saved-run count, finite metrics, disjoint split, 35 candidates/set and parameter-update checks passed"
+}

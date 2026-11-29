@@ -1,0 +1,18 @@
+<section id="followup" class="alt">
+<div class="head">
+<p class="eyebrow">Follow-up · after selection</p>
+<h2>Repeats: one gain survives, and nothing on timing</h2>
+</div>
+<table style="font-size:25px;">
+<tr><th style="width:22%;">superblue4</th><th style="text-align:right;">Runs</th><th style="text-align:right;">Routed WL (m)</th><th style="text-align:right;">Overflow (M)</th><th style="text-align:right;">GR WNS (ns)</th><th style="text-align:right;">GR TNS (µs)</th></tr>
+<tr class="base"><td>unmasked</td><td style="text-align:right;">4</td><td style="text-align:right;">104.3–106.9</td><td style="text-align:right;">3.17–3.28</td><td style="text-align:right;">−58.9 to −30.9</td><td style="text-align:right;">−78.4 to −65.0</td></tr>
+<tr class="hi"><td>t2 (λt = 2)</td><td style="text-align:right;">2</td><td style="text-align:right;"><b>102.7, 103.5</b></td><td style="text-align:right;"><b>2.39, 3.03</b></td><td style="text-align:right;">−42.1, −42.3</td><td style="text-align:right;">−77.2, −67.3</td></tr>
+<tr><td>c05 (λc = 0.5)</td><td style="text-align:right;">2</td><td style="text-align:right;">102.9, 107.6</td><td style="text-align:right;">3.03, 3.69</td><td style="text-align:right;">−37.8, −36.2</td><td style="text-align:right;">−69.9, −63.2</td></tr>
+<tr><td>c025 / c1 / c2</td><td style="text-align:right;">1 each</td><td style="text-align:right;">106.9 / 105.0 / 112.2</td><td style="text-align:right;">3.25 / 3.05 / 4.16</td><td style="text-align:right;">−41.0 / −43.1 / −51.7</td><td style="text-align:right;">−72.7 / −73.7 / −62.3</td></tr>
+</table>
+<div class="row">
+<div class="card"><p class="tag">t2 holds</p><p class="body">Both runs below every unmasked run on WL and overflow: means −2.2% and −16%. The first run’s −27% was the luckier draw.</p></div>
+<div class="card"><p class="tag">c05 reverses</p><p class="body">The repeat has worse WL and overflow than any unmasked run. It transfers no better than t2: WL +2.1% and +0.5% on superblue16 and 18; on superblue10, WL +3.2% and overflow +21%, TNS worse on all three.</p></div>
+</div>
+<aside>These runs came after t2 was selected and its test-chip results were known, so they do not change the selection. The lesson for method: with 28 ns of WNS noise between identical unmasked runs, a selection rule needs several runs per candidate. Bold = outside the unmasked range in the better direction.</aside>
+</section>

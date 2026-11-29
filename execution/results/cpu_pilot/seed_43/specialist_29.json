@@ -1,0 +1,31 @@
+{
+  "seed": 43,
+  "episodes": 16,
+  "transitions": 96,
+  "seconds": 0.6057796999999709,
+  "parameter_l1_change": 3.1238023322075605,
+  "timing_mode": "path",
+  "chebyshev": false,
+  "fixed_preference": [
+    0.5,
+    0.25,
+    0.25,
+    0.0
+  ],
+  "updates": [
+    {
+      "episode": 8,
+      "loss": 0.46263551712036133,
+      "value_loss": 1.0179916620254517,
+      "entropy": 4.331623554229736,
+      "approx_kl": 0.00029528141021728516
+    },
+    {
+      "episode": 16,
+      "loss": 0.01067768782377243,
+      "value_loss": 0.1114148497581482,
+      "entropy": 4.33422327041626,
+      "approx_kl": -0.0015244384994730353
+    }
+  ]
+}

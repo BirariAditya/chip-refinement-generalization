@@ -1,0 +1,289 @@
+{
+  "label": "synthetic CPU pilot, not industrial E1-E7 completion",
+  "training_designs": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "held_out_designs": [
+    301,
+    302,
+    303,
+    304
+  ],
+  "test_start_seeds": [
+    8001,
+    8002
+  ],
+  "test_initializers": [
+    "uniform"
+  ],
+  "objectives": [
+    "hpwl",
+    "regularity",
+    "timing_proxy",
+    "overflow_proxy"
+  ],
+  "preferences": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25,
+      0.75
+    ],
+    [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.75,
+      0.25
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.0,
+      0.75
+    ],
+    [
+      0.0,
+      0.25,
+      0.25,
+      0.5
+    ],
+    [
+      0.0,
+      0.25,
+      0.5,
+      0.25
+    ],
+    [
+      0.0,
+      0.25,
+      0.75,
+      0.0
+    ],
+    [
+      0.0,
+      0.5,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.5,
+      0.5,
+      0.0
+    ],
+    [
+      0.0,
+      0.75,
+      0.0,
+      0.25
+    ],
+    [
+      0.0,
+      0.75,
+      0.25,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.0,
+      0.0,
+      0.75
+    ],
+    [
+      0.25,
+      0.0,
+      0.25,
+      0.5
+    ],
+    [
+      0.25,
+      0.0,
+      0.5,
+      0.25
+    ],
+    [
+      0.25,
+      0.0,
+      0.75,
+      0.0
+    ],
+    [
+      0.25,
+      0.25,
+      0.0,
+      0.5
+    ],
+    [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.25,
+      0.5,
+      0.0
+    ],
+    [
+      0.25,
+      0.5,
+      0.0,
+      0.25
+    ],
+    [
+      0.25,
+      0.5,
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.75,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.0,
+      0.5
+    ],
+    [
+      0.5,
+      0.0,
+      0.25,
+      0.25
+    ],
+    [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.25,
+      0.0,
+      0.25
+    ],
+    [
+      0.5,
+      0.25,
+      0.25,
+      0.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    [
+      0.75,
+      0.0,
+      0.0,
+      0.25
+    ],
+    [
+      0.75,
+      0.0,
+      0.25,
+      0.0
+    ],
+    [
+      0.75,
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "specialist_episodes_each": 16,
+  "conditioned_episodes": 560,
+  "ablation_episodes": 64,
+  "gamma": 1,
+  "gae_lambda": 0.95,
+  "ppo_clip": 0.2,
+  "ppo_epochs": 4,
+  "batch_episodes": 8,
+  "learning_rate": 0.0003,
+  "hypervolume_reference": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "normalization_floor": [
+    1,
+    1,
+    0.1,
+    0.1
+  ],
+  "checkpoint_selection": "last fixed-budget checkpoint; no test-based selection",
+  "budget_match": "35-specialist union and each conditioned model have equal total training transitions",
+  "missing_metrics": {
+    "WNS": null,
+    "TNS": null,
+    "violating_paths": null,
+    "routed_wirelength": null,
+    "routing_overflow": null
+  },
+  "source_sha256": {
+    "objectives.py": "b1ff60b24beb4acc2aeebe1c8617e5f3f6cd69cf9574af51f8a1240679aa2c09",
+    "ppo.py": "e6ef3c9e2ce900f538a0234e0108d014eb5649e3c9f6e965029e3dfa08545c1a",
+    "run_experiments.py": "2af7f2c804bfa30a5a04deabf06e2e9b7b7e23795e0856860787e3abca55a9e7",
+    "test_execution.py": "401c1f26ff51658a1ca752d582ab57dcffebb3735aaf14ba82a144c44c93a4fb"
+  },
+  "python": "3.8.20",
+  "torch": "1.7.1+cpu",
+  "numpy": "1.21.2",
+  "platform": "Windows-10-10.0.26200-SP0"
+}

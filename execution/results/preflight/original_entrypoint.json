@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\.venv\\Scripts\\python.exe",
+    "main.py",
+    "--name=report_execution_preflight",
+    "--use_cuda=False",
+    "--benchmark_train=[]",
+    "--benchmark_eval=[superblue18]",
+    "--check_point_path=../policy/pretrained_model.pkl",
+    "--eval_policy=True",
+    "--seed=3"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\nTraceback (most recent call last):\n  File \"main.py\", line 26, in <module>\n    from place_db import PlaceDB\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\place_db.py\", line 5, in <module>\n    from problem_instance import ProblemInstance\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\problem_instance.py\", line 7, in <module>\n    from place_env.dmp_caller import DMPcaller\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\place_env\\dmp_caller.py\", line 3, in <module>\n    import DREAMPlace.dreamplace.Placer as Placer\nModuleNotFoundError: No module named 'DREAMPlace'\n"
+}

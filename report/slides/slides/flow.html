@@ -1,0 +1,24 @@
+<section id="flow" class="alt">
+<div class="head">
+<p class="eyebrow">The physical flow</p>
+<h2>Every placement goes through one fixed route-and-time protocol</h2>
+</div>
+<div class="row" style="gap:16px;">
+<div class="flowbox"><p class="t">Contest inputs</p><p class="d">ICCAD 2015 LEF, DEF, Verilog, Liberty, SDC</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="flowbox"><p class="t">DREAMPlace start</p><p class="d">Bundled DREAMPlace, global placement</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="flowbox new"><p class="t">MaskRegulate + masks</p><p class="d">Released policy; our timing and congestion masks</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="flowbox"><p class="t">Global route</p><p class="d">OpenROAD FastRoute, 10 iterations, metal2–6</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="flowbox"><p class="t">Setup timing</p><p class="d">OpenSTA, Late corner, ideal clocks, GR parasitics</p></div>
+</div>
+<div class="row">
+<div class="grow"><h3 style="font-size:32px;">Input fixes, applied to every placement</h3>
+<ul class="plain small" style="margin-top:12px;"><li>Cut layers and vias added (the LEFs have none)</li><li>3,294 DEF-only blockage macros added to the netlist</li><li>MaskRegulate’s cropped die put back to the contest floorplan</li></ul></div>
+<div class="grow"><h3 style="font-size:32px;">What “routed” means here</h3>
+<ul class="plain small" style="margin-top:12px;"><li>Global-route wirelength and overflow; detailed routing is impossible with these inputs</li><li>Wire RC from the ICCAD model: 2.535 Ω/µm, 0.16 fF/µm</li><li>Academic-flow numbers, not signoff</li></ul></div>
+</div>
+<aside>OpenROAD bfd0102d7 from litex-hub; the default build segfaults on these netlists. Each superblue4 global route at 10 iterations takes 2.4–5.3 hours single-threaded. The 50-iteration default crashed after 22 hours, so all comparisons use the 10-iteration protocol.</aside>
+</section>

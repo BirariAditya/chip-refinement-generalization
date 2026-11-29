@@ -1,0 +1,38 @@
+{
+  "cuda_available": false,
+  "torch": "1.7.1+cpu",
+  "python": "3.8.20 (default, Oct  2 2024, 15:21:04) [MSC v.1929 64 bit (AMD64)]",
+  "executables_on_path": {
+    "docker": null,
+    "openroad": null,
+    "sta": null,
+    "innovus": null,
+    "nvidia-smi": null
+  },
+  "official_source": "C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator",
+  "checkpoint_sha256": "417db848622828487d81521bf6ef0b60b096f46511714e6ab0ca069620c9c9cc",
+  "upstream_entrypoint": {
+    "command": [
+      "C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\.venv\\Scripts\\python.exe",
+      "main.py",
+      "--name=report_execution_preflight",
+      "--use_cuda=False",
+      "--benchmark_train=[]",
+      "--benchmark_eval=[superblue18]",
+      "--check_point_path=../policy/pretrained_model.pkl",
+      "--eval_policy=True",
+      "--seed=3"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\nTraceback (most recent call last):\n  File \"main.py\", line 26, in <module>\n    from place_db import PlaceDB\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\place_db.py\", line 5, in <module>\n    from problem_instance import ProblemInstance\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\problem_instance.py\", line 7, in <module>\n    from place_env.dmp_caller import DMPcaller\n  File \"C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator\\src\\place_env\\dmp_caller.py\", line 3, in <module>\n    import DREAMPlace.dreamplace.Placer as Placer\nModuleNotFoundError: No module named 'DREAMPlace'\n"
+  },
+  "diffusion_checkpoint_available": false,
+  "industrial_metrics": {
+    "WNS": null,
+    "TNS": null,
+    "routing_overflow": null,
+    "routed_wirelength": null
+  },
+  "interpretation": "Absent PATH executables are not evidence no off-PATH installation exists; user reports no configured EDA host."
+}

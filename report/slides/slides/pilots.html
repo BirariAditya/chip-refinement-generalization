@@ -1,0 +1,20 @@
+<section id="pilots">
+<div class="head">
+<p class="eyebrow">Training-chip pilots · after macro placement</p>
+<h2>Cheap timing levers move TNS by under 2%</h2>
+</div>
+<table style="font-size:24px;">
+<tr><th style="width:24%;">Start</th><th style="text-align:right;">WNS spread, same macros</th><th style="text-align:right;">TNS before (µs)</th><th style="text-align:right;">Inverter moves: geometric</th><th style="text-align:right;">Elmore</th></tr>
+<tr><td>superblue1</td><td style="text-align:right;">2.9 ns</td><td style="text-align:right;">−92.9</td><td style="text-align:right;">+1.2%</td><td style="text-align:right;">+0.4%</td></tr>
+<tr><td>superblue3</td><td style="text-align:right;">1.8 ns</td><td style="text-align:right;">−70.0</td><td style="text-align:right;">−0.4%</td><td style="text-align:right;">+0.2%</td></tr>
+<tr><td>superblue4 (E1)</td><td style="text-align:right;">1.0 ns</td><td style="text-align:right;">−82.8</td><td style="text-align:right;">−0.9%</td><td style="text-align:right;">−0.5%</td></tr>
+<tr><td>superblue4 (t2)</td><td style="text-align:right;">–</td><td style="text-align:right;">−68.0</td><td style="text-align:right;">+1.8%</td><td style="text-align:right;">+1.2%</td></tr>
+<tr class="hi"><td>superblue5</td><td style="text-align:right;">14.1 ns</td><td style="text-align:right;">−69.7</td><td style="text-align:right;">+0.3%</td><td style="text-align:right;">+0.7%</td></tr>
+</table>
+<div class="row">
+<div class="card"><p class="tag">Pick among 3 cell placements</p><p class="body">Same macros, up to 14 ns WNS apart. Picking by timing: TNS ±0.06 µs; superblue5 WNS +9.8 ns.</p></div>
+<div class="card"><p class="tag">Move critical inverters</p><p class="body">123–393 moves per start, no overlaps. TNS −0.9% to +1.8%; WNS within 3 ns.</p></div>
+<div class="card"><p class="tag">Third t2 run</p><p class="body">Fixed start: WL 102.8 m, overflow 3.12 M, again below every unmasked run. Timing inside noise.</p></div>
+</div>
+<aside>Placement-stage STA is deterministic here: two repeated runs on one placement matched exactly. The gap to the contest placement is about 64 µs of TNS, so recovering timing needs timing-driven cell placement or buffering. The per-macro peak-criticality mask arm gave the lowest WL (101.7 m) but the worst timing: WNS −65.2 ns, TNS −83.3 µs, outside the unmasked range. Percentages are relative TNS improvement.</aside>
+</section>

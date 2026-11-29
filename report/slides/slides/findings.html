@@ -1,0 +1,13 @@
+<section id="findings">
+<div class="head">
+<p class="eyebrow">What the masks did</p>
+<h2>The timing mask cuts wirelength and congestion, not timing</h2>
+</div>
+<div class="row">
+<div class="card rise" style="--i:0;"><p class="tag">E2 · Timing</p><h3>Fuller wirelength, no timing gain</h3><p class="body">At λt = 2, both runs beat every unmasked run on WL and overflow (means −2.2% and −16%). Slack stays inside noise. STA weighting is no better than the unweighted mask.</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">E3 · Congestion</p><h3>Mild is noise, strong hurts</h3><p class="body">λc = 0.5 won on every metric once, then reversed on a repeat. At λc = 2, overflow +27%: RUDY reads demand at about half of what routing measures.</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">E4 · Both</p><h3>They conflict</h3><p class="body">t05c05 is worse than either mask alone on all four routed metrics. Together they crowd out the wire and regularity terms.</p></div>
+</div>
+<p class="small"><b>E7 setting, by a rule fixed before any test-chip result:</b> lowest mean change in routed WL, overflow and TNS. Scores: t2 −10.3%, c05 −6.8%, t05 −2.8% (other unmasked runs −2.1% to −5.4%). <b>t2 selected.</b></p>
+<aside>The likely mechanism for E2: the timing mask covers every net on a macro pin, including IO ports, which MaskRegulate’s 576-net wire mask leaves out. It acts mainly as a fuller wirelength term. Moving macros without buffering cannot fix the IO-to-register paths that set WNS.</aside>
+</section>

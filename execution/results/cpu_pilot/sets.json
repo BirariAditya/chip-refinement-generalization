@@ -1,0 +1,882 @@
+[
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 5.133375705228963
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 3.8085103181541564
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 10,
+    "outside_reference": 0,
+    "hypervolume": 4.70717521630439
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 1,
+    "hypervolume": 4.244480843163352
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 2,
+    "hypervolume": 3.1397603155257157
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 3.6796830618294316
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 1,
+    "hypervolume": 3.5475835254526054
+  },
+  {
+    "model": "conditioned",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 2,
+    "hypervolume": 4.032603606921232
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 0,
+    "hypervolume": 4.037463882026474
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 2,
+    "outside_reference": 1,
+    "hypervolume": 2.580519806976081
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 3.757135142590429
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 10,
+    "hypervolume": 1.2090437460266923
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 21,
+    "hypervolume": 3.5223097271871024
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 2,
+    "hypervolume": 2.834677118053432
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 1,
+    "hypervolume": 2.7123794441639704
+  },
+  {
+    "model": "chebyshev",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 1.9299952603494046
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 9,
+    "hypervolume": 4.375862732739572
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 0,
+    "hypervolume": 4.522294622508685
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 9,
+    "hypervolume": 4.442777882049162
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 1,
+    "hypervolume": 3.6736728600998294
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 2,
+    "outside_reference": 35,
+    "hypervolume": 0.0
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 29,
+    "hypervolume": 3.797823906879867
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 33,
+    "hypervolume": 2.8784149778298715
+  },
+  {
+    "model": "specialists",
+    "seed": 17,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 2,
+    "outside_reference": 7,
+    "hypervolume": 4.485118962476342
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 0,
+    "hypervolume": 4.132013822923181
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 1,
+    "hypervolume": 3.159047947527694
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 1,
+    "hypervolume": 3.9538192286548273
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 5,
+    "hypervolume": 2.8078779340944306
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 2,
+    "hypervolume": 3.215045299784565
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 2.8504114653924555
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 3.583662285320414
+  },
+  {
+    "model": "conditioned",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 10,
+    "outside_reference": 0,
+    "hypervolume": 2.7757963938909214
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 18,
+    "hypervolume": 4.224917143831563
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 3.4357441399093402
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 21,
+    "hypervolume": 4.356279672380755
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 4,
+    "hypervolume": 2.4599396243157727
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 32,
+    "hypervolume": 1.2448522794341916
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 29,
+    "hypervolume": 2.5301287662933696
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 9,
+    "outside_reference": 25,
+    "hypervolume": 3.2284656076750515
+  },
+  {
+    "model": "chebyshev",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 10,
+    "hypervolume": 3.0434878391540137
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 30,
+    "hypervolume": 3.319603899836149
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 2.60245279863509
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 31,
+    "hypervolume": 3.608985231108898
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 0,
+    "hypervolume": 2.7932460685108236
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 31,
+    "hypervolume": 2.2732773464270943
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 33,
+    "hypervolume": 0.8665369012042148
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 35,
+    "hypervolume": 0.0
+  },
+  {
+    "model": "specialists",
+    "seed": 29,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 23,
+    "hypervolume": 2.836357811318221
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 0,
+    "hypervolume": 4.582086729436853
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 0,
+    "hypervolume": 3.4178792594921505
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 4.712569040432788
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 9,
+    "outside_reference": 5,
+    "hypervolume": 2.639724089775027
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 1,
+    "hypervolume": 2.7706101913058934
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 10,
+    "outside_reference": 1,
+    "hypervolume": 2.3307251817625105
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 1,
+    "hypervolume": 2.8695071178179457
+  },
+  {
+    "model": "conditioned",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 12,
+    "outside_reference": 0,
+    "hypervolume": 3.067476985081223
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 0,
+    "hypervolume": 4.565923227744013
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 0,
+    "hypervolume": 3.2169506939364263
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 3.6198215928982944
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 7,
+    "outside_reference": 6,
+    "hypervolume": 3.329232155881679
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 2,
+    "hypervolume": 2.92856652863495
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 4,
+    "outside_reference": 1,
+    "hypervolume": 2.3936963706637964
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 1,
+    "hypervolume": 2.873606266161486
+  },
+  {
+    "model": "chebyshev",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 0,
+    "hypervolume": 4.416475044168019
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 21,
+    "hypervolume": 4.558149489751504
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 5,
+    "outside_reference": 0,
+    "hypervolume": 2.987378197585482
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 20,
+    "hypervolume": 5.120033951765725
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 6,
+    "outside_reference": 0,
+    "hypervolume": 3.1527638553022377
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 9,
+    "outside_reference": 32,
+    "hypervolume": 2.1174037517750754
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 10,
+    "outside_reference": 21,
+    "hypervolume": 2.4600189532159273
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 14,
+    "outside_reference": 27,
+    "hypervolume": 3.2977943866460646
+  },
+  {
+    "model": "specialists",
+    "seed": 43,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 8,
+    "outside_reference": 20,
+    "hypervolume": 3.0841351271139046
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 2.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "identity",
+    "seed": null,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 1,
+    "outside_reference": 0,
+    "hypervolume": 1.0
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 301,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 13,
+    "outside_reference": 2,
+    "hypervolume": 7.16855104905413
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 301,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 16,
+    "outside_reference": 0,
+    "hypervolume": 7.2384584695519445
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 302,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 12,
+    "outside_reference": 1,
+    "hypervolume": 6.434610005268218
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 302,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 11,
+    "outside_reference": 11,
+    "hypervolume": 7.376764988018044
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 303,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 17,
+    "outside_reference": 4,
+    "hypervolume": 4.984230855127326
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 303,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 19,
+    "outside_reference": 2,
+    "hypervolume": 5.894557002534112
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 304,
+    "start_seed": 8001,
+    "candidates": 35,
+    "nondominated": 18,
+    "outside_reference": 4,
+    "hypervolume": 5.984589536895191
+  },
+  {
+    "model": "greedy",
+    "seed": null,
+    "design_seed": 304,
+    "start_seed": 8002,
+    "candidates": 35,
+    "nondominated": 18,
+    "outside_reference": 11,
+    "hypervolume": 6.076656278853645
+  }
+]

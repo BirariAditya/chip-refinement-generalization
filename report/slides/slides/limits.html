@@ -1,0 +1,13 @@
+<section id="limits" class="dark">
+<div class="head">
+<p class="eyebrow">Limits and next steps</p>
+<h2>What these results do and do not show</h2>
+</div>
+<div class="row">
+<div class="grow"><h3 style="font-size:36px;">Limits</h3>
+<ul class="plain" style="margin-top:16px; font-size:26px;"><li>Global route only; no detailed routing, buffering or CTS</li><li>One run for most variants, two for c05, three for t2; one zero-shot run per test chip</li><li>10-iteration protocol; the 50-iteration route crashed in this OpenROAD build</li><li>Mask weights chosen on one chip</li></ul></div>
+<div class="grow"><h3 style="font-size:36px;">Next steps</h3>
+<ul class="plain" style="margin-top:16px; font-size:26px;"><li>Several runs per candidate before selecting a setting</li><li>Calibrate the congestion mask against measured routing demand</li><li>Train with timing and congestion in the reward (E5 on physical inputs)</li><li>ChipDiffusion start with a legal macro adapter (E6)</li></ul></div>
+</div>
+<aside>The ChipDiffusion checkpoint itself is verified: strict load, parameter count matches, and trained weights beat random weights on three of three netlists. The Superblue macro adapter and legaliser are not built yet.</aside>
+</section>

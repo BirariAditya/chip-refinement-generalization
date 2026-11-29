@@ -1,0 +1,64 @@
+{
+  "identity": {
+    "mean_hypervolume": 1.125,
+    "std_across_four_design_means": 0.25,
+    "mean_nondominated": 1.0,
+    "outside_reference_count": 0
+  },
+  "greedy": {
+    "mean_hypervolume": 6.394802273162826,
+    "std_across_four_design_means": 0.8083800956606908,
+    "mean_nondominated": 15.5,
+    "outside_reference_count": 35
+  },
+  "specialists": {
+    "mean_hypervolume": 3.052254321449156,
+    "std_across_four_design_means": 0.8907469433156733,
+    "mean_nondominated": 6.75,
+    "outside_reference_count": 447
+  },
+  "conditioned": {
+    "mean_hypervolume": 3.5483927318863633,
+    "std_across_four_design_means": 0.4784827076155378,
+    "mean_nondominated": 7.083333333333333,
+    "outside_reference_count": 23
+  },
+  "chebyshev": {
+    "mean_hypervolume": 3.1021504616856794,
+    "std_across_four_design_means": 0.45185914857647747,
+    "mean_nondominated": 5.708333333333333,
+    "outside_reference_count": 184
+  },
+  "ablations_normalized_to_start": {
+    "base": {
+      "hpwl": 0.9905708250433607,
+      "regularity": 1.0598358150268317,
+      "timing_proxy": 3.7725874138437607,
+      "overflow_proxy": 0.9857611568980649
+    },
+    "timing": {
+      "hpwl": 1.117185923985027,
+      "regularity": 1.03671085681156,
+      "timing_proxy": 9.243759058049156,
+      "overflow_proxy": 1.087036652162672
+    },
+    "critical_net": {
+      "hpwl": 0.8179147492407145,
+      "regularity": 1.388928685072387,
+      "timing_proxy": 1.5280102213328484,
+      "overflow_proxy": 0.8270084880110274
+    },
+    "congestion": {
+      "hpwl": 0.9291083560983844,
+      "regularity": 1.2409190939601744,
+      "timing_proxy": 5.326101144820658,
+      "overflow_proxy": 0.921784518617966
+    }
+  },
+  "total_training_seconds": 226.83582430000007,
+  "total_training_episodes": 5808,
+  "trained_models": 123,
+  "evaluated_episodes": 3176,
+  "all_rectangles_legal": true,
+  "execution_seconds": 345.8491603
+}
