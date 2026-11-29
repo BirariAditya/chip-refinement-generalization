@@ -1,0 +1,120 @@
+{
+  "scope": "synthetic initializer sensitivity; HPWL warm start uses an extra greedy macro pass",
+  "design_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "start_seeds": [
+    9101,
+    9102
+  ],
+  "preference": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "source_sha256": "0ccf4f66f2c58b6f3cd5de85586ee68fc75debcba6ab05e5de9bdea44745da34",
+  "checkpoint_sha256": {
+    "17": "8bfaac5fc33888ceb5c3bde0b2488952f891a9e6b9cdcb6c24a43c709ce23a1d",
+    "29": "8e811e65ed22de33983b70bc8694aa9207da7572dabd577f0bfe24cd8c810024",
+    "43": "fae9f557aac3276782756780da8ecefa6e31cb30beef34bcced8a1bf36ed6158"
+  },
+  "checked_placements": 192,
+  "mean_raw_costs": {
+    "greedy": {
+      "uniform": {
+        "initial": {
+          "hpwl": 179.75,
+          "regularity": 18.4375,
+          "timing_proxy": 3.6445000000000003,
+          "overflow_proxy": 137.97316454760195
+        },
+        "objectives": {
+          "hpwl": 132.75,
+          "regularity": 11.9375,
+          "timing_proxy": 0.19900000000000015,
+          "overflow_proxy": 95.55046205492995
+        }
+      },
+      "edge_biased": {
+        "initial": {
+          "hpwl": 204.40625,
+          "regularity": 11.25,
+          "timing_proxy": 5.653249999999999,
+          "overflow_proxy": 148.52786063212244
+        },
+        "objectives": {
+          "hpwl": 140.8125,
+          "regularity": 7.25,
+          "timing_proxy": 0.3657500000000003,
+          "overflow_proxy": 101.57208657940998
+        }
+      },
+      "hpwl_warm_start": {
+        "initial": {
+          "hpwl": 95.4375,
+          "regularity": 31.25,
+          "timing_proxy": 0.06574999999999998,
+          "overflow_proxy": 82.51969941822884
+        },
+        "objectives": {
+          "hpwl": 95.6875,
+          "regularity": 23.5625,
+          "timing_proxy": 0.0,
+          "overflow_proxy": 72.09990181687935
+        }
+      }
+    },
+    "conditioned": {
+      "uniform": {
+        "initial": {
+          "hpwl": 179.75,
+          "regularity": 18.4375,
+          "timing_proxy": 3.6445000000000025,
+          "overflow_proxy": 137.97316454760195
+        },
+        "objectives": {
+          "hpwl": 118.875,
+          "regularity": 24.458333333333332,
+          "timing_proxy": 0.009416666666666693,
+          "overflow_proxy": 92.19397727739884
+        }
+      },
+      "edge_biased": {
+        "initial": {
+          "hpwl": 204.40625,
+          "regularity": 11.25,
+          "timing_proxy": 5.653249999999997,
+          "overflow_proxy": 148.52786063212247
+        },
+        "objectives": {
+          "hpwl": 122.64583333333333,
+          "regularity": 22.229166666666668,
+          "timing_proxy": 0.09433333333333338,
+          "overflow_proxy": 93.94313104211034
+        }
+      },
+      "hpwl_warm_start": {
+        "initial": {
+          "hpwl": 95.4375,
+          "regularity": 31.25,
+          "timing_proxy": 0.06574999999999998,
+          "overflow_proxy": 82.51969941822883
+        },
+        "objectives": {
+          "hpwl": 105.45833333333333,
+          "regularity": 26.145833333333332,
+          "timing_proxy": 0.0,
+          "overflow_proxy": 83.3540977676112
+        }
+      }
+    }
+  }
+}

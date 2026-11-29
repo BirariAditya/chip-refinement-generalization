@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "fe475473c86121bd09e031b6329f18e2d8b9d5ce",
+  "upstream_tracked_src_utils_config_match_git": true,
+  "checkpoint_sha256": "417db848622828487d81521bf6ef0b60b096f46511714e6ab0ca069620c9c9cc",
+  "verified_complete_passes": 8,
+  "verified_actions": 4096,
+  "archived_superblue18": true,
+  "scope": "selected-net pin HPWL and rectangle geometry"
+}

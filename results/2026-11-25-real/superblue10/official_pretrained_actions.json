@@ -1,0 +1,3074 @@
+[
+  {
+    "step": 0,
+    "action": 172,
+    "reward": -832.7802291299254,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 1,
+    "action": 0,
+    "reward": 17.518253658405232,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 2,
+    "action": 35168,
+    "reward": 0.0,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 3,
+    "action": 35340,
+    "reward": 6.8391445995611235,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 4,
+    "action": 1740,
+    "reward": 8.62349860664234,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 5,
+    "action": 31,
+    "reward": 8.61649546990481,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 6,
+    "action": 141,
+    "reward": -3.8547905924799064,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 7,
+    "action": 35199,
+    "reward": 0.175651916371616,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 8,
+    "action": 35309,
+    "reward": 5.471315679648899,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 9,
+    "action": 62,
+    "reward": -7.709581184959812,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 10,
+    "action": 110,
+    "reward": -1.960005923452833,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 11,
+    "action": 35230,
+    "reward": -7.533929268588196,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 12,
+    "action": 35278,
+    "reward": 3.1060648079589726,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 13,
+    "action": 10304,
+    "reward": -0.1947550517629065,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 14,
+    "action": 12044,
+    "reward": -4.0869320553035156,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 15,
+    "action": 28224,
+    "reward": 6.590448432304354,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 16,
+    "action": 28396,
+    "reward": 0.702607665486464,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 17,
+    "action": 10335,
+    "reward": 5.972165156634916,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 18,
+    "action": 10445,
+    "reward": 0.5269557491148469,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 19,
+    "action": 93,
+    "reward": 0.6191031353912735,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 20,
+    "action": 42877,
+    "reward": 10.979109058844093,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 21,
+    "action": 32511,
+    "reward": 5.139114982296922,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 22,
+    "action": 32639,
+    "reward": -2.11391742168253,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 23,
+    "action": 25536,
+    "reward": 1.5060944252231445,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 24,
+    "action": 25726,
+    "reward": 5.870466202662891,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 25,
+    "action": 2781,
+    "reward": -4.473073868149335,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 26,
+    "action": 198,
+    "reward": -1241.5158344664178,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 27,
+    "action": 193,
+    "reward": 48.551702319570225,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 28,
+    "action": 188,
+    "reward": -164.6728073127719,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 29,
+    "action": 183,
+    "reward": -1243.3473997388296,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 30,
+    "action": 41309,
+    "reward": -322.1236103445027,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 31,
+    "action": 30943,
+    "reward": -142.42414076277925,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 32,
+    "action": 178,
+    "reward": 502.1692384324389,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 33,
+    "action": 10366,
+    "reward": -353.1830831572003,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 34,
+    "action": 5481,
+    "reward": 158.47868768594927,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 35,
+    "action": 41321,
+    "reward": -59.9848413457008,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 36,
+    "action": 33975,
+    "reward": -351.79460696544203,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 37,
+    "action": 33868,
+    "reward": 8.034778745574213,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 38,
+    "action": 31300,
+    "reward": 7.440873170797358,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 39,
+    "action": 33876,
+    "reward": 8.093905574776832,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 40,
+    "action": 33967,
+    "reward": 7.991297909290371,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 41,
+    "action": 32524,
+    "reward": 5.751303832743214,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 42,
+    "action": 32631,
+    "reward": 7.873044250885131,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 43,
+    "action": 31172,
+    "reward": 9.20521533097289,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 44,
+    "action": 5469,
+    "reward": 4.853032403979471,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 45,
+    "action": 29599,
+    "reward": -72.70051695588374,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 46,
+    "action": 10440,
+    "reward": -122.27243844320896,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 47,
+    "action": 17279,
+    "reward": -2.445785597932176,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 48,
+    "action": 41538,
+    "reward": -118.51355528331607,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 49,
+    "action": 107,
+    "reward": 0.0,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 50,
+    "action": 44459,
+    "reward": -116.38980627616758,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 51,
+    "action": 43339,
+    "reward": 331.6981031488536,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 52,
+    "action": 1227,
+    "reward": 0.0,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 53,
+    "action": 34204,
+    "reward": -15.74620697082704,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 54,
+    "action": 2347,
+    "reward": -242.64974623389566,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 55,
+    "action": 31521,
+    "reward": 240.60197897174254,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 56,
+    "action": 3467,
+    "reward": 224.87246132927666,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 57,
+    "action": 24840,
+    "reward": -453.33300709468085,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 58,
+    "action": 40203,
+    "reward": -14.659008360145942,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 59,
+    "action": 40200,
+    "reward": 80.33666213432777,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 60,
+    "action": 27515,
+    "reward": -74.58744901118726,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 61,
+    "action": 5478,
+    "reward": -4.36731196402849,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 62,
+    "action": 7051,
+    "reward": 5.386658768729555,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 63,
+    "action": 30052,
+    "reward": 24.208066665769145,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 64,
+    "action": 30055,
+    "reward": 174.44433704446624,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 65,
+    "action": 30409,
+    "reward": 209.27589558568133,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 66,
+    "action": 4587,
+    "reward": -224.06007458165604,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 67,
+    "action": 31742,
+    "reward": -110.36197143280249,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 68,
+    "action": 31739,
+    "reward": 130.7213782797754,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 69,
+    "action": 27512,
+    "reward": 83.38656991693698,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 70,
+    "action": 26619,
+    "reward": 34.96525087168992,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 71,
+    "action": 17417,
+    "reward": 71.52128269678653,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 72,
+    "action": 10437,
+    "reward": 85.06321939661554,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 73,
+    "action": 11786,
+    "reward": -32.264911619391256,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 74,
+    "action": 27509,
+    "reward": 223.49748118630606,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 75,
+    "action": 24837,
+    "reward": 69.54305946338906,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 76,
+    "action": 27341,
+    "reward": -61.35330569055342,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 77,
+    "action": 10371,
+    "reward": -218.76179372921743,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 78,
+    "action": 27344,
+    "reward": 58.90718757151899,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 79,
+    "action": 30406,
+    "reward": 91.96027247883043,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 80,
+    "action": 40413,
+    "reward": 124.43435737267943,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 81,
+    "action": 33076,
+    "reward": 102.44608850177029,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 82,
+    "action": 42892,
+    "reward": 1.7521533097292585,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 83,
+    "action": 42890,
+    "reward": 3.244330313269867,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 84,
+    "action": 42439,
+    "reward": 2.893026480526631,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 85,
+    "action": 41991,
+    "reward": -9.795663763277306,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 86,
+    "action": 41543,
+    "reward": 0.05303240397946213,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 87,
+    "action": 40864,
+    "reward": -3.4426313592978146,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 88,
+    "action": 41090,
+    "reward": -1.7034867597366956,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 89,
+    "action": 41094,
+    "reward": -2.5626432062034947,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 90,
+    "action": 34780,
+    "reward": -5.936507316810495,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 91,
+    "action": 34861,
+    "reward": -1.5452094075200942,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 92,
+    "action": 41092,
+    "reward": -2.303486759736698,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 93,
+    "action": 33428,
+    "reward": -6.114796515932739,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 94,
+    "action": 39965,
+    "reward": 0.7756519163716192,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 95,
+    "action": 40416,
+    "reward": -9.97913867610831,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 96,
+    "action": 25088,
+    "reward": -0.8086724734453988,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 97,
+    "action": 32076,
+    "reward": -1.8121888504462955,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 98,
+    "action": 40642,
+    "reward": -7.277410104872057,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 99,
+    "action": 39756,
+    "reward": -3.0886902438039345,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 100,
+    "action": 34782,
+    "reward": -10.332171080087775,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 101,
+    "action": 34859,
+    "reward": 0.0469379787563284,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 102,
+    "action": 29962,
+    "reward": -6.8486961672567555,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 103,
+    "action": 40646,
+    "reward": -7.743510453548031,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 104,
+    "action": 30852,
+    "reward": -5.486961672567673,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 105,
+    "action": 26893,
+    "reward": 4.52001184690567,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 106,
+    "action": 33430,
+    "reward": -3.4973923345135365,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 107,
+    "action": 39967,
+    "reward": -1.3843836243454222,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 108,
+    "action": 25090,
+    "reward": -7.80172857123622,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 109,
+    "action": 27795,
+    "reward": -11.154760975215718,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 110,
+    "action": 34332,
+    "reward": -1.174802439385593,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 111,
+    "action": 34413,
+    "reward": -10.807822996459393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 112,
+    "action": 32078,
+    "reward": -6.254790592479902,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 113,
+    "action": 31074,
+    "reward": -10.479988153094325,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 114,
+    "action": 40644,
+    "reward": 0.7834749128310023,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 115,
+    "action": 32980,
+    "reward": -2.9086724734454186,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 116,
+    "action": 39517,
+    "reward": -1.636536934074674,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 117,
+    "action": 33522,
+    "reward": -2.5791090588441055,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 118,
+    "action": 24640,
+    "reward": -1.6373567937965017,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 119,
+    "action": 31628,
+    "reward": 0.7956637632772868,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 120,
+    "action": 39754,
+    "reward": -10.673923345135382,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 121,
+    "action": 34784,
+    "reward": -10.70521533097293,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 122,
+    "action": 34857,
+    "reward": -8.899120905749792,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 123,
+    "action": 29960,
+    "reward": -5.916495469904815,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 124,
+    "action": 40194,
+    "reward": -10.087840766817914,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 125,
+    "action": 26895,
+    "reward": -10.40867247344541,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 126,
+    "action": 33432,
+    "reward": -6.907822996459393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 127,
+    "action": 31295,
+    "reward": -4.33044250885152,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 128,
+    "action": 25092,
+    "reward": -2.7808672473445304,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 129,
+    "action": 39308,
+    "reward": -8.171315679648915,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 130,
+    "action": 27797,
+    "reward": -10.554760975215718,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 131,
+    "action": 34334,
+    "reward": -3.5504247384930223,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 132,
+    "action": 34411,
+    "reward": -3.3469379787563334,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 133,
+    "action": 29514,
+    "reward": -10.949545644242798,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 134,
+    "action": 32080,
+    "reward": -6.854790592479904,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 135,
+    "action": 32185,
+    "reward": -7.725227177878593,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 136,
+    "action": 20608,
+    "reward": -4.447787455742356,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 137,
+    "action": 40198,
+    "reward": -7.743510453548031,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 138,
+    "action": 30404,
+    "reward": -2.9939055747768517,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 139,
+    "action": 26445,
+    "reward": -9.881716724330559,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 140,
+    "action": 32982,
+    "reward": -2.601758188500442,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 141,
+    "action": 39519,
+    "reward": -7.421770035406105,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 142,
+    "action": 27065,
+    "reward": -4.786082578317449,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 143,
+    "action": 33520,
+    "reward": -6.593905574776865,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 144,
+    "action": 24642,
+    "reward": -0.10169895397203349,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 145,
+    "action": 27347,
+    "reward": -0.21040104468164603,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 146,
+    "action": 33884,
+    "reward": -0.05566968673013762,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 147,
+    "action": 33965,
+    "reward": -10.207822996459393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 148,
+    "action": 31630,
+    "reward": -9.242601742033624,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 149,
+    "action": 27955,
+    "reward": 0.8217700354061266,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 150,
+    "action": 30626,
+    "reward": -7.596513240263317,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 151,
+    "action": 39745,
+    "reward": -4.804365853986907,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 152,
+    "action": 39752,
+    "reward": -9.28435400708124,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 153,
+    "action": 34786,
+    "reward": -9.893905574776863,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 154,
+    "action": 34855,
+    "reward": -5.979988153094335,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 155,
+    "action": 29958,
+    "reward": -3.842601742033618,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 156,
+    "action": 40196,
+    "reward": 0.2660707314117794,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 157,
+    "action": 32532,
+    "reward": 0.18001777035851635,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 158,
+    "action": 32629,
+    "reward": -2.5573686407021863,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 159,
+    "action": 39069,
+    "reward": -0.612188850446291,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 160,
+    "action": 33074,
+    "reward": -10.3912979092904,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 161,
+    "action": 29151,
+    "reward": -5.73129198583755,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 162,
+    "action": 24192,
+    "reward": -7.258218117688209,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 163,
+    "action": 24393,
+    "reward": -5.628684320351063,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 164,
+    "action": 30848,
+    "reward": -11.241722647783414,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 165,
+    "action": 26897,
+    "reward": -8.97389372787117,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 166,
+    "action": 33434,
+    "reward": -1.1956341460130988,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 167,
+    "action": 31180,
+    "reward": -10.399120905749784,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 168,
+    "action": 31293,
+    "reward": -4.298241811499576,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 169,
+    "action": 25094,
+    "reward": -3.50084947698601,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 170,
+    "action": 25283,
+    "reward": -8.050424738492987,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 171,
+    "action": 39306,
+    "reward": -7.375651916371636,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 172,
+    "action": 27799,
+    "reward": -1.0634630659253177,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 173,
+    "action": 34336,
+    "reward": -6.433899651324031,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 174,
+    "action": 34409,
+    "reward": -8.342601742033631,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 175,
+    "action": 29512,
+    "reward": -5.157398257966364,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 176,
+    "action": 32082,
+    "reward": -10.574772822121401,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 177,
+    "action": 32183,
+    "reward": -10.026076654864635,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 178,
+    "action": 20610,
+    "reward": -0.6564895464519567,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 179,
+    "action": 26447,
+    "reward": -5.7860529610532785,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 180,
+    "action": 32984,
+    "reward": -3.303457142472493,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 181,
+    "action": 30730,
+    "reward": -10.65564006946594,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 182,
+    "action": 27063,
+    "reward": -10.73823588804672,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 183,
+    "action": 33518,
+    "reward": -6.556519163716159,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 184,
+    "action": 24644,
+    "reward": -10.775622299107413,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 185,
+    "action": 38860,
+    "reward": -7.908702090709619,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 186,
+    "action": 27349,
+    "reward": -9.295634146013093,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 187,
+    "action": 33886,
+    "reward": -5.601758188500428,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 188,
+    "action": 33963,
+    "reward": 4.3695574911484565,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 189,
+    "action": 29066,
+    "reward": -2.9408731707973725,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 190,
+    "action": 31632,
+    "reward": -7.7347787455742365,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 191,
+    "action": 31737,
+    "reward": -9.119982229641497,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 192,
+    "action": 27953,
+    "reward": -10.122589895127945,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 193,
+    "action": 21056,
+    "reward": -5.501698953972049,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 194,
+    "action": 39747,
+    "reward": -4.989569338054169,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 195,
+    "action": 39750,
+    "reward": -4.942631359297821,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 196,
+    "action": 34788,
+    "reward": -4.647817073006559,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 197,
+    "action": 34853,
+    "reward": -2.8348083628384293,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 198,
+    "action": 29956,
+    "reward": -0.35303240397947283,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 199,
+    "action": 25997,
+    "reward": -10.943451219019645,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 200,
+    "action": 26172,
+    "reward": 0.7861121955816672,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 201,
+    "action": 32534,
+    "reward": -10.266949825662014,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 202,
+    "action": 32627,
+    "reward": -10.369557491148479,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 203,
+    "action": 39071,
+    "reward": -11.106094425223157,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 204,
+    "action": 26617,
+    "reward": -1.259126829202613,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 205,
+    "action": 33072,
+    "reward": -2.339144599561136,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 206,
+    "action": 29153,
+    "reward": -3.1060648079589566,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 207,
+    "action": 24194,
+    "reward": -11.237356793796499,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 208,
+    "action": 24391,
+    "reward": -10.505185713708723,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 209,
+    "action": 30846,
+    "reward": -9.858247734952403,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 210,
+    "action": 26899,
+    "reward": -7.17389372787117,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 211,
+    "action": 33436,
+    "reward": -4.049545644242799,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 212,
+    "action": 29604,
+    "reward": -3.479109058844112,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 213,
+    "action": 31182,
+    "reward": -10.933899651324024,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 214,
+    "action": 31291,
+    "reward": -9.945209407520087,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 215,
+    "action": 27507,
+    "reward": -2.5338996513240053,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 216,
+    "action": 30178,
+    "reward": -8.30694390220917,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 217,
+    "action": 25096,
+    "reward": -4.388660626539734,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 218,
+    "action": 25281,
+    "reward": 0.8078526137235927,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 219,
+    "action": 39297,
+    "reward": -10.162613588939319,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 220,
+    "action": 39304,
+    "reward": -4.494814286291268,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 221,
+    "action": 27801,
+    "reward": -9.025197560614407,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 222,
+    "action": 34338,
+    "reward": -2.541722647783403,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 223,
+    "action": 34407,
+    "reward": -7.95827735221658,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 224,
+    "action": 29510,
+    "reward": -0.7043362367227027,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 225,
+    "action": 32084,
+    "reward": -3.1573686407021864,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 226,
+    "action": 32181,
+    "reward": -8.325227177878594,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 227,
+    "action": 20612,
+    "reward": -1.1556104522017274,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 228,
+    "action": 38621,
+    "reward": -5.426106272128819,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 229,
+    "action": 28703,
+    "reward": 3.438265505310907,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 230,
+    "action": 23744,
+    "reward": -9.948666549992563,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 231,
+    "action": 23945,
+    "reward": -9.875622299107409,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 232,
+    "action": 30400,
+    "reward": -3.6930560977908278,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 233,
+    "action": 26449,
+    "reward": -8.310401044681662,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 234,
+    "action": 32986,
+    "reward": -7.995663763277284,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 235,
+    "action": 30732,
+    "reward": -6.550424738493014,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 236,
+    "action": 27061,
+    "reward": -8.56519163716157,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 237,
+    "action": 33516,
+    "reward": -5.533899651324031,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 238,
+    "action": 24646,
+    "reward": -10.197362717249332,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 239,
+    "action": 24835,
+    "reward": -4.139964459282964,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 240,
+    "action": 38858,
+    "reward": -4.6504543557572084,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 241,
+    "action": 27351,
+    "reward": -2.1608554004388543,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 242,
+    "action": 33888,
+    "reward": -10.683474912831008,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 243,
+    "action": 33961,
+    "reward": -9.02174041814192,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 244,
+    "action": 29064,
+    "reward": -10.436507316810477,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 245,
+    "action": 31634,
+    "reward": -2.9469675960205213,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 246,
+    "action": 31735,
+    "reward": -10.539114982296951,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 247,
+    "action": 27951,
+    "reward": -8.687811149553703,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 248,
+    "action": 21058,
+    "reward": -0.4808376300803375,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 249,
+    "action": 10374,
+    "reward": -2.71391742168253,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 250,
+    "action": 10435,
+    "reward": -1.1965428575275143,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 251,
+    "action": 34790,
+    "reward": -9.088690243803935,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 252,
+    "action": 34851,
+    "reward": -10.573044250885152,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 253,
+    "action": 25999,
+    "reward": -10.51128013893187,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 254,
+    "action": 26170,
+    "reward": -3.8538818809654996,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 255,
+    "action": 32536,
+    "reward": 4.413038327432295,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 256,
+    "action": 32625,
+    "reward": -2.3521533097292586,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 257,
+    "action": 30282,
+    "reward": -10.860855400438867,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 258,
+    "action": 26615,
+    "reward": -2.7295634146012984,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 259,
+    "action": 33070,
+    "reward": -3.001728571236256,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 260,
+    "action": 29155,
+    "reward": -11.125197560614414,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 261,
+    "action": 24196,
+    "reward": -10.16779930264802,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 262,
+    "action": 24389,
+    "reward": -2.2478170730065345,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 263,
+    "action": 6813,
+    "reward": 3.633020557073778,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 264,
+    "action": 38412,
+    "reward": -7.802637282750646,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 265,
+    "action": 30844,
+    "reward": -10.809551567695639,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 266,
+    "action": 26901,
+    "reward": -2.039964459282957,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 267,
+    "action": 33438,
+    "reward": -4.389569338054145,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 268,
+    "action": 29606,
+    "reward": -2.146937978756333,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 269,
+    "action": 28618,
+    "reward": -3.9564895464519614,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 270,
+    "action": 31184,
+    "reward": -6.025197560614423,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 271,
+    "action": 31289,
+    "reward": -9.777380487607866,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 272,
+    "action": 27505,
+    "reward": -4.564312542911351,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 273,
+    "action": 21504,
+    "reward": -7.8191031353912495,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 274,
+    "action": 25098,
+    "reward": -5.1799585358301234,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 275,
+    "action": 25279,
+    "reward": -8.806064807958936,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 276,
+    "action": 39299,
+    "reward": -1.8278348433650828,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 277,
+    "action": 39302,
+    "reward": -9.53305017433801,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 278,
+    "action": 27803,
+    "reward": -7.166070731411782,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 279,
+    "action": 34340,
+    "reward": -10.280867247344544,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 280,
+    "action": 34405,
+    "reward": -9.797392334513537,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 281,
+    "action": 29508,
+    "reward": -11.30084947698603,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 282,
+    "action": 25549,
+    "reward": -8.764312542911354,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 283,
+    "action": 25724,
+    "reward": -2.846088501770298,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 284,
+    "action": 32086,
+    "reward": -8.120011846905664,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 285,
+    "action": 32179,
+    "reward": -3.0547609752157205,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 286,
+    "action": 20614,
+    "reward": 2.3652508716899776,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 287,
+    "action": 38623,
+    "reward": -5.13829512257511,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 288,
+    "action": 28705,
+    "reward": -7.82519756061441,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 289,
+    "action": 23746,
+    "reward": -3.6877815322895042,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 290,
+    "action": 23943,
+    "reward": -7.907793379195185,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 291,
+    "action": 30398,
+    "reward": -9.2208613238917,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 292,
+    "action": 26451,
+    "reward": -10.913887804418335,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 293,
+    "action": 32988,
+    "reward": -1.5452094075200942,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 294,
+    "action": 30734,
+    "reward": -3.012188850446289,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 295,
+    "action": 27059,
+    "reward": -4.315616375654579,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 296,
+    "action": 33514,
+    "reward": 3.8504247384929946,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 297,
+    "action": 29730,
+    "reward": -3.722619512392136,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 298,
+    "action": 24648,
+    "reward": -5.269557491148448,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 299,
+    "action": 24833,
+    "reward": -8.299120905749753,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 300,
+    "action": 38849,
+    "reward": -4.932171080087788,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 301,
+    "action": 38856,
+    "reward": -1.0973923345135428,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 302,
+    "action": 27353,
+    "reward": -2.7860529610532656,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 303,
+    "action": 33890,
+    "reward": -3.021740418141922,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 304,
+    "action": 33959,
+    "reward": -3.540873170797377,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 305,
+    "action": 29062,
+    "reward": -1.2469379787563328,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 306,
+    "action": 31636,
+    "reward": -3.1834749128310027,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 307,
+    "action": 31733,
+    "reward": -7.8713156796488954,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 308,
+    "action": 27949,
+    "reward": -9.121710800877734,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 309,
+    "action": 21060,
+    "reward": -3.409521950431426,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 310,
+    "action": 38173,
+    "reward": -2.6826254358449786,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 311,
+    "action": 11934,
+    "reward": -8.090448432304356,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 312,
+    "action": 28255,
+    "reward": -3.4338996513240096,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 313,
+    "action": 10376,
+    "reward": -10.148696167256768,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 314,
+    "action": 10433,
+    "reward": -3.545239024784274,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 315,
+    "action": 34792,
+    "reward": -10.119132752655457,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 316,
+    "action": 34849,
+    "reward": -10.464342160175551,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 317,
+    "action": 23296,
+    "reward": -11.069527873884269,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 318,
+    "action": 23497,
+    "reward": -9.875622299107407,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 319,
+    "action": 29952,
+    "reward": -10.722589895127953,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 320,
+    "action": 26001,
+    "reward": -4.0451797902558875,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 321,
+    "action": 26168,
+    "reward": -8.725197560614397,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 322,
+    "action": 32538,
+    "reward": -8.471315679648898,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 323,
+    "action": 32623,
+    "reward": -4.563492683189515,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 324,
+    "action": 30284,
+    "reward": -7.681746341594744,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 325,
+    "action": 26613,
+    "reward": -0.9625839716751032,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 326,
+    "action": 33068,
+    "reward": 3.5426017420336113,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 327,
+    "action": 29157,
+    "reward": -1.6712860623847159,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 328,
+    "action": 24198,
+    "reward": -2.3556104522017276,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 329,
+    "action": 24387,
+    "reward": -2.9104010446816506,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 330,
+    "action": 6815,
+    "reward": 4.02780522610085,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 331,
+    "action": 38410,
+    "reward": -3.466100348675987,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 332,
+    "action": 30842,
+    "reward": -7.8060944252231295,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 333,
+    "action": 26903,
+    "reward": 4.476531010621826,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 334,
+    "action": 33440,
+    "reward": 1.9304425088515318,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 335,
+    "action": 29608,
+    "reward": -2.5712860623847202,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 336,
+    "action": 28616,
+    "reward": -2.9756222991074166,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 337,
+    "action": 31186,
+    "reward": -3.7573686407021842,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 338,
+    "action": 31287,
+    "reward": -11.18259581858079,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 339,
+    "action": 27503,
+    "reward": -5.379988153094308,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 340,
+    "action": 21506,
+    "reward": -10.966920208397807,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 341,
+    "action": 11267,
+    "reward": -10.156519163716162,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 342,
+    "action": 11334,
+    "reward": -6.702607665486465,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 343,
+    "action": 25100,
+    "reward": -4.72604703760043,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 344,
+    "action": 25277,
+    "reward": -9.15736864070217,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 345,
+    "action": 27805,
+    "reward": -0.6765013933576393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 346,
+    "action": 10822,
+    "reward": 3.5799881530943094,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 347,
+    "action": 10883,
+    "reward": 1.265221254425766,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 348,
+    "action": 34342,
+    "reward": -0.5965428575275162,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 349,
+    "action": 34403,
+    "reward": -0.3295634146013108,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 350,
+    "action": 25551,
+    "reward": -9.70606480795894,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 351,
+    "action": 25722,
+    "reward": -10.22692613185065,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 352,
+    "action": 32088,
+    "reward": -3.055669686730136,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 353,
+    "action": 32177,
+    "reward": -11.204336236722718,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 354,
+    "action": 20616,
+    "reward": -8.316495469904789,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 355,
+    "action": 29834,
+    "reward": 4.0026076654864475,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 356,
+    "action": 28707,
+    "reward": -2.11391742168253,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 357,
+    "action": 23748,
+    "reward": 0.0974219517777435,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 358,
+    "action": 23941,
+    "reward": -9.948666549992563,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 359,
+    "action": 7261,
+    "reward": -7.348725784520953,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 360,
+    "action": 37964,
+    "reward": -10.622619512392149,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 361,
+    "action": 30396,
+    "reward": -7.408672473445425,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 362,
+    "action": 26453,
+    "reward": -9.553881880965502,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 363,
+    "action": 32990,
+    "reward": -4.444330313269876,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 364,
+    "action": 28170,
+    "reward": -2.7652212544257577,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 365,
+    "action": 30736,
+    "reward": -10.787811149553717,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 366,
+    "action": 27057,
+    "reward": -4.5652212544257535,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 367,
+    "action": 21952,
+    "reward": -10.323439372113965,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 368,
+    "action": 11784,
+    "reward": -7.33653693407466,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 369,
+    "action": 33512,
+    "reward": -2.8130679446965146,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 370,
+    "action": 24650,
+    "reward": -5.107822996459369,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 371,
+    "action": 24831,
+    "reward": -3.5260470376004234,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 372,
+    "action": 38851,
+    "reward": 0.45564006946592606,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 373,
+    "action": 38854,
+    "reward": -3.067858537176429,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 374,
+    "action": 27355,
+    "reward": -7.499999999999975,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 375,
+    "action": 33892,
+    "reward": -10.932171080087777,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 376,
+    "action": 33957,
+    "reward": -10.602607665486465,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 377,
+    "action": 29060,
+    "reward": -7.06000592345282,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 378,
+    "action": 31638,
+    "reward": 0.6791386761082955,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 379,
+    "action": 31731,
+    "reward": -2.9530620212436722,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 380,
+    "action": 21062,
+    "reward": 0.15654878098036706,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 381,
+    "action": 38175,
+    "reward": -11.084354007081236,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 382,
+    "action": 11936,
+    "reward": 0.7678289199122256,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 383,
+    "action": 28257,
+    "reward": -8.143480836283821,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 384,
+    "action": 6599,
+    "reward": -4.178259581858092,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 385,
+    "action": 10378,
+    "reward": -3.9139174216825303,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 386,
+    "action": 10431,
+    "reward": -3.9356578398244495,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 387,
+    "action": 34794,
+    "reward": -8.15739825796637,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 388,
+    "action": 34847,
+    "reward": -9.489569338054146,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 389,
+    "action": 23298,
+    "reward": -4.146058884506095,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 390,
+    "action": 23495,
+    "reward": -7.655640069465906,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 391,
+    "action": 29950,
+    "reward": -10.7582477349524,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 392,
+    "action": 26003,
+    "reward": -6.81040104468166,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 393,
+    "action": 26166,
+    "reward": -8.261734494689058,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 394,
+    "action": 32540,
+    "reward": -2.219982229641484,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 395,
+    "action": 32621,
+    "reward": -10.02607665486464,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 396,
+    "action": 30286,
+    "reward": -3.114796515932751,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 397,
+    "action": 26611,
+    "reward": -10.935628222560256,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 398,
+    "action": 33066,
+    "reward": -7.075651916371618,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 399,
+    "action": 29159,
+    "reward": -7.892147386276428,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 400,
+    "action": 29282,
+    "reward": -10.7956341460131,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 401,
+    "action": 24200,
+    "reward": -2.853002786715266,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 402,
+    "action": 24385,
+    "reward": -11.434749128310035,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 403,
+    "action": 6817,
+    "reward": 0.8504247384930026,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 404,
+    "action": 38401,
+    "reward": -5.489598955318342,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 405,
+    "action": 38408,
+    "reward": -8.575651916371637,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 406,
+    "action": 30840,
+    "reward": -3.2817167243305674,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 407,
+    "action": 26905,
+    "reward": -10.327805226100866,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 408,
+    "action": 33442,
+    "reward": -11.064342160175551,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 409,
+    "action": 28614,
+    "reward": -8.421740418141903,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 410,
+    "action": 31188,
+    "reward": 0.2982714287637507,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 411,
+    "action": 31285,
+    "reward": -8.67998815309433,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 412,
+    "action": 27501,
+    "reward": -7.273044250885131,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 413,
+    "action": 21508,
+    "reward": -9.846058884506096,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 414,
+    "action": 37725,
+    "reward": 0.2721651566349259,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 415,
+    "action": 11269,
+    "reward": -5.3843540070812175,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 416,
+    "action": 11332,
+    "reward": -5.881746341594754,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 417,
+    "action": 12382,
+    "reward": -7.391297909290399,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 418,
+    "action": 25102,
+    "reward": -6.191297909290367,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 419,
+    "action": 25275,
+    "reward": -6.713887804418327,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 420,
+    "action": 27807,
+    "reward": -10.393026480526633,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 421,
+    "action": 7049,
+    "reward": -10.711309756196083,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 422,
+    "action": 10824,
+    "reward": 4.077380487607844,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 423,
+    "action": 10881,
+    "reward": 0.40260766548646393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 424,
+    "action": 34344,
+    "reward": -3.9312919858375563,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 425,
+    "action": 34401,
+    "reward": -9.761734494689087,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 426,
+    "action": 22377,
+    "reward": -0.35648954645194814,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 427,
+    "action": 22848,
+    "reward": -0.7217108008777097,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 428,
+    "action": 23049,
+    "reward": -8.312129615917899,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 429,
+    "action": 29504,
+    "reward": -7.892147386276429,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 430,
+    "action": 25553,
+    "reward": -10.130412891587323,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 431,
+    "action": 25720,
+    "reward": -2.583474912830992,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 432,
+    "action": 32090,
+    "reward": -9.966949825662013,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 433,
+    "action": 32175,
+    "reward": -5.399999999999997,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 434,
+    "action": 20618,
+    "reward": -7.420861323891671,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 435,
+    "action": 29836,
+    "reward": -10.531291985837555,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 436,
+    "action": 28709,
+    "reward": 0.5608850177030612,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 437,
+    "action": 27723,
+    "reward": -9.844330313269861,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 438,
+    "action": 23750,
+    "reward": -10.410401044681647,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 439,
+    "action": 23939,
+    "reward": -6.893905574776827,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 440,
+    "action": 7263,
+    "reward": -9.568708014162453,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 441,
+    "action": 37962,
+    "reward": 3.5304128915873143,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 442,
+    "action": 30394,
+    "reward": -4.7347787455742285,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 443,
+    "action": 26455,
+    "reward": -0.054760975215711494,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 444,
+    "action": 32992,
+    "reward": -2.0147668986685563,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 445,
+    "action": 28168,
+    "reward": -1.6730146336209482,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 446,
+    "action": 30738,
+    "reward": -8.437386411060695,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 447,
+    "action": 27055,
+    "reward": -9.800849476986016,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 448,
+    "action": 21954,
+    "reward": -2.6338700340598042,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 449,
+    "action": 11715,
+    "reward": 0.41652508716899356,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 450,
+    "action": 11782,
+    "reward": -5.889569338054145,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 451,
+    "action": 33510,
+    "reward": -10.0912979092904,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 452,
+    "action": 24652,
+    "reward": -1.9451797902558783,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 453,
+    "action": 24829,
+    "reward": -3.0721355393707297,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 454,
+    "action": 27357,
+    "reward": -0.6982418114995562,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 455,
+    "action": 33894,
+    "reward": -7.967828919912225,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 456,
+    "action": 33955,
+    "reward": 3.579988153094307,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 457,
+    "action": 31640,
+    "reward": -4.273044250885148,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 458,
+    "action": 31729,
+    "reward": -0.06867839689824537,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 459,
+    "action": 21064,
+    "reward": -6.38432438981701,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 460,
+    "action": 29386,
+    "reward": -9.374772822121392,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 461,
+    "action": 28259,
+    "reward": -9.287811149553706,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 462,
+    "action": 6597,
+    "reward": -4.39220662080481,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 463,
+    "action": 10380,
+    "reward": -9.592177003540609,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 464,
+    "action": 10429,
+    "reward": -2.7278348433650574,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 465,
+    "action": 34796,
+    "reward": -10.748696167256767,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 466,
+    "action": 34845,
+    "reward": -9.1087020907096,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 467,
+    "action": 23300,
+    "reward": -3.731262368573347,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 468,
+    "action": 23493,
+    "reward": 0.36785853717643496,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 469,
+    "action": 7709,
+    "reward": -6.57307386814934,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 470,
+    "action": 37516,
+    "reward": -10.908702090709616,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 471,
+    "action": 29948,
+    "reward": -2.3599763061886394,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 472,
+    "action": 26005,
+    "reward": 0.5887198610681332,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 473,
+    "action": 26164,
+    "reward": -10.203457142472478,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 474,
+    "action": 12683,
+    "reward": -6.66522125442576,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 475,
+    "action": 32542,
+    "reward": -9.32956341460131,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 476,
+    "action": 32619,
+    "reward": -1.624348083628381,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 477,
+    "action": 30288,
+    "reward": 3.9591268292026007,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 478,
+    "action": 26609,
+    "reward": -8.44693797875632,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 479,
+    "action": 22400,
+    "reward": -12.166920208397803,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 480,
+    "action": 12232,
+    "reward": -8.092177003540609,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 481,
+    "action": 33064,
+    "reward": -8.297392334513535,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 482,
+    "action": 24202,
+    "reward": 4.336536934074671,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 483,
+    "action": 24383,
+    "reward": -7.828654703086898,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 484,
+    "action": 6819,
+    "reward": -10.806094425223161,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 485,
+    "action": 38403,
+    "reward": -9.854790592479926,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 486,
+    "action": 38406,
+    "reward": -9.32783484336508,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 487,
+    "action": 30838,
+    "reward": -7.764342160175541,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 488,
+    "action": 26907,
+    "reward": -10.94345121901965,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 489,
+    "action": 33444,
+    "reward": -6.460005923452832,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 490,
+    "action": 28612,
+    "reward": -7.93389965132401,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 491,
+    "action": 31190,
+    "reward": -2.849545644242793,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 492,
+    "action": 31283,
+    "reward": -8.779138676108282,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 493,
+    "action": 21510,
+    "reward": 0.7269853663790564,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 494,
+    "action": 37727,
+    "reward": -7.275681533635802,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 495,
+    "action": 11271,
+    "reward": -6.91391742168253,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 496,
+    "action": 11330,
+    "reward": 0.5408731707973786,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 497,
+    "action": 12384,
+    "reward": 2.6626135889393003,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 498,
+    "action": 25104,
+    "reward": -10.497362717249336,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 499,
+    "action": 25273,
+    "reward": -4.503457142472474,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 500,
+    "action": 27809,
+    "reward": -1.689569338054147,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 501,
+    "action": 7047,
+    "reward": -8.146118119034492,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 502,
+    "action": 10826,
+    "reward": -6.724348083628384,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 503,
+    "action": 10879,
+    "reward": -10.156519163716158,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 504,
+    "action": 34346,
+    "reward": 0.651303832743232,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 505,
+    "action": 34399,
+    "reward": -12.307822996459393,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 506,
+    "action": 22375,
+    "reward": 0.09742195177774776,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 507,
+    "action": 22850,
+    "reward": -7.639085365032745,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 508,
+    "action": 23047,
+    "reward": -11.961704877424877,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 509,
+    "action": 29502,
+    "reward": 4.170436585398675,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 510,
+    "action": 25555,
+    "reward": -10.767799302648028,
+    "legal_penalty": 0.0
+  },
+  {
+    "step": 511,
+    "action": 25718,
+    "reward": -8.261734494689055,
+    "legal_penalty": 0.0
+  }
+]

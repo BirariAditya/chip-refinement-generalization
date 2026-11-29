@@ -1,0 +1,456 @@
+{
+  "sets": 192,
+  "verified_placements": 6720,
+  "per_design": {
+    "401": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.005388099999999341
+      },
+      "greedy": {
+        "hypervolume": 5.494623395426426,
+        "nondominated": 14.0,
+        "mean_direct_cost": 0.47299474868874314,
+        "mean_best_set_cost": 0.43539749515960213,
+        "objective_calls": 16242.5,
+        "set_seconds": 1.883666700000001
+      },
+      "annealing": {
+        "hypervolume": 6.509212935896304,
+        "nondominated": 18.5,
+        "mean_direct_cost": 0.4185482388454247,
+        "mean_best_set_cost": 0.392908142249639,
+        "objective_calls": 21105.0,
+        "set_seconds": 8.0826975
+      },
+      "specialists": {
+        "hypervolume": 3.126653498921595,
+        "nondominated": 8.333333333333334,
+        "mean_direct_cost": 1.3128206817660355,
+        "mean_best_set_cost": 0.6259732417341626,
+        "objective_calls": 16157.666666666666,
+        "set_seconds": 2.6281749333333315
+      },
+      "conditioned": {
+        "hypervolume": 2.997906542400362,
+        "nondominated": 7.833333333333333,
+        "mean_direct_cost": 0.718199295079553,
+        "mean_best_set_cost": 0.637659715676334,
+        "objective_calls": 16032.0,
+        "set_seconds": 3.012214683333331
+      },
+      "chebyshev": {
+        "hypervolume": 2.512768573682782,
+        "nondominated": 6.5,
+        "mean_direct_cost": 0.9129824926553929,
+        "mean_best_set_cost": 0.6797683741991541,
+        "objective_calls": 16048.166666666666,
+        "set_seconds": 2.312464216666669
+      }
+    },
+    "402": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.00923959999998658
+      },
+      "greedy": {
+        "hypervolume": 5.90050869603607,
+        "nondominated": 17.0,
+        "mean_direct_cost": 0.4327786870931761,
+        "mean_best_set_cost": 0.4087692046173294,
+        "objective_calls": 16350.0,
+        "set_seconds": 2.315289249999992
+      },
+      "annealing": {
+        "hypervolume": 6.680682211057434,
+        "nondominated": 19.0,
+        "mean_direct_cost": 0.390854508426465,
+        "mean_best_set_cost": 0.3713083135128429,
+        "objective_calls": 21105.0,
+        "set_seconds": 12.204858499999993
+      },
+      "specialists": {
+        "hypervolume": 2.1724233667176294,
+        "nondominated": 6.0,
+        "mean_direct_cost": 2.2707313790887627,
+        "mean_best_set_cost": 0.6936528039145461,
+        "objective_calls": 16259.666666666666,
+        "set_seconds": 2.898073266666666
+      },
+      "conditioned": {
+        "hypervolume": 2.8005351649102503,
+        "nondominated": 7.0,
+        "mean_direct_cost": 0.7153866791490544,
+        "mean_best_set_cost": 0.6296009806100169,
+        "objective_calls": 16151.0,
+        "set_seconds": 2.762087549999999
+      },
+      "chebyshev": {
+        "hypervolume": 1.8880733319763057,
+        "nondominated": 8.166666666666666,
+        "mean_direct_cost": 1.322023401266397,
+        "mean_best_set_cost": 0.7084884744164404,
+        "objective_calls": 16152.666666666666,
+        "set_seconds": 3.1973097833333264
+      }
+    },
+    "403": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.013258100000001605
+      },
+      "greedy": {
+        "hypervolume": 6.484760929222914,
+        "nondominated": 11.0,
+        "mean_direct_cost": 0.41643138551462555,
+        "mean_best_set_cost": 0.3744269690659968,
+        "objective_calls": 16297.0,
+        "set_seconds": 2.652570250000011
+      },
+      "annealing": {
+        "hypervolume": 7.481143483679935,
+        "nondominated": 14.0,
+        "mean_direct_cost": 0.3827237936735154,
+        "mean_best_set_cost": 0.3380867274509478,
+        "objective_calls": 21105.0,
+        "set_seconds": 12.307483950000005
+      },
+      "specialists": {
+        "hypervolume": 2.2231412828892387,
+        "nondominated": 5.0,
+        "mean_direct_cost": 6.490546352746148,
+        "mean_best_set_cost": 0.7731132108280274,
+        "objective_calls": 16267.5,
+        "set_seconds": 3.0180130500000075
+      },
+      "conditioned": {
+        "hypervolume": 3.062708278171616,
+        "nondominated": 6.333333333333333,
+        "mean_direct_cost": 0.671395217657507,
+        "mean_best_set_cost": 0.6071972742460758,
+        "objective_calls": 16172.5,
+        "set_seconds": 3.182982233333329
+      },
+      "chebyshev": {
+        "hypervolume": 2.123181049271634,
+        "nondominated": 5.333333333333333,
+        "mean_direct_cost": 2.490871226307093,
+        "mean_best_set_cost": 0.670228506291608,
+        "objective_calls": 16145.333333333334,
+        "set_seconds": 3.351890633333331
+      }
+    },
+    "404": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.009476199999994606
+      },
+      "greedy": {
+        "hypervolume": 6.9594866921386584,
+        "nondominated": 18.5,
+        "mean_direct_cost": 0.39549507738409273,
+        "mean_best_set_cost": 0.3715471504487722,
+        "objective_calls": 16300.5,
+        "set_seconds": 2.6931575000000123
+      },
+      "annealing": {
+        "hypervolume": 7.5899400856642965,
+        "nondominated": 21.5,
+        "mean_direct_cost": 0.3665486219690617,
+        "mean_best_set_cost": 0.34208826514318125,
+        "objective_calls": 21105.0,
+        "set_seconds": 13.093430799999993
+      },
+      "specialists": {
+        "hypervolume": 3.159079688328522,
+        "nondominated": 8.166666666666666,
+        "mean_direct_cost": 1.1524710330656722,
+        "mean_best_set_cost": 0.6362690275660491,
+        "objective_calls": 16173.0,
+        "set_seconds": 3.3156293333333244
+      },
+      "conditioned": {
+        "hypervolume": 4.10746542197798,
+        "nondominated": 5.5,
+        "mean_direct_cost": 0.6051874678646958,
+        "mean_best_set_cost": 0.5488681416089181,
+        "objective_calls": 16115.5,
+        "set_seconds": 3.5596836666666625
+      },
+      "chebyshev": {
+        "hypervolume": 3.1252038785850256,
+        "nondominated": 4.833333333333333,
+        "mean_direct_cost": 0.8768856991177031,
+        "mean_best_set_cost": 0.6146425161981421,
+        "objective_calls": 16071.0,
+        "set_seconds": 3.243921050000002
+      }
+    },
+    "405": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.010725699999994731
+      },
+      "greedy": {
+        "hypervolume": 6.602453679821522,
+        "nondominated": 14.0,
+        "mean_direct_cost": 0.3975518251130089,
+        "mean_best_set_cost": 0.3837217965128594,
+        "objective_calls": 16258.0,
+        "set_seconds": 2.9124288499999693
+      },
+      "annealing": {
+        "hypervolume": 7.955590355833783,
+        "nondominated": 16.5,
+        "mean_direct_cost": 0.3483780328509335,
+        "mean_best_set_cost": 0.3116484461571851,
+        "objective_calls": 21105.0,
+        "set_seconds": 12.801126349999976
+      },
+      "specialists": {
+        "hypervolume": 3.6709217258493467,
+        "nondominated": 10.0,
+        "mean_direct_cost": 1.4977734585917426,
+        "mean_best_set_cost": 0.5637174653806883,
+        "objective_calls": 16179.5,
+        "set_seconds": 3.232300600000002
+      },
+      "conditioned": {
+        "hypervolume": 3.914998227881395,
+        "nondominated": 6.833333333333333,
+        "mean_direct_cost": 0.6186011356752873,
+        "mean_best_set_cost": 0.5542314102871223,
+        "objective_calls": 16061.166666666666,
+        "set_seconds": 2.8042089999999953
+      },
+      "chebyshev": {
+        "hypervolume": 2.7777280208687825,
+        "nondominated": 5.833333333333333,
+        "mean_direct_cost": 1.0477204653662613,
+        "mean_best_set_cost": 0.6325823912978145,
+        "objective_calls": 16059.333333333334,
+        "set_seconds": 2.860958283333332
+      }
+    },
+    "406": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.007676249999974516
+      },
+      "greedy": {
+        "hypervolume": 7.272006904754246,
+        "nondominated": 15.0,
+        "mean_direct_cost": 0.35938512574624093,
+        "mean_best_set_cost": 0.34753927977704424,
+        "objective_calls": 16243.0,
+        "set_seconds": 1.9554700999999852
+      },
+      "annealing": {
+        "hypervolume": 7.808202621110793,
+        "nondominated": 17.5,
+        "mean_direct_cost": 0.35800949706331914,
+        "mean_best_set_cost": 0.3290590754442959,
+        "objective_calls": 21105.0,
+        "set_seconds": 8.621920649999993
+      },
+      "specialists": {
+        "hypervolume": 3.488189067617176,
+        "nondominated": 5.5,
+        "mean_direct_cost": 1.2534838084300384,
+        "mean_best_set_cost": 0.6001035626064709,
+        "objective_calls": 16204.666666666666,
+        "set_seconds": 2.518022833333333
+      },
+      "conditioned": {
+        "hypervolume": 3.873695974708516,
+        "nondominated": 7.166666666666667,
+        "mean_direct_cost": 0.6136794885625424,
+        "mean_best_set_cost": 0.5660930350677456,
+        "objective_calls": 16060.833333333334,
+        "set_seconds": 2.0046938999999973
+      },
+      "chebyshev": {
+        "hypervolume": 3.258386144114463,
+        "nondominated": 6.333333333333333,
+        "mean_direct_cost": 0.8414603012986017,
+        "mean_best_set_cost": 0.609057812589571,
+        "objective_calls": 16065.333333333334,
+        "set_seconds": 1.7663253166666568
+      }
+    },
+    "407": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.00468949999995516
+      },
+      "greedy": {
+        "hypervolume": 6.2649097111986825,
+        "nondominated": 13.5,
+        "mean_direct_cost": 0.44933825207232625,
+        "mean_best_set_cost": 0.4059221619331343,
+        "objective_calls": 16372.5,
+        "set_seconds": 1.245396349999936
+      },
+      "annealing": {
+        "hypervolume": 6.756728269818973,
+        "nondominated": 17.5,
+        "mean_direct_cost": 0.4087657840552763,
+        "mean_best_set_cost": 0.38352200112459683,
+        "objective_calls": 21105.0,
+        "set_seconds": 5.913837700000016
+      },
+      "specialists": {
+        "hypervolume": 2.411601040470785,
+        "nondominated": 7.0,
+        "mean_direct_cost": 1.6373636666037523,
+        "mean_best_set_cost": 0.7039998849568939,
+        "objective_calls": 16293.666666666666,
+        "set_seconds": 1.3269537666666718
+      },
+      "conditioned": {
+        "hypervolume": 2.8668393344967384,
+        "nondominated": 7.0,
+        "mean_direct_cost": 0.7292345872379552,
+        "mean_best_set_cost": 0.6353094496933439,
+        "objective_calls": 16161.833333333334,
+        "set_seconds": 1.2795940166666735
+      },
+      "chebyshev": {
+        "hypervolume": 2.206430562131652,
+        "nondominated": 5.833333333333333,
+        "mean_direct_cost": 1.046167777941051,
+        "mean_best_set_cost": 0.6930693254438278,
+        "objective_calls": 16172.666666666666,
+        "set_seconds": 1.221005433333346
+      }
+    },
+    "408": {
+      "identity": {
+        "hypervolume": 1.0,
+        "nondominated": 1.0,
+        "mean_direct_cost": 1.0,
+        "mean_best_set_cost": 1.0,
+        "objective_calls": 1.0,
+        "set_seconds": 0.0032634500000199296
+      },
+      "greedy": {
+        "hypervolume": 6.477277078086454,
+        "nondominated": 15.5,
+        "mean_direct_cost": 0.4185645627464424,
+        "mean_best_set_cost": 0.38810036728645925,
+        "objective_calls": 16277.0,
+        "set_seconds": 0.9973302500000045
+      },
+      "annealing": {
+        "hypervolume": 6.713222640131176,
+        "nondominated": 18.0,
+        "mean_direct_cost": 0.40347965500778615,
+        "mean_best_set_cost": 0.36905837732450164,
+        "objective_calls": 21105.0,
+        "set_seconds": 4.578392049999991
+      },
+      "specialists": {
+        "hypervolume": 2.2426510284850485,
+        "nondominated": 5.166666666666667,
+        "mean_direct_cost": 1.9534598180336913,
+        "mean_best_set_cost": 0.7062967182404725,
+        "objective_calls": 16208.166666666666,
+        "set_seconds": 1.0894264166666972
+      },
+      "conditioned": {
+        "hypervolume": 2.839079760699185,
+        "nondominated": 5.833333333333333,
+        "mean_direct_cost": 0.716562631197924,
+        "mean_best_set_cost": 0.6442310945197905,
+        "objective_calls": 16114.0,
+        "set_seconds": 1.1729170166666638
+      },
+      "chebyshev": {
+        "hypervolume": 1.8350671446066167,
+        "nondominated": 6.333333333333333,
+        "mean_direct_cost": 1.1499871194058888,
+        "mean_best_set_cost": 0.7106232215989797,
+        "objective_calls": 16110.166666666666,
+        "set_seconds": 1.1409136666666957
+      }
+    }
+  },
+  "means": {
+    "identity": {
+      "hypervolume": 1.0,
+      "nondominated": 1.0,
+      "mean_direct_cost": 1.0,
+      "mean_best_set_cost": 1.0,
+      "objective_calls": 1.0,
+      "set_seconds": 0.007964612499990809
+    },
+    "greedy": {
+      "hypervolume": 6.432003385835621,
+      "nondominated": 14.8125,
+      "mean_direct_cost": 0.417817458044832,
+      "mean_best_set_cost": 0.3894280531001497,
+      "objective_calls": 16292.5625,
+      "set_seconds": 2.0819136562499887
+    },
+    "annealing": {
+      "hypervolume": 7.186840325399087,
+      "nondominated": 17.8125,
+      "mean_direct_cost": 0.38466351648647273,
+      "mean_best_set_cost": 0.35470991855089884,
+      "objective_calls": 21105.0,
+      "set_seconds": 9.700468437499996
+    },
+    "specialists": {
+      "hypervolume": 2.8118325874099175,
+      "nondominated": 6.895833333333334,
+      "mean_direct_cost": 2.19608127479073,
+      "mean_best_set_cost": 0.6628907394034138,
+      "objective_calls": 16217.979166666666,
+      "set_seconds": 2.503324275000004
+    },
+    "conditioned": {
+      "hypervolume": 3.3079035881557557,
+      "nondominated": 6.6875,
+      "mean_direct_cost": 0.6735308128030648,
+      "mean_best_set_cost": 0.6028988877136683,
+      "objective_calls": 16108.604166666668,
+      "set_seconds": 2.4722977583333314
+    },
+    "chebyshev": {
+      "hypervolume": 2.465854838154658,
+      "nondominated": 6.145833333333333,
+      "mean_direct_cost": 1.2110123104197985,
+      "mean_best_set_cost": 0.6648075777544422,
+      "objective_calls": 16103.083333333334,
+      "set_seconds": 2.38684854791667
+    }
+  }
+}

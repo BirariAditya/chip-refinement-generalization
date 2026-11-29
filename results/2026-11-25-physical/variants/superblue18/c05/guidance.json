@@ -1,0 +1,30 @@
+{
+ "guidance_dir": "/home/aditya_birari121_gmail_com/work/guidance/superblue18",
+ "timing_coeff": 0,
+ "congestion_coeff": 0.5,
+ "timing_mode": "sta",
+ "layer_adjustment": 0.5,
+ "max_net_pins": 64,
+ "reference_wns_ps": -93793.90064623294,
+ "nets": 771245,
+ "capacity_per_um2": 7.017543859649123,
+ "capacity_over_macro_per_um2": 0.0,
+ "pitch_um": {
+  "metal1": 0.19,
+  "metal2": 0.19,
+  "metal3": 0.19,
+  "metal4": 0.285
+ },
+ "signal_layers": [
+  "metal2",
+  "metal3",
+  "metal4"
+ ],
+ "macro_blocked_layers": [
+  "metal2",
+  "metal3",
+  "metal4"
+ ],
+ "mean_density_over_capacity": 0.8370039573921519,
+ "cells_over_macro_capacity": 1.0
+}

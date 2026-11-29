@@ -1,0 +1,113 @@
+{
+ "lef": {
+  "routing_layers": [
+   "metal1",
+   "metal2",
+   "metal3",
+   "metal4",
+   "metal5",
+   "metal6"
+  ],
+  "inserted_cuts": [
+   {
+    "cut": "via1",
+    "between": [
+     "metal1",
+     "metal2"
+    ],
+    "half_size_um": 0.0325
+   },
+   {
+    "cut": "via2",
+    "between": [
+     "metal2",
+     "metal3"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via3",
+    "between": [
+     "metal3",
+     "metal4"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via4",
+    "between": [
+     "metal4",
+     "metal5"
+    ],
+    "half_size_um": 0.07
+   },
+   {
+    "cut": "via5",
+    "between": [
+     "metal5",
+     "metal6"
+    ],
+    "half_size_um": 0.07
+   }
+  ],
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ]
+ },
+ "floorplan": {
+  "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.def",
+  "placed_diearea": "( 0 0 ) ( 11336920 6299640 )",
+  "floorplan_diearea": "( 0 0 ) ( 11336920 6299640 )",
+  "placed_rows": 1840,
+  "floorplan_rows": 1840,
+  "placed_pins_identical": true,
+  "components": 795645
+ },
+ "def": {
+  "dropped_tracks": [
+   "TRACKS X 1870 DO 6748 STEP 1680 LAYER metal9 ;",
+   "TRACKS Y 3610 DO 1841 STEP 3420 LAYER metal9 ;",
+   "TRACKS Y 2090 DO 3315 STEP 1900 LAYER metal8 ;",
+   "TRACKS X 1870 DO 6748 STEP 1680 LAYER metal8 ;",
+   "TRACKS X 750 DO 20244 STEP 560 LAYER metal7 ;",
+   "TRACKS Y 2090 DO 3315 STEP 1900 LAYER metal7 ;"
+  ],
+  "moved_pins": {
+   "iccad_clk": {
+    "from": [
+     6391470,
+     6299640
+    ],
+    "to": [
+     6391470,
+     6299360
+    ]
+   }
+  }
+ },
+ "verilog": {
+  "netlist_instances": 792351,
+  "added_instances": 3294,
+  "added_by_cell": {
+   "block_9x9_0": 24,
+   "block_7x9_0": 32,
+   "block_26x9_0": 3109,
+   "block_100x144_0": 125,
+   "block_43x63_0": 4
+  }
+ },
+ "inputs": {
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.lef": "cec6168fe2f793b3f6e5bfc7fbb53b3605ef1d29a67b3c43e634303838b997eb",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.def": "7b1f4d15800b6eb2cfd4f137ad4a1ec97ce5d5259af7be48b0b69bcb541f325b",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.v": "b8804b8ccc4923de65915e6a3e6ef702a8eb68844522eababa897b57696edfe1"
+ },
+ "outputs": {
+  "/home/aditya_birari121_gmail_com/work/runs/sb4/contest-it10/openroad_inputs/superblue4.lef": "ee5a2dbb5ddfbdb06242b280c908f06f8e600e70fca35b6ceccb6bdb090cddfa",
+  "/home/aditya_birari121_gmail_com/work/runs/sb4/contest-it10/openroad_inputs/superblue4.def": "c340eb998937852dc72e62529448ba01b293ba83c7c4587933e12a23f2057f45",
+  "/home/aditya_birari121_gmail_com/work/runs/sb4/contest-it10/openroad_inputs/superblue4.v": "21fa16e4873ad9800a27ee120ccbb208704749373df4a3d5b0768ca1786acfdd"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "295120fa9f4e46013b68f90ed29603827e9768b84844c461c576881baa8e627a",
+  "component_source_sha256": "eb4506a3835a89f78142537d0d6d35d27ad98b63ac2ce1df91ab491598ce6ba9",
+  "benchmark_input_sha256": {
+    "superblue10": {
+      "superblue10/superblue10.def": "ba34a773b87e9080bd9872c91af9aa346bf848d623c81a16897b9aca75f2aa46",
+      "superblue10/superblue10.iccad2015": "d244804731b00d4dd88957497df5afc925508c1d4dd4226a78aee7cc8caa40d2",
+      "superblue10/superblue10.lef": "1d778a77f1c3199af1c857be1f1a0bf9596860f5467dd8b4bfbdb70d4742992d",
+      "superblue10/superblue10.v": "73e2c18fc4dda5cd093dbed053bc46aeb316ba6f016d5b5780342e124aaecb3b"
+    },
+    "superblue16": {
+      "superblue16/superblue16.def": "79ea9131541e5ea5939e2a472771a3080acdab4351e1e4e1f5c5ea9ff9670229",
+      "superblue16/superblue16.iccad2015": "6982731a7b61c2bb2635453f9758b9778659d53b8d2908a14c2cfa5c657f4c03",
+      "superblue16/superblue16.lef": "50751d3865c4225d25a37fd67d419aa0068ff91bf5e25810e233edad8b621799",
+      "superblue16/superblue16.v": "59dd93390c547a2b1e70bc6863abea83da24bb72ded70ade3df0b7e869abe693"
+    },
+    "superblue7": {
+      "superblue7/superblue7.def": "c867b3603f3657af082634826b02d25ab942840b01a566b712c4e69bc95d355d",
+      "superblue7/superblue7.iccad2015": "73aea5127229ea31cbcac15576cf4fc014b8390755cf0764ded67fa3e2e5d0b3",
+      "superblue7/superblue7.lef": "ce3685a5fd1febee77e43c1f5a3a042f62ea61870cb6a98979fd32074c5492f0",
+      "superblue7/superblue7.v": "4b5eda55a58d03e336f616eec86914b54b30795716b390390944e698097fa66c"
+    }
+  },
+  "pythonhashseed": 3,
+  "pythonioencoding": "utf-8"
+}

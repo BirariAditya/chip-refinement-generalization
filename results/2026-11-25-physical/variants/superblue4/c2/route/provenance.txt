@@ -1,0 +1,6 @@
+design=superblue4
+placed_def=/home/aditya_birari121_gmail_com/work/macro-regulator-ext/results/dmp_results/x_c2_superblue4/seed_3_2026-11-26_17-32-10/x_c2_superblue4/seed_3_2026-11-26_17-32-10/superblue4/0_0_43.2377.def
+placed_def_sha256=4dbd0a162a3d7b3c834e7ea5b7df014487bf21aee50447ba613d2bececd57a94
+date=2026-11-27T01:02:45+00:00 host=aditya-chipdiffusion-gpu nproc=16
+research_repo=unknown
+openroad_env=or23 2.0_9990_gbfd0102d7

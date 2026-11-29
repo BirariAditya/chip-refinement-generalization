@@ -1,0 +1,2 @@
+episode	t_env	our_mp_hpwl	our_gp_hpwl	dataset_mp_hpwl	dataset_gp_hpwl	our_regularity	dataset_regularity
+0	0	325751.464017857	392538880.0	166574.27223214283	667198400.0	2167077.1077189753	3051453.5319660786

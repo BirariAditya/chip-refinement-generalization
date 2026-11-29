@@ -1,0 +1,4 @@
+# tag	timing_coeff	congestion_coeff	timing_mode
+paired_t2	2	0	sta
+paired_mean	2	0	sta_mean
+paired_peak	2	0	sta_peak

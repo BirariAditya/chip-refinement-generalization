@@ -1,0 +1,13 @@
+settings.signal_layers	metal2-metal6
+settings.layer_adjustment	0.5
+settings.wire_r_kohm_per_um	0.002535
+settings.wire_c_ff_per_um	0.16
+settings.congestion_iterations	10
+tool.openroad_version	bfd0102d755e211351947d25a58d646d100e25fc
+design.instances	795645
+design.nets	802513
+design.unplaced_instances	0
+placement_parasitics.wns_ps	-46849.521595504484
+placement_parasitics.tns_ps	-83560567.87306443
+placement_parasitics.violating_endpoints	8676
+status	placement_sta_complete

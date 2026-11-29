@@ -1,0 +1,250 @@
+{
+ "rerank": [
+  {
+   "design": "superblue1",
+   "wns_range_ns": 2.905650831053208,
+   "tns_range_us": 0.16432750271633267,
+   "hpwl_range_rel": 0.000755328524542076,
+   "original": 0,
+   "selected": 0,
+   "selected_minus_original": {
+    "wns_ns": 0.0,
+    "tns_us": 0.0,
+    "hpwl_rel": 0.0
+   }
+  },
+  {
+   "design": "superblue3",
+   "wns_range_ns": 1.7644907757130568,
+   "tns_range_us": 2.9768343665637076,
+   "hpwl_range_rel": 0.0017506995802063496,
+   "original": 2,
+   "selected": 2,
+   "selected_minus_original": {
+    "wns_ns": 0.0,
+    "tns_us": 0.0,
+    "hpwl_rel": 0.0
+   }
+  },
+  {
+   "design": "superblue4",
+   "wns_range_ns": 0.9867981987099483,
+   "tns_range_us": 2.1042287698946893,
+   "hpwl_range_rel": 0.0003269850170961597,
+   "original": 2,
+   "selected": 0,
+   "selected_minus_original": {
+    "wns_ns": 0.5278195658320328,
+    "tns_us": 0.05521724233403802,
+    "hpwl_rel": 0.0003269850170961597
+   }
+  },
+  {
+   "design": "superblue5",
+   "wns_range_ns": 14.119891034169996,
+   "tns_range_us": 0.46398781705647707,
+   "hpwl_range_rel": 0.0018661866719220654,
+   "original": 0,
+   "selected": 1,
+   "selected_minus_original": {
+    "wns_ns": 9.81592052085034,
+    "tns_us": 0.002954038791358471,
+    "hpwl_rel": 0.0015798055869127303
+   }
+  }
+ ],
+ "repeater": [
+  {
+   "arm": "superblue1",
+   "before": {
+    "wns_ns": -119.84987224877841,
+    "tns_us": -92.85929991165176,
+    "violating_endpoints": 10351
+   },
+   "geometric": {
+    "wns_ns": -118.92819884451455,
+    "tns_us": -91.70750854536891,
+    "violating_endpoints": 10350,
+    "moved": 143,
+    "d_wns_ns": 0.9216734042638564,
+    "d_tns_us": 1.1517913662828505,
+    "d_tns_rel": -0.012403618887700918
+   },
+   "elmore": {
+    "wns_ns": -119.81877889866155,
+    "tns_us": -92.44598186342046,
+    "violating_endpoints": 10350,
+    "moved": 162,
+    "d_wns_ns": 0.031093350116861984,
+    "d_tns_us": 0.4133180482313037,
+    "d_tns_rel": -0.004451014046245705
+   }
+  },
+  {
+   "arm": "superblue3",
+   "before": {
+    "wns_ns": -145.86764507384942,
+    "tns_us": -70.0199234415777,
+    "violating_endpoints": 8599
+   },
+   "geometric": {
+    "wns_ns": -145.86764507384942,
+    "tns_us": -70.31864515738562,
+    "violating_endpoints": 8593,
+    "moved": 231,
+    "d_wns_ns": 0.0,
+    "d_tns_us": -0.29872171580791473,
+    "d_tns_rel": 0.004266238823542157
+   },
+   "elmore": {
+    "wns_ns": -145.86764507384942,
+    "tns_us": -69.87122469581664,
+    "violating_endpoints": 8592,
+    "moved": 170,
+    "d_wns_ns": 0.0,
+    "d_tns_us": 0.14869874576106668,
+    "d_tns_rel": -0.002123663358260197
+   }
+  },
+  {
+   "arm": "superblue4 (E1)",
+   "before": {
+    "wns_ns": -43.83056051437961,
+    "tns_us": -82.7859912533313,
+    "violating_endpoints": 8678
+   },
+   "geometric": {
+    "wns_ns": -46.849521595504484,
+    "tns_us": -83.56056787306443,
+    "violating_endpoints": 8676,
+    "moved": 161,
+    "d_wns_ns": -3.0189610811248713,
+    "d_tns_us": -0.774576619733125,
+    "d_tns_rel": 0.009356373077213709
+   },
+   "elmore": {
+    "wns_ns": -46.03325720609064,
+    "tns_us": -83.21617497131228,
+    "violating_endpoints": 8675,
+    "moved": 134,
+    "d_wns_ns": -2.202696691711026,
+    "d_tns_us": -0.4301837179809809,
+    "d_tns_rel": 0.00519633468740599
+   }
+  },
+  {
+   "arm": "superblue4 (t2)",
+   "before": {
+    "wns_ns": -34.495872824891194,
+    "tns_us": -67.98515096306801,
+    "violating_endpoints": 8359
+   },
+   "geometric": {
+    "wns_ns": -34.75154386478607,
+    "tns_us": -66.73234020126984,
+    "violating_endpoints": 8338,
+    "moved": 159,
+    "d_wns_ns": -0.25567103989487805,
+    "d_tns_us": 1.2528107617981732,
+    "d_tns_rel": -0.018427711699555482
+   },
+   "elmore": {
+    "wns_ns": -34.49277485856328,
+    "tns_us": -67.15891504427418,
+    "violating_endpoints": 8337,
+    "moved": 123,
+    "d_wns_ns": 0.003097966327914037,
+    "d_tns_us": 0.8262359187938273,
+    "d_tns_rel": -0.0121531820859333
+   }
+  },
+  {
+   "arm": "superblue5",
+   "before": {
+    "wns_ns": -140.50543484245281,
+    "tns_us": -69.74102143431082,
+    "violating_endpoints": 10820
+   },
+   "geometric": {
+    "wns_ns": -140.29450312591507,
+    "tns_us": -69.54302079975605,
+    "violating_endpoints": 10809,
+    "moved": 393,
+    "d_wns_ns": 0.21093171653774334,
+    "d_tns_us": 0.19800063455477357,
+    "d_tns_rel": -0.0028390842359725665
+   },
+   "elmore": {
+    "wns_ns": -140.46911189780076,
+    "tns_us": -69.23555338289589,
+    "violating_endpoints": 10855,
+    "moved": 321,
+    "d_wns_ns": 0.03632294465205632,
+    "d_tns_us": 0.5054680514149368,
+    "d_tns_rel": -0.007247786754758678
+   }
+  }
+ ],
+ "peak": {
+  "paired_t2": {
+   "run": "paired_t2",
+   "complete": true,
+   "congestion_iterations": 10.0,
+   "layer_adjustment": 0.5,
+   "routed_wirelength_m": 102.80443,
+   "total_overflow": 3424305,
+   "signal_layer_overflow": 3118699,
+   "max_h_overflow": 50,
+   "max_v_overflow": 28,
+   "usage_percent": 71.74,
+   "placement_wns_ns": -41.04425954665203,
+   "placement_tns_us": -74.77676990674809,
+   "placement_violating_endpoints": 8303,
+   "gr_wns_ns": -44.08976295167122,
+   "gr_tns_us": -65.00224117189646,
+   "gr_violating_endpoints": 8011,
+   "openroad_wall_h": 3.0205555555555557,
+   "openroad_peak_gb": 7.300662994384766
+  },
+  "paired_mean": {
+   "run": "paired_mean",
+   "complete": true,
+   "congestion_iterations": 10.0,
+   "layer_adjustment": 0.5,
+   "routed_wirelength_m": 102.500763,
+   "total_overflow": 3190545,
+   "signal_layer_overflow": 2940499,
+   "max_h_overflow": 45,
+   "max_v_overflow": 26,
+   "usage_percent": 71.46,
+   "placement_wns_ns": -44.38503253823001,
+   "placement_tns_us": -76.84981392230839,
+   "placement_violating_endpoints": 7957,
+   "gr_wns_ns": -55.53138038294492,
+   "gr_tns_us": -76.91147038713098,
+   "gr_violating_endpoints": 8073,
+   "openroad_wall_h": 3.0436111111111113,
+   "openroad_peak_gb": 7.301410675048828
+  },
+  "paired_peak": {
+   "run": "paired_peak",
+   "complete": true,
+   "congestion_iterations": 10.0,
+   "layer_adjustment": 0.5,
+   "routed_wirelength_m": 101.741762,
+   "total_overflow": 3149948,
+   "signal_layer_overflow": 2907077,
+   "max_h_overflow": 42,
+   "max_v_overflow": 28,
+   "usage_percent": 71.02,
+   "placement_wns_ns": -39.61712380373683,
+   "placement_tns_us": -75.40122169302776,
+   "placement_violating_endpoints": 8323,
+   "gr_wns_ns": -65.1532303663771,
+   "gr_tns_us": -83.28836702276021,
+   "gr_violating_endpoints": 8309,
+   "openroad_wall_h": 2.981388888888889,
+   "openroad_peak_gb": 7.283596038818359
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "guidance_dir": "/home/aditya_birari121_gmail_com/work/guidance/superblue4",
+ "timing_coeff": 2,
+ "congestion_coeff": 0,
+ "timing_mode": "sta_peak",
+ "layer_adjustment": 0.5,
+ "max_net_pins": 64,
+ "reference_wns_ps": -39115.48418500388,
+ "mean_macro_peak": 0.41438688460727713,
+ "macro_peak_quartiles": [
+  0.0013843173339624334,
+  0.3080442939901748,
+  0.42012908725887815,
+  0.4820092031454722,
+  1.0
+ ],
+ "timing_terms": 10938,
+ "timing_terms_negative_slack": 10938,
+ "macros_with_timing_terms": 365
+}

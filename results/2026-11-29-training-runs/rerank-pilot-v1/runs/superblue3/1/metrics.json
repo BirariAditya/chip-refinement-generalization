@@ -1,0 +1,66 @@
+{
+ "design": "superblue3",
+ "stages": {
+  "global_route": {
+   "source": "openroad.log",
+   "routed_wirelength_um": "not_measured",
+   "max_rss_kb": 4421888,
+   "exit_status": 0,
+   "wall_seconds": 212.28,
+   "total_overflow": "not_measured"
+  },
+  "sta_placement_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": -147632.13584956247,
+   "tns_ps": -69861089.28686008,
+   "violating_endpoints": 8651.0
+  },
+  "sta_global_route_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": "not_measured",
+   "tns_ps": "not_measured",
+   "violating_endpoints": "not_measured"
+  }
+ },
+ "openroad_settings": {
+  "settings.signal_layers": "metal2-metal6",
+  "settings.layer_adjustment": 0.5,
+  "settings.wire_r_kohm_per_um": 0.002535,
+  "settings.wire_c_ff_per_um": 0.16,
+  "settings.congestion_iterations": 10.0,
+  "design.instances": 1213253.0,
+  "design.nets": 1224979.0,
+  "design.unplaced_instances": 0.0,
+  "status": "placement_sta_complete"
+ },
+ "provenance": [
+  "design=superblue3",
+  "placed_def=/home/aditya_birari121_gmail_com/work/macro-regulator/dmp_temp_placement/e1_superblue3/seed_3_2026-11-25_15-35-41/superblue3/1.def",
+  "placed_def_sha256=87ce1f1725c92f6993c6bb9a54c7e9412c9853f44bdde27a65cb0d053a576869",
+  "date=2026-11-29T13:30:08+00:00 host=aditya-chipdiffusion-gpu nproc=16",
+  "research_repo=unknown",
+  "openroad_env=or23 2.0_9990_gbfd0102d7"
+ ],
+ "input_changes": {
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ],
+  "dropped_tracks": 6,
+  "moved_pins": {},
+  "added_obstruction_instances": 1879,
+  "floorplan": {
+   "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue3/superblue3.def",
+   "placed_diearea": "( 0 0 ) ( 17686000 5738000 )",
+   "floorplan_diearea": "( 0 0 ) ( 19428640 6299640 )",
+   "placed_rows": 1675,
+   "floorplan_rows": 1840,
+   "placed_pins_identical": true,
+   "components": 1213253
+  }
+ },
+ "complete": false
+}

@@ -1,0 +1,325 @@
+Startpoint: p9988 (input port clocked by mclk)
+Endpoint: A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413087
+          (rising edge-triggered flip-flop clocked by mclk')
+Path Group: mclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock mclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ p9988 (in)
+1034.52 1034.52 v o462051/o (INV_Y40)
+ 451.07 1485.59 ^ FE_OFC52856_n368504/o (INV_Z10)
+ 867.77 2353.36 v FE_OFC52860_n368504/o (INV_Y20)
+  32.56 2385.92 ^ FE_OFC52863_n368504/o (INV_Z20)
+  14.05 2399.97 v FE_OFC52866_n368504/o (INV_Z20)
+  12.65 2412.62 ^ FE_OFC52869_n368504/o (INV_Z10)
+  17.63 2430.26 v FE_OFC52874_n368504/o (INV_Z10)
+  29.37 2459.63 ^ FE_OFC52878_n368504/o (INV_Z10)
+  34.94 2494.57 v FE_OFC52885_n368504/o (INV_Z10)
+ 495.34 2989.91 ^ FE_OFC52890_n368504/o (INV_Z4)
+  61.43 3051.33 v FE_OFC52898_n368504/o (INV_Z10)
+ 471.13 3522.47 v A1_B1_C1_D19_E35_F1_G1_I2_o442417/o56 (block_546x675_104)
+  19.69 3542.15 ^ FE_OFC53467_n400970/o (INV_Z20)
+  11.59 3553.74 v FE_OFC53468_n400970/o (INV_Z20)
+  12.78 3566.53 ^ FE_OFC53469_n400970/o (INV_Z10)
+  86.70 3653.22 v FE_OFC53470_n400970/o (INV_Z10)
+1917.32 5570.54 ^ FE_OFC53471_n400970/o (INV_Y10)
+  61.35 5631.89 v FE_OFC53472_n400970/o (INV_Z10)
+  46.93 5678.82 v A1_B1_C7_D8_E27_F1_G1_I2_o442443/o41 (block_546x675_105)
+ 132.59 5811.41 ^ A1_B1_C7_D16_E12_F7_F1_G1_I2_I1_o406567/o (INV_Z4)
+ 595.38 6406.79 v A1_B1_C7_D16_E12_F7_F1_G1_I2_I1_o405967/o (NOR2_Z1)
+ 811.45 7218.25 ^ A1_B1_C7_D16_E12_F7_F1_G1_I2_I1_o405966/o (NOR2_Z1)
+ 145.01 7363.26 v FE_OFC125878_n446601/o (INV_Z1)
+  39.73 7402.99 ^ FE_OFC125879_n446601/o (INV_Z6)
+  39.88 7442.87 v A1_B1_C7_D16_E12_F7_F1_G1_I2_I1_o406017/o (NOR2_X6)
+  99.07 7541.94 ^ A1_B1_C7_D16_E12_F7_F1_G1_I2_I1_o406597/o (INV_Z6)
+ 249.24 7791.18 ^ A1_B1_C7_D8_E27_F1_G1_I2_o442443/o49 (block_546x675_105)
+ 611.36 8402.54 v FE_OFC53692_n402460/o (INV_Z20)
+  31.50 8434.04 ^ FE_OFC53693_n402460/o (INV_Z20)
+ 687.12 9121.15 v FE_OFC53694_n402460/o (INV_Z20)
+  32.37 9153.52 ^ FE_OFC53695_n402460/o (INV_Z10)
+  27.89 9181.41 v FE_OFC53696_n402460/o (INV_Z10)
+  17.88 9199.29 ^ FE_OFC53697_n402460/o (INV_Z10)
+  23.10 9222.40 ^ A1_B1_C7_D36_E37_F1_G1_I2_o442478/o38 (block_546x684_100)
+ 297.60 9519.99 v FE_OFC53837_n406726/o (INV_Z4)
+  44.26 9564.26 ^ FE_OFC53838_n406726/o (INV_Z10)
+  50.33 9614.59 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o413179/o (INV_Z4)
+5304.68 14919.27 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o412882/o (NOR4_Z1)
+2623.61 17542.88 v FE_OFC107700_n458056/o (INV_Z1)
+ 362.42 17905.30 ^ FE_OFC107701_n458056/o (INV_Z4)
+ 212.65 18117.95 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455800/o (NAND2_Y20)
+ 232.08 18350.04 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455801/o (NAND2_Y20)
+  39.49 18389.52 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455802/o (NAND2_X20)
+  27.63 18417.15 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455803/o (NAND2_Z20)
+  47.26 18464.41 v o441115/o (INV_Z1)
+ 255.18 18719.59 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o455687/o (INV_X2)
+  72.47 18792.06 ^ A1_B1_C7_D63_E51_F1_G1_I2_o442462/o18 (block_1338x2160_145)
+ 195.71 18987.77 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455807/o (NAND2_Y20)
+  25.91 19013.68 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455808/o (NAND2_Z20)
+  32.55 19046.23 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455809/o (NOR2_X20)
+  26.81 19073.04 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455810/o (NAND2_Z20)
+  26.93 19099.96 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455811/o (NOR2_Y20)
+  45.93 19145.89 ^ o441102/o (INV_Y1)
+ 166.11 19312.00 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o455698/o (INV_X2)
+  39.98 19351.97 v A1_B1_C7_D63_E51_F1_G1_I2_o442462/o7 (block_1338x2160_145)
+  87.79 19439.76 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455815/o (NOR2_Y20)
+  25.51 19465.28 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455816/o (NOR2_Z20)
+  28.24 19493.52 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455817/o (NAND2_Y20)
+  26.19 19519.71 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455818/o (NAND2_Z20)
+  31.18 19550.88 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455819/o (NOR2_X20)
+  58.78 19609.66 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o455820/o (NAND2_X20)
+  44.69 19654.36 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o455702/o (NAND4_Z1)
+  33.47 19687.83 v FE_OFC179084_n458167/o (INV_Z1)
+  28.69 19716.52 ^ FE_OFC179085_n458167/o (INV_Z1)
+ 358.43 20074.95 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o412916/o (NAND4_Z1)
+ 189.39 20264.34 ^ FE_OFC187298_n458159/o (INV_Z1)
+ 158.02 20422.35 v FE_OFC187299_n458159/o (INV_Z4)
+1768.90 22191.26 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o412915/o (NOR4_Z1)
+3598.26 25789.52 v FE_OFC193566_n458163/o (INV_Z1)
+ 799.13 26588.64 ^ FE_OFC193567_n458163/o (INV_Z4)
+   0.09 26588.74 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413087/d (DFF_X80)
+        26588.74   data arrival time
+
+3500.00 3500.00   clock mclk' (rise edge)
+   0.00 3500.00   clock network delay (ideal)
+   0.00 3500.00   clock reconvergence pessimism
+        3500.00 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413087/ck (DFF_X80)
+  -1.50 3498.50   library setup time
+        3498.50   data required time
+---------------------------------------------------------
+        3498.50   data required time
+        -26588.74   data arrival time
+---------------------------------------------------------
+        -23090.24   slack (VIOLATED)
+
+
+Startpoint: p9984 (input port clocked by mclk)
+Endpoint: A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414877
+          (rising edge-triggered flip-flop clocked by mclk')
+Path Group: mclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock mclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 v input external delay
+   0.00    0.00 v p9984 (in)
+1689.21 1689.21 ^ o462094/o (INV_Y40)
+  82.10 1771.31 v FE_OFC53327_n400567/o (INV_Z10)
+ 169.82 1941.13 ^ FE_OFC53331_n400567/o (INV_Z10)
+  19.49 1960.61 v FE_OFC53334_n400567/o (INV_Z10)
+  28.68 1989.29 ^ FE_OFC53337_n400567/o (INV_Z10)
+  35.51 2024.81 v FE_OFC53343_n400567/o (INV_Z20)
+  65.30 2090.10 ^ FE_OFC53349_n400567/o (INV_Z10)
+ 641.09 2731.20 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407804/o (INV_Z10)
+  62.98 2794.18 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407621/o (INV_Z20)
+  37.74 2831.92 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407756/o (NOR2_Z1)
+  60.18 2892.10 ^ FE_OFC125914_n449425/o (INV_Z1)
+  25.62 2917.72 v FE_OFC125915_n449425/o (INV_Z8)
+3319.53 6237.25 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451238/o (NOR2_Y1)
+3150.10 9387.35 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451381/o (INV_Y2)
+  99.10 9486.44 v A1_B1_C7_D8_E6_F19_F1_G1_I2_o442538/o34 (block_546x684_100)
+ 378.08 9864.52 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o415061/o (INV_Z4)
+1593.47 11458.00 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414474/o (NAND2_Z02)
+2245.47 13703.46 ^ o441332/o (INV_Y1)
+ 107.51 13810.98 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414168/o (NAND2_Z02)
+ 319.07 14130.05 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414294/o (NAND2_Z02)
+ 192.80 14322.84 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414150/o (NAND2_X3)
+ 631.07 14953.92 ^ o441333/o (INV_Z4)
+5327.37 20281.29 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414197/o (NOR3_Z40)
+5838.59 26119.88 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414397/o (NOR2_X1)
+  15.97 26135.85 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o456501/o (NOR4_Z1)
+  73.83 26209.68 ^ FE_OFC193586_n460498/o (INV_Z1)
+  39.53 26249.21 v FE_OFC193587_n460498/o (INV_Z1)
+ 123.96 26373.17 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414373/o (NOR3_X1)
+ 164.77 26537.95 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414372/o (NAND2_Y01)
+   0.45 26538.39 v A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414877/d (DFF_X80)
+        26538.39   data arrival time
+
+3500.00 3500.00   clock mclk' (rise edge)
+   0.00 3500.00   clock network delay (ideal)
+   0.00 3500.00   clock reconvergence pessimism
+        3500.00 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414877/ck (DFF_X80)
+  -2.50 3497.50   library setup time
+        3497.50   data required time
+---------------------------------------------------------
+        3497.50   data required time
+        -26538.39   data arrival time
+---------------------------------------------------------
+        -23040.89   slack (VIOLATED)
+
+
+Startpoint: p9924 (input port clocked by mclk)
+Endpoint: A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413084
+          (rising edge-triggered flip-flop clocked by mclk')
+Path Group: mclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock mclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ p9924 (in)
+ 448.48  448.48 v o462750/o (INV_X40)
+3150.52 3599.00 ^ FE_OFC53179_n400560/o (INV_Z10)
+  57.37 3656.36 v FE_OFC53182_n400560/o (INV_Z10)
+  20.22 3676.58 ^ FE_OFC53184_n400560/o (INV_Z10)
+  21.05 3697.63 v FE_OFC53186_n400560/o (INV_Z10)
+  24.27 3721.90 ^ FE_OFC53189_n400560/o (INV_Z20)
+  14.20 3736.10 v FE_OFC53191_n400560/o (INV_Z20)
+  24.72 3760.83 ^ FE_OFC53194_n400560/o (INV_Z20)
+ 884.76 4645.59 v FE_OFC53196_n400560/o (INV_Z10)
+  18.88 4664.46 v A1_B1_C7_D36_E37_F1_G1_I2_o442478/o33 (block_546x684_100)
+ 276.40 4940.87 ^ FE_OFC53831_n406721/o (INV_Z4)
+  34.58 4975.45 v FE_OFC53832_n406721/o (INV_Z10)
+  53.25 5028.70 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o413226/o (INV_Z1)
+  25.98 5054.68 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o412941/o (NOR2_Z1)
+4215.59 9270.28 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o412939/o (NOR3_Z1)
+8033.62 17303.90 v FE_OFC107708_n458091/o (INV_Z1)
+ 430.38 17734.28 ^ FE_OFC107709_n458091/o (INV_Z4)
+ 135.12 17869.40 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o412899/o (NOR2_Z2)
+ 386.84 18256.24 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o412898/o (NOR3_X1)
+ 175.54 18431.78 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o412897/o (NAND2_Z01)
+  77.64 18509.42 ^ FE_OFC155288_n458093/o (INV_Z1)
+  38.31 18547.73 v FE_OFC155289_n458093/o (INV_Z8)
+  20.62 18568.35 ^ o441087/o (INV_Z10)
+  87.87 18656.22 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o455798/o (NAND3_Z1)
+  58.26 18714.48 ^ FE_OFC179088_n458188/o (INV_Z1)
+  38.58 18753.06 v FE_OFC179089_n458188/o (INV_Z1)
+ 136.96 18890.02 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_o412922/o (NOR4_Z1)
+4220.48 23110.50 v A1_B1_C7_D63_E51_F1_G1_I2_I1_o412921/o (NAND4_Z1)
+1064.26 24174.76 ^ FE_OFC196772_n458184/o (INV_Z1)
+1357.94 25532.69 v FE_OFC196773_n458184/o (INV_Z1)
+ 829.08 26361.78 v A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413084/d (DFF_X80)
+        26361.78   data arrival time
+
+3500.00 3500.00   clock mclk' (rise edge)
+   0.00 3500.00   clock network delay (ideal)
+   0.00 3500.00   clock reconvergence pessimism
+        3500.00 ^ A1_B1_C7_D63_E51_F1_G1_I2_I1_J1_o413084/ck (DFF_X80)
+  -2.50 3497.50   library setup time
+        3497.50   data required time
+---------------------------------------------------------
+        3497.50   data required time
+        -26361.78   data arrival time
+---------------------------------------------------------
+        -22864.28   slack (VIOLATED)
+
+
+Startpoint: p9984 (input port clocked by mclk)
+Endpoint: A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414875
+          (rising edge-triggered flip-flop clocked by mclk')
+Path Group: mclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock mclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 v input external delay
+   0.00    0.00 v p9984 (in)
+1689.21 1689.21 ^ o462094/o (INV_Y40)
+  82.10 1771.31 v FE_OFC53327_n400567/o (INV_Z10)
+ 169.82 1941.13 ^ FE_OFC53331_n400567/o (INV_Z10)
+  19.49 1960.61 v FE_OFC53334_n400567/o (INV_Z10)
+  28.68 1989.29 ^ FE_OFC53337_n400567/o (INV_Z10)
+  35.51 2024.81 v FE_OFC53343_n400567/o (INV_Z20)
+  65.30 2090.10 ^ FE_OFC53349_n400567/o (INV_Z10)
+ 641.09 2731.20 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407804/o (INV_Z10)
+  62.98 2794.18 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407621/o (INV_Z20)
+  37.74 2831.92 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407756/o (NOR2_Z1)
+  60.18 2892.10 ^ FE_OFC125914_n449425/o (INV_Z1)
+  25.62 2917.72 v FE_OFC125915_n449425/o (INV_Z8)
+3319.53 6237.25 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451238/o (NOR2_Y1)
+3150.10 9387.35 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451381/o (INV_Y2)
+  99.10 9486.44 v A1_B1_C7_D8_E6_F19_F1_G1_I2_o442538/o34 (block_546x684_100)
+ 378.08 9864.52 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o415061/o (INV_Z4)
+1593.47 11458.00 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414474/o (NAND2_Z02)
+2245.47 13703.46 ^ o441332/o (INV_Y1)
+ 107.51 13810.98 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414168/o (NAND2_Z02)
+ 319.07 14130.05 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414294/o (NAND2_Z02)
+ 192.80 14322.84 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414150/o (NAND2_X3)
+ 631.07 14953.92 ^ o441333/o (INV_Z4)
+5327.37 20281.29 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414197/o (NOR3_Z40)
+5647.06 25928.35 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414438/o (NOR2_Z3)
+ 314.59 26242.94 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414093/o (NAND3_Z4)
+   4.42 26247.36 v A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414875/d (DFF_X80)
+        26247.36   data arrival time
+
+3500.00 3500.00   clock mclk' (rise edge)
+   0.00 3500.00   clock network delay (ideal)
+   0.00 3500.00   clock reconvergence pessimism
+        3500.00 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414875/ck (DFF_X80)
+  -2.50 3497.50   library setup time
+        3497.50   data required time
+---------------------------------------------------------
+        3497.50   data required time
+        -26247.36   data arrival time
+---------------------------------------------------------
+        -22749.86   slack (VIOLATED)
+
+
+Startpoint: p9984 (input port clocked by mclk)
+Endpoint: A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414872
+          (rising edge-triggered flip-flop clocked by mclk')
+Path Group: mclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock mclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 v input external delay
+   0.00    0.00 v p9984 (in)
+1689.21 1689.21 ^ o462094/o (INV_Y40)
+  82.10 1771.31 v FE_OFC53327_n400567/o (INV_Z10)
+ 169.82 1941.13 ^ FE_OFC53331_n400567/o (INV_Z10)
+  19.49 1960.61 v FE_OFC53334_n400567/o (INV_Z10)
+  28.68 1989.29 ^ FE_OFC53337_n400567/o (INV_Z10)
+  35.51 2024.81 v FE_OFC53343_n400567/o (INV_Z20)
+  65.30 2090.10 ^ FE_OFC53349_n400567/o (INV_Z10)
+ 641.09 2731.20 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407804/o (INV_Z10)
+  62.98 2794.18 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407621/o (INV_Z20)
+  37.74 2831.92 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o407756/o (NOR2_Z1)
+  60.18 2892.10 ^ FE_OFC125914_n449425/o (INV_Z1)
+  25.62 2917.72 v FE_OFC125915_n449425/o (INV_Z8)
+3319.53 6237.25 ^ A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451238/o (NOR2_Y1)
+3150.10 9387.35 v A1_B1_C7_D8_E6_F19_F1_G1_I2_I1_o451381/o (INV_Y2)
+  99.10 9486.44 v A1_B1_C7_D8_E6_F19_F1_G1_I2_o442538/o34 (block_546x684_100)
+ 378.08 9864.52 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o415061/o (INV_Z4)
+1593.47 11458.00 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414474/o (NAND2_Z02)
+2245.47 13703.46 ^ o441332/o (INV_Y1)
+ 107.51 13810.98 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414168/o (NAND2_Z02)
+ 319.07 14130.05 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414294/o (NAND2_Z02)
+ 192.80 14322.84 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414150/o (NAND2_X3)
+ 631.07 14953.92 ^ o441333/o (INV_Z4)
+5327.37 20281.29 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414197/o (NOR3_Z40)
+5071.48 25352.77 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414097/o (NAND3_X2)
+ 139.88 25492.65 v FE_OFC196784_n459824/o (INV_Z1)
+  51.60 25544.26 ^ FE_OFC196785_n459824/o (INV_Z1)
+ 189.52 25733.77 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o456491/o (NAND4_Y1)
+  78.75 25812.52 ^ FE_OFC199101_n459828/o (INV_Z1)
+  40.63 25853.15 v FE_OFC199102_n459828/o (INV_Z1)
+  76.84 25929.99 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_o414099/o (NAND3_X1)
+ 110.22 26040.21 v A1_B1_C7_D8_E21_F1_G1_I2_I1_o414098/o (NAND2_Y01)
+   0.09 26040.30 v A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414872/d (DFF_X80)
+        26040.30   data arrival time
+
+3500.00 3500.00   clock mclk' (rise edge)
+   0.00 3500.00   clock network delay (ideal)
+   0.00 3500.00   clock reconvergence pessimism
+        3500.00 ^ A1_B1_C7_D8_E21_F1_G1_I2_I1_J1_o414872/ck (DFF_X80)
+  -2.50 3497.50   library setup time
+        3497.50   data required time
+---------------------------------------------------------
+        3497.50   data required time
+        -26040.30   data arrival time
+---------------------------------------------------------
+        -22542.80   slack (VIOLATED)
+
+

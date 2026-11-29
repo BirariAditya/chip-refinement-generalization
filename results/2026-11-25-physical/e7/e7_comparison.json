@@ -1,0 +1,64 @@
+{
+ "tolerance": 0.05,
+ "seed": 3,
+ "runs_per_design": 1,
+ "within_5pct": "4/4",
+ "rows": [
+  {
+   "design": "superblue7",
+   "hpwl_e8": 7.9946,
+   "paper_hpwl_e8": 7.99,
+   "paper_hpwl_spread": 0.06,
+   "hpwl_rel_diff": 0.0006,
+   "regularity_e6": 3.0419,
+   "paper_regularity_e6": 3.04,
+   "regularity_rel_diff": 0.0006,
+   "within_5pct": true,
+   "reference_hpwl_e8": 22.9972,
+   "reference_regularity_e6": 4.2735,
+   "hpwl_vs_reference": -0.6524
+  },
+  {
+   "design": "superblue10",
+   "hpwl_e8": 11.1081,
+   "paper_hpwl_e8": 11.55,
+   "paper_hpwl_spread": 0.27,
+   "hpwl_rel_diff": -0.0383,
+   "regularity_e6": 3.2546,
+   "paper_regularity_e6": 3.25,
+   "regularity_rel_diff": 0.0014,
+   "within_5pct": true,
+   "reference_hpwl_e8": 12.2033,
+   "reference_regularity_e6": 4.2557,
+   "hpwl_vs_reference": -0.0897
+  },
+  {
+   "design": "superblue16",
+   "hpwl_e8": 5.0705,
+   "paper_hpwl_e8": 5.16,
+   "paper_hpwl_spread": 0.05,
+   "hpwl_rel_diff": -0.0173,
+   "regularity_e6": 1.8838,
+   "paper_regularity_e6": 1.87,
+   "regularity_rel_diff": 0.0074,
+   "within_5pct": true,
+   "reference_hpwl_e8": 9.3914,
+   "reference_regularity_e6": 2.7699,
+   "hpwl_vs_reference": -0.4601
+  },
+  {
+   "design": "superblue18",
+   "hpwl_e8": 3.0174,
+   "paper_hpwl_e8": 3.04,
+   "paper_hpwl_spread": 0.02,
+   "hpwl_rel_diff": -0.0074,
+   "regularity_e6": 1.5461,
+   "paper_regularity_e6": 1.54,
+   "regularity_rel_diff": 0.004,
+   "within_5pct": true,
+   "reference_hpwl_e8": 4.3015,
+   "reference_regularity_e6": 2.4432,
+   "hpwl_vs_reference": -0.2985
+  }
+ ]
+}

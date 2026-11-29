@@ -1,0 +1,102 @@
+{
+ "checkpoint": {
+  "path": "large-v2.ckpt",
+  "sha256": "6e6c268e115877c787c6ab34444e8c17a121b2ac9781381003cf14776c70d739",
+  "bytes": 75664722,
+  "top_level_keys": [
+   "grad_scaler",
+   "model",
+   "optim",
+   "step"
+  ]
+ },
+ "config": {
+  "path": "config.yaml",
+  "sha256": "f1f7cf1f49a516454f7d125c574f120947654939f49261cd35fb72f17493e8f9",
+  "task": "v2.61",
+  "method": "finetune_large",
+  "recorded_num_params": 6285058
+ },
+ "upstream_commit": "6973e90ee1afc345b56da486bbf7dc9772ada1a4",
+ "runtime": {
+  "python": "3.10.20",
+  "torch": "2.2.1+cpu",
+  "device": "cpu"
+ },
+ "settings": {
+  "netlists": 3,
+  "max_instance": 400,
+  "timesteps": 100,
+  "seed": 2026,
+  "guidance": "none",
+  "legalization": "none"
+ },
+ "load": {
+  "strict": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "state_dict_tensors": 219,
+  "num_params": 6285058,
+  "num_params_match_config": true
+ },
+ "samples": [
+  {
+   "netlist": 0,
+   "vertices": 400,
+   "edges": 1198,
+   "ports": 0,
+   "reference_hpwl": 92.45717514737044,
+   "reference_legality": 1.0,
+   "trained_seconds": 186.36,
+   "trained_hpwl": 74.87276895763353,
+   "trained_legality": 0.9974837879990149,
+   "trained_ports_unchanged": true,
+   "random_init_seconds": 192.0,
+   "random_init_hpwl": 395.9588183943415,
+   "random_init_legality": 0.5997624976058227,
+   "random_init_ports_unchanged": true
+  },
+  {
+   "netlist": 1,
+   "vertices": 400,
+   "edges": 1556,
+   "ports": 0,
+   "reference_hpwl": 238.57788976456504,
+   "reference_legality": 1.0,
+   "trained_seconds": 196.08,
+   "trained_hpwl": 201.04181555396644,
+   "trained_legality": 0.9988223804756932,
+   "trained_ports_unchanged": true,
+   "random_init_seconds": 192.44,
+   "random_init_hpwl": 486.89007526799105,
+   "random_init_legality": 0.5530438136943432,
+   "random_init_ports_unchanged": true
+  },
+  {
+   "netlist": 2,
+   "vertices": 400,
+   "edges": 1974,
+   "ports": 0,
+   "reference_hpwl": 434.9136847248301,
+   "reference_legality": 1.0,
+   "trained_seconds": 198.46,
+   "trained_hpwl": 427.5209718357073,
+   "trained_legality": 0.9991401644365266,
+   "trained_ports_unchanged": true,
+   "random_init_seconds": 201.89,
+   "random_init_hpwl": 582.4356770298618,
+   "random_init_legality": 0.7295215829966113,
+   "random_init_ports_unchanged": true
+  }
+ ],
+ "summary": {
+  "trained_lower_hpwl_than_random": 3,
+  "trained_higher_legality_than_random": 3,
+  "netlists": 3,
+  "mean_trained_legality": 0.9984821109704116,
+  "mean_random_legality": 0.6274426314322591,
+  "mean_trained_hpwl_over_reference": 0.8784931889734714,
+  "mean_random_hpwl_over_reference": 2.554206086374235
+ },
+ "verified": true
+}

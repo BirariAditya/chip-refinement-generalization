@@ -1,0 +1,6 @@
+design=superblue4
+placed_def=/home/aditya_birari121_gmail_com/work/repeater-pilot-v1/t2-elmore/balanced.def
+placed_def_sha256=2f56b65dfd2c59ced2cc142aa9bd59a4b3a4511ad6edeed5b5aecc6bdc277330
+date=2026-11-29T16:43:51+00:00 host=aditya-chipdiffusion-gpu nproc=16
+research_repo=unknown
+openroad_env=or23 2.0_9990_gbfd0102d7

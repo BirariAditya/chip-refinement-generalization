@@ -1,0 +1,277 @@
+{
+ "selected": "t2",
+ "rows": [
+  {
+   "design": "superblue7",
+   "zeroshot_hpwl_e8": 7.99464128,
+   "zeroshot_regularity_e6": 3.041915959954072,
+   "variants": {
+    "t2": {
+     "hpwl_e8": 7.61026176,
+     "regularity_e6": 3.029504999026382,
+     "hpwl_rel": -0.04807964566985545,
+     "regularity_rel": -0.004079981528443577
+    }
+   },
+   "route": {
+    "zeroshot": null,
+    "t2": null
+   }
+  },
+  {
+   "design": "superblue10",
+   "zeroshot_hpwl_e8": 11.10811008,
+   "zeroshot_regularity_e6": 3.254574843791713,
+   "variants": {
+    "t2": {
+     "hpwl_e8": 10.9570688,
+     "regularity_e6": 3.251002097113092,
+     "hpwl_rel": -0.013597387756531853,
+     "regularity_rel": -0.001097761412811371
+    },
+    "c05": {
+     "hpwl_e8": 11.91301504,
+     "regularity_e6": 3.2539288195167075,
+     "hpwl_rel": 0.07246101759913426,
+     "regularity_rel": -0.00019849728643905884
+    }
+   },
+   "route": {
+    "zeroshot": {
+     "run": "zeroshot",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 278.686671,
+     "total_overflow": 14563946,
+     "signal_layer_overflow": 13285114,
+     "max_h_overflow": 51,
+     "max_v_overflow": 42,
+     "usage_percent": 75.89,
+     "placement_wns_ns": -132.02514992372016,
+     "placement_tns_us": -314.98001771979034,
+     "placement_violating_endpoints": 15600,
+     "gr_wns_ns": -77.36605311947642,
+     "gr_tns_us": -175.96108955331147,
+     "gr_violating_endpoints": 12598,
+     "openroad_wall_h": 10.755833333333333,
+     "openroad_peak_gb": 17.051982879638672
+    },
+    "t2": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 266.828935,
+     "total_overflow": 13615209,
+     "signal_layer_overflow": 12477105,
+     "max_h_overflow": 55,
+     "max_v_overflow": 47,
+     "usage_percent": 73.68,
+     "placement_wns_ns": -148.07709192155016,
+     "placement_tns_us": -319.569167913869,
+     "placement_violating_endpoints": 15497,
+     "gr_wns_ns": -182.9117621809928,
+     "gr_tns_us": -281.9425135385245,
+     "gr_violating_endpoints": 13106,
+     "openroad_wall_h": 11.356388888888889,
+     "openroad_peak_gb": 16.747081756591797
+    },
+    "c05": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 287.67935,
+     "total_overflow": 17625271,
+     "signal_layer_overflow": 16066471,
+     "max_h_overflow": 63,
+     "max_v_overflow": 45,
+     "usage_percent": 79.38,
+     "placement_wns_ns": -68.76928182464326,
+     "placement_tns_us": -274.51475034467876,
+     "placement_violating_endpoints": 16279,
+     "gr_wns_ns": -73.78776700761591,
+     "gr_tns_us": -196.46689179353416,
+     "gr_violating_endpoints": 11753,
+     "openroad_wall_h": 13.501944444444444,
+     "openroad_peak_gb": 17.100082397460938
+    }
+   }
+  },
+  {
+   "design": "superblue16",
+   "zeroshot_hpwl_e8": 5.07048192,
+   "zeroshot_regularity_e6": 1.8838021166996752,
+   "variants": {
+    "t2": {
+     "hpwl_e8": 5.04701952,
+     "regularity_e6": 1.921955328618981,
+     "hpwl_rel": -0.004627252472285681,
+     "regularity_rel": 0.02025330133196168
+    },
+    "c05": {
+     "hpwl_e8": 5.09602304,
+     "regularity_e6": 1.8691754487626684,
+     "hpwl_rel": 0.005037217448553788,
+     "regularity_rel": -0.007764439697430792
+    },
+    "t05": {
+     "hpwl_e8": 5.13613568,
+     "regularity_e6": 1.8751037712599796,
+     "hpwl_rel": 0.012948228794788852,
+     "regularity_rel": -0.004617441164645686
+    }
+   },
+   "route": {
+    "zeroshot": {
+     "run": "zeroshot",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 127.701226,
+     "total_overflow": 7286530,
+     "signal_layer_overflow": 6178002,
+     "max_h_overflow": 44,
+     "max_v_overflow": 30,
+     "usage_percent": 90.61,
+     "placement_wns_ns": -30.775805015537117,
+     "placement_tns_us": -115.43979780981317,
+     "placement_violating_endpoints": 17656,
+     "gr_wns_ns": -43.67580430653106,
+     "gr_tns_us": -56.84742791345343,
+     "gr_violating_endpoints": 14085,
+     "openroad_wall_h": 4.146944444444444,
+     "openroad_peak_gb": 8.519882202148438
+    },
+    "t2": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 130.640927,
+     "total_overflow": 7308797,
+     "signal_layer_overflow": 6135938,
+     "max_h_overflow": 46,
+     "max_v_overflow": 37,
+     "usage_percent": 91.29,
+     "placement_wns_ns": -31.816355772207316,
+     "placement_tns_us": -118.84752893820405,
+     "placement_violating_endpoints": 17115,
+     "gr_wns_ns": -38.277562453004066,
+     "gr_tns_us": -85.41832357877865,
+     "gr_violating_endpoints": 15442,
+     "openroad_wall_h": 4.229166666666667,
+     "openroad_peak_gb": 8.604019165039062
+    },
+    "c05": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 130.321422,
+     "total_overflow": 7406743,
+     "signal_layer_overflow": 6166920,
+     "max_h_overflow": 44,
+     "max_v_overflow": 34,
+     "usage_percent": 90.92,
+     "placement_wns_ns": -31.592449545314594,
+     "placement_tns_us": -129.2134402319789,
+     "placement_violating_endpoints": 18149,
+     "gr_wns_ns": -36.959285409920994,
+     "gr_tns_us": -70.95255568856373,
+     "gr_violating_endpoints": 14573,
+     "openroad_wall_h": 4.3975,
+     "openroad_peak_gb": 8.597766876220703
+    }
+   }
+  },
+  {
+   "design": "superblue18",
+   "zeroshot_hpwl_e8": 3.01736416,
+   "zeroshot_regularity_e6": 1.5461259020132196,
+   "variants": {
+    "t2": {
+     "hpwl_e8": 3.02516672,
+     "regularity_e6": 1.5397608407834094,
+     "hpwl_rel": 0.002585886086749367,
+     "regularity_rel": -0.004116780671950648
+    },
+    "c05": {
+     "hpwl_e8": 3.02298464,
+     "regularity_e6": 1.542991007355563,
+     "hpwl_rel": 0.0018627118577561053,
+     "regularity_rel": -0.002027580453554667
+    },
+    "t05": {
+     "hpwl_e8": 3.0523536,
+     "regularity_e6": 1.541520368026238,
+     "hpwl_rel": 0.0115960282367773,
+     "regularity_rel": -0.0029787574097198677
+    }
+   },
+   "route": {
+    "zeroshot": {
+     "run": "zeroshot",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 79.778231,
+     "total_overflow": 10434529,
+     "signal_layer_overflow": 7467126,
+     "max_h_overflow": 46,
+     "max_v_overflow": 39,
+     "usage_percent": 111.87,
+     "placement_wns_ns": -23.090237277756387,
+     "placement_tns_us": -26.346524464315735,
+     "placement_violating_endpoints": 9436,
+     "gr_wns_ns": -7.170003257783719,
+     "gr_tns_us": -2.30605473916512,
+     "gr_violating_endpoints": 1449,
+     "openroad_wall_h": 2.388333333333333,
+     "openroad_peak_gb": 6.516452789306641
+    },
+    "t2": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 79.531712,
+     "total_overflow": 10145387,
+     "signal_layer_overflow": 7463842,
+     "max_h_overflow": 52,
+     "max_v_overflow": 40,
+     "usage_percent": 111.56,
+     "placement_wns_ns": -23.1387176086173,
+     "placement_tns_us": -29.261951567605138,
+     "placement_violating_endpoints": 9887,
+     "gr_wns_ns": -10.216079537883616,
+     "gr_tns_us": -2.8588285658770474,
+     "gr_violating_endpoints": 1023,
+     "openroad_wall_h": 2.4019444444444447,
+     "openroad_peak_gb": 6.512733459472656
+    },
+    "c05": {
+     "run": "route",
+     "complete": true,
+     "congestion_iterations": 10.0,
+     "layer_adjustment": 0.5,
+     "routed_wirelength_m": 80.202009,
+     "total_overflow": 10393499,
+     "signal_layer_overflow": 7468211,
+     "max_h_overflow": 47,
+     "max_v_overflow": 34,
+     "usage_percent": 112.74,
+     "placement_wns_ns": -42.07401715916603,
+     "placement_tns_us": -25.54924321884755,
+     "placement_violating_endpoints": 8506,
+     "gr_wns_ns": -10.27657514640623,
+     "gr_tns_us": -3.081201384702581,
+     "gr_violating_endpoints": 1451,
+     "openroad_wall_h": 2.2969444444444442,
+     "openroad_peak_gb": 6.516765594482422
+    }
+   }
+  }
+ ]
+}

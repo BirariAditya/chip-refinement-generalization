@@ -1,0 +1,5 @@
+run	design	wns_ns	start	start_type	end	end_type
+results/2026-11-25-physical/superblue4/maskregulate-it10	superblue4	-58.898724120126644	p31112	input	A1_B8_C44_o371580	register
+results/2026-11-25-physical/variants/superblue4/ctrl/route	superblue4	-53.791662679714136	p31060	input	A1_B2_C5_C44_o301534	register
+results/2026-11-25-physical/variants/superblue4/ctrl_r2/route	superblue4	-49.43971276816228	p31072	input	A1_B8_C44_o371580	register
+results/2026-11-25-physical/variants/superblue4/ctrl_r3/route	superblue4	-30.887946422808454	A1_B2_C5_D15_o413181	register	A1_B8_C44_o371537	register

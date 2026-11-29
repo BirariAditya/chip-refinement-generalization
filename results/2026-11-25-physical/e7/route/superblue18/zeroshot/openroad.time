@@ -1,0 +1,23 @@
+	Command being timed: "/home/aditya_birari121_gmail_com/.local/bin/micromamba run -n or23 openroad -exit -no_init /home/aditya_birari121_gmail_com/work/scripts/physical_v4/flow_superblue.tcl"
+	User time (seconds): 8417.87
+	System time (seconds): 6.80
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:23:18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6832996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1755472
+	Voluntary context switches: 56
+	Involuntary context switches: 72690
+	Swaps: 0
+	File system inputs: 288
+	File system outputs: 2425424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

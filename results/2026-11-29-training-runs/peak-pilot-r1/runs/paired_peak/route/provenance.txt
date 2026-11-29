@@ -1,0 +1,6 @@
+design=superblue4
+placed_def=/home/aditya_birari121_gmail_com/work/peak-pilot-r1/ext/results/dmp_results/x_paired_peak_superblue4/seed_3_2026-11-29_13-07-46/x_paired_peak_superblue4/seed_3_2026-11-29_13-07-46/superblue4/0_0_39.2539.def
+placed_def_sha256=805bb2d2e9c608e408849978b19b9aead54647e9e31c23bd7ceea9a9a4ee04bf
+date=2026-11-29T16:19:03+00:00 host=aditya-chipdiffusion-gpu nproc=16
+research_repo=unknown
+openroad_env=or23 2.0_9990_gbfd0102d7

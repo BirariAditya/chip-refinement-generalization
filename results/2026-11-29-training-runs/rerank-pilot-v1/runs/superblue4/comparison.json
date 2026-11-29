@@ -1,0 +1,43 @@
+{
+  "design": "superblue4",
+  "run": "e1_superblue4",
+  "seed": "seed_3_2026-11-25_10-59-52",
+  "stage": "placement_parasitics",
+  "original": 2,
+  "selected": 0,
+  "candidates": [
+    {
+      "id": 0,
+      "hpwl": 406659200.0,
+      "def": "/home/aditya_birari121_gmail_com/work/macro-regulator/dmp_temp_placement/e1_superblue4/seed_3_2026-11-25_10-59-52/superblue4/0.def",
+      "sha256": "084e33de2e059d6b1d7d37f6d0734d1ac0559f5f4b91a4e18eff6475ff2c0ee8",
+      "macro_sha256": "d0341fea15e87abd1a86540195704f14e292ee2fa34c17fa3d5178f9471584f7",
+      "wns_ns": -43.30274094854758,
+      "tns_us": -82.73077401099727,
+      "endpoints": 8498,
+      "sta_wall_s": 134.48
+    },
+    {
+      "id": 1,
+      "hpwl": 406550432.0,
+      "def": "/home/aditya_birari121_gmail_com/work/macro-regulator/dmp_temp_placement/e1_superblue4/seed_3_2026-11-25_10-59-52/superblue4/1.def",
+      "sha256": "810cf70047ba9af8afc4ae9e8bc576f3e4533d6e5e5868e49e215512bb2f4f39",
+      "macro_sha256": "d0341fea15e87abd1a86540195704f14e292ee2fa34c17fa3d5178f9471584f7",
+      "wns_ns": -44.28953914725753,
+      "tns_us": -84.83500278089195,
+      "endpoints": 8497,
+      "sta_wall_s": 134.25
+    },
+    {
+      "id": 2,
+      "hpwl": 406526272.0,
+      "def": "/home/aditya_birari121_gmail_com/work/macro-regulator/dmp_temp_placement/e1_superblue4/seed_3_2026-11-25_10-59-52/superblue4/2.def",
+      "sha256": "b2ebc0d551fdf513f9bf68c9a5e41711aefdeaf327b11517c143e0114ed9d666",
+      "macro_sha256": "d0341fea15e87abd1a86540195704f14e292ee2fa34c17fa3d5178f9471584f7",
+      "wns_ns": -43.83056051437961,
+      "tns_us": -82.7859912533313,
+      "endpoints": 8678,
+      "sta_wall_s": 134.4
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+design=superblue4
+placed_def=/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.def
+placed_def_sha256=7b1f4d15800b6eb2cfd4f137ad4a1ec97ce5d5259af7be48b0b69bcb541f325b
+date=2026-11-26T04:32:47+00:00 host=aditya-chipdiffusion-gpu nproc=16
+research_repo=unknown
+openroad_env=or23 2.0_9990_gbfd0102d7

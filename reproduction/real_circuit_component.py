@@ -1,4 +1,4 @@
-"""Execute official parser, masks, environment steps and policy on superblue18.
+"""Execute official parser, masks, environment steps and policy on a superblue design.
 
 This component experiment skips unavailable DREAMPlace initialization/evaluation.
 It is not a reproduction of the paper's global HPWL or routed PPA experiment.
@@ -21,6 +21,29 @@ from types import SimpleNamespace
 
 def json_text(value):
     return json.dumps(value, indent=2, default=lambda x: x.item())+'\n'
+
+
+def source_provenance(source):
+    git = ['git', f'--git-dir={source / ".git"}']
+    commit = subprocess.check_output(git + ['rev-parse', 'HEAD'], text=True).strip()
+    tree = subprocess.check_output(git + ['ls-tree', '-r', '-z', commit, '--', 'src', 'utils', 'config'])
+    different = []
+    for entry in tree.split(b'\0'):
+        if not entry:
+            continue
+        metadata, name = entry.split(b'\t', 1)
+        kind, expected = metadata.split()[1:]
+        path = source / name.decode('utf-8')
+        if kind != b'blob' or not path.is_file():
+            different.append(name.decode('utf-8'))
+            continue
+        contents = path.read_bytes()
+        variants = (contents, contents.replace(b'\r\n', b'\n')) if path.suffix in ('.py', '.sh', '.yaml', '.yml') else (contents,)
+        if all(hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest().encode() != expected for data in variants):
+            different.append(name.decode('utf-8'))
+    if not tree:
+        raise RuntimeError('The upstream commit has no src, utils or config entries')
+    return commit, '\n'.join(different)
 
 
 def geometry(positions, grid):
@@ -63,9 +86,12 @@ def main():
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--benchmark', default='superblue18')
+    parser.add_argument('--benchmark-root', type=Path,
+                        help='Parent directory for benchmark inputs; defaults to the upstream benchmark directory.')
     parser.add_argument('--canvas-mode', choices=['native', 'full'], default='native')
     cli = parser.parse_args()
     source = cli.source.resolve()
+    source_commit, source_tracked_diff = source_provenance(source)
     output = cli.output_dir.resolve()
     output.mkdir(parents=True, exist_ok=True)
     sys.path[:0] = [str(source/'src'), str(source)]
@@ -94,7 +120,7 @@ def main():
 
     config = yaml.safe_load((source/'config/default.yaml').read_text())
     config.update(device='cpu', use_cuda=False, ROOT_DIR=str(source),
-                  BENCHMARK_DIR=str(source/'benchmark'), use_reward_scaling=False)
+                  BENCHMARK_DIR=str((cli.benchmark_root or source/'benchmark').resolve()), use_reward_scaling=False)
     args = SimpleNamespace(**config)
     random.seed(args.seed)
     np.random.seed(args.seed)
@@ -219,8 +245,8 @@ def main():
     result = {
         'scope': 'real_circuit_original_policy_and_environment_component_experiment',
         'not_full_paper_reproduction': True,
-        'source_commit': subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip(),
-        'source_tracked_diff': subprocess.check_output(['git','-C',str(source),'diff','--stat'],text=True).strip(),
+        'source_commit': source_commit,
+        'source_tracked_diff': source_tracked_diff,
         'benchmark': cli.benchmark, 'selected_modules': problem.node_cnt,
         'selected_macro_nets': problem.net_cnt, 'full_def_instances': len(problem.database['nodes']),
         'selected_module_definition': 'upstream largest 512 instances by area',
@@ -257,7 +283,7 @@ def main():
         for x,y,w,h in positions.values():
             ax.add_patch(Rectangle((x,y),w,h,facecolor='#2c6eab',edgecolor='#123450',linewidth=.2,alpha=.75))
         ax.set(xlim=(0,canvas),ylim=(0,canvas),aspect='equal',title=title,xlabel='Grid x',ylabel='Grid y')
-    fig.suptitle('superblue18: original mask/policy component execution; no DREAMPlace or routing',fontsize=11)
+    fig.suptitle(f'{cli.benchmark}: original mask/policy component execution; no DREAMPlace or routing',fontsize=11)
     fig.tight_layout()
     fig.savefig(str(output/'real_circuit_macro_pass.png'),dpi=140)
     print(json_text(result),flush=True)

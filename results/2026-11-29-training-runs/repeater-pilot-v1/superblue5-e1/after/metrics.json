@@ -1,0 +1,97 @@
+{
+ "design": "superblue5",
+ "stages": {
+  "global_route": {
+   "source": "openroad.log",
+   "routed_wirelength_um": "not_measured",
+   "max_rss_kb": 3827296,
+   "exit_status": 0,
+   "wall_seconds": 178.32999999999998,
+   "total_overflow": "not_measured"
+  },
+  "sta_placement_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": -140294.50312591507,
+   "tns_ps": -69543020.79975605,
+   "violating_endpoints": 10809.0
+  },
+  "sta_global_route_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": "not_measured",
+   "tns_ps": "not_measured",
+   "violating_endpoints": "not_measured"
+  }
+ },
+ "openroad_settings": {
+  "settings.signal_layers": "metal2-metal6",
+  "settings.layer_adjustment": 0.5,
+  "settings.wire_r_kohm_per_um": 0.002535,
+  "settings.wire_c_ff_per_um": 0.16,
+  "settings.congestion_iterations": 10.0,
+  "design.instances": 1086888.0,
+  "design.nets": 1100825.0,
+  "design.unplaced_instances": 0.0,
+  "status": "placement_sta_complete"
+ },
+ "provenance": [
+  "design=superblue5",
+  "placed_def=/home/aditya_birari121_gmail_com/work/repeater-pilot-v1/superblue5-e1/balanced.def",
+  "placed_def_sha256=4eba593bf763e1a76deb1d8910860d03e8e0a94a293dae74d032223a7c5822f3",
+  "date=2026-11-29T16:43:58+00:00 host=aditya-chipdiffusion-gpu nproc=16",
+  "research_repo=unknown",
+  "openroad_env=or23 2.0_9990_gbfd0102d7"
+ ],
+ "input_changes": {
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ],
+  "dropped_tracks": 6,
+  "moved_pins": {
+   "iccad_clk": {
+    "from": [
+     9699310,
+     8652600
+    ],
+    "to": [
+     9699310,
+     8652460
+    ]
+   },
+   "p6877": {
+    "from": [
+     19746762,
+     5838820
+    ],
+    "to": [
+     18805820,
+     5838820
+    ]
+   },
+   "p7036": {
+    "from": [
+     19746762,
+     6178767
+    ],
+    "to": [
+     18805820,
+     6178767
+    ]
+   }
+  },
+  "added_obstruction_instances": 1578,
+  "floorplan": {
+   "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue5/superblue5.def",
+   "placed_diearea": "( 0 0 ) ( 16868000 7762000 )",
+   "floorplan_diearea": "( 0 0 ) ( 18806200 8652600 )",
+   "placed_rows": 2267,
+   "floorplan_rows": 2528,
+   "placed_pins_identical": true,
+   "components": 1086888
+  }
+ },
+ "complete": false
+}

@@ -1,0 +1,24 @@
+{
+  "canvas_mode": "native",
+  "place_grid": 206,
+  "raw_reference_grid": {
+    "out_of_bounds_count": 88,
+    "overlap_pair_count": 156,
+    "rectangle_area_fraction": 0.5983598831181073,
+    "legal_rectangle_geometry": false,
+    "upstream_macro_hpwl": 205181.9330357142,
+    "independent_macro_hpwl": 314115.751339286,
+    "hpwl_implementations_agree": false,
+    "upstream_regularity": 1909520.7139312408
+  },
+  "legal_start": {
+    "out_of_bounds_count": 0,
+    "overlap_pair_count": 0,
+    "rectangle_area_fraction": 0.5983598831181073,
+    "legal_rectangle_geometry": true,
+    "upstream_macro_hpwl": 330788.4174107139,
+    "independent_macro_hpwl": 452879.37294642814,
+    "hpwl_implementations_agree": false,
+    "upstream_regularity": 2338872.8774529947
+  }
+}

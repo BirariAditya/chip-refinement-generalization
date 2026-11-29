@@ -1,0 +1,641 @@
+\documentclass{article}
+\usepackage{main}
+\usepackage[hyphens]{url}
+\usepackage{graphicx}
+\urlstyle{rm}
+\def\UrlFont{\rm}
+\usepackage{caption}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{natbib}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{arrows.meta,positioning}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\sbx}[1]{superblue#1}
+
+\title{Timing- and Congestion-Aware Masks for an RL Macro Regulator:\\ A Physical Evaluation on ICCAD 2015 Superblue}
+
+\renewcommand{\undertitle}{Final Project Report}
+\renewcommand{\shorttitle}{Timing- and Congestion-Aware Masks for an RL Macro Regulator}
+
+\author{{Pratyush Mohata} \\
+	2023A3PS0690P\\
+    Electrical \& Electronics Engg., BITS Pilani
+	\And
+    {Aditya Birari} \\
+	2023A3PS0700P\\
+    Electrical \& Electronics Engg., BITS Pilani
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+MaskRegulate \citep{xue2024maskregulate} uses a reinforcement-learning (RL) policy to \emph{regulate}
+an existing macro placement, optimising half-perimeter wirelength (HPWL) and regularity. Timing and
+routing congestion never enter its decision. We ask whether they can be added without retraining, by
+giving the released policy two extra masks at inference time: a \emph{TimingMask} built from
+static-timing slack on the full netlist, and a \emph{CongestionMask} built from RUDY demand and
+LEF routing capacity. We built an open physical flow (DREAMPlace, OpenROAD global routing and OpenSTA)
+for the ICCAD 2015 Superblue benchmarks, documented and fixed seven input defects, and
+evaluated every placement under one fixed protocol. MaskRegulate reproduces within 5\% of the
+published HPWL and regularity on all four training chips and all four unseen chips. Four routed
+unmasked runs on superblue4 set the noise floor, and it is wide for timing (28\,ns of WNS). Against it, a
+strong timing mask ($\lambda_t=2$) lowered routed wirelength and overflow below every unmasked run in
+all three of its runs (means $-2.3\%$ and $-12\%$), while none showed a timing gain beyond the
+control range. A mild congestion mask that
+looked best on all four routed metrics in its first run reversed on a repeat. Combining both masks was
+worse than either alone. The timing-mask setting selected on superblue4 by a rule fixed in advance kept
+HPWL on the unseen chips ($-4.8\%$ to $+0.3\%$). Routed, it reduced wirelength and overflow by 4--6\% on
+superblue10 but made WNS and TNS markedly worse there, and it gave no gain on superblue16 or
+superblue18; the runner-up congestion setting transferred no better. Two further pilots on the
+training chips, choosing among the regulator's three cell placements and moving critical inverters
+into free sites, changed TNS by at most 1.8\%. The masks extend net coverage.
+Across four unmasked superblue4 routes, three worst paths began at input ports and one at a register.
+\end{abstract}
+
+\keywords{Macro placement \and Reinforcement learning \and Timing-driven placement \and Routing congestion \and OpenROAD}
+
+%=====================================================================================================
+\section{Introduction}
+
+Macro placement fixes the positions of large blocks (memories and IP cores) before standard cells are
+placed around them. Because macros are large and highly connected, their positions largely decide
+wirelength, routing congestion and timing. Since the RL placer of \citet{mirhoseini2021graph}, many
+learning-based placers have built layouts macro by macro from an empty canvas
+\citep{lai2022maskplace}. These placers make early irreversible decisions with incomplete
+information, and their proxy gains do not always survive routing and timing \citep{cheng2023assessment}.
+
+MaskRegulate \citep{xue2024maskregulate} changes the RL agent's job. It starts from a complete
+DREAMPlace \citep{lin2021dreamplace} placement and moves each macro once, so every action's effect on
+HPWL and regularity can be computed exactly. Its reward and masks cover only those two objectives.
+The authors list overlooking global wirelength and timing during training as a limitation, and their
+own results show weaker WNS and TNS ranks than wirelength ranks.
+
+Our mid-semester report proposed adding timing and congestion to the regulator (Direction~1) and
+conditioning it on designer preferences (Direction~2). This report evaluates Direction~1 on real
+physical inputs. Retraining was out of scope for the time and compute available, so we test the
+cheapest version of the idea: \emph{inference-time} masks added to the released policy's action filter.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+  \item An open, reproducible physical flow for ICCAD 2015 Superblue: DREAMPlace placement, OpenROAD
+  global routing and OpenSTA setup timing. It includes a documented audit of seven input defects and
+  the fix applied to each (Section~\ref{sec:flow}).
+  \item A reproduction of MaskRegulate on all eight Superblue chips: within 5\% of the paper on four
+  training chips (E1) and four unseen chips (E7 zero-shot), plus the first routed and timed
+  MaskRegulate baseline in an open flow (Section~\ref{sec:res-base}).
+  \item TimingMask and CongestionMask, added to the released policy without retraining, and a
+  eight-setting ablation on superblue4 with routed metrics, repeats of the two leading settings and a
+  noise floor from four routed unmasked runs (E2--E4, Sections~\ref{sec:res-masks}
+  and~\ref{sec:res-follow}).
+  \item A transfer test: one mask setting, chosen on superblue4 by a rule fixed beforehand, evaluated
+  on the four unseen chips, three of them routed (E7, Section~\ref{sec:res-e7}).
+\end{enumerate}
+
+%=====================================================================================================
+\section{Background}
+\label{sec:bg}
+
+\paragraph{Netlist, HPWL and regularity.} A netlist is a hypergraph whose nets $e$ connect pin sets
+$P_e$ on macros, standard cells and I/O ports. The half-perimeter wirelength sums, over nets, the
+width plus height of each net's pin bounding box. MaskRegulate's regularity of macro $i$ with
+lower-left corner $(x_i,y_i)$ and size $w_i\times h_i$ on a canvas $X\times Y$ is
+\begin{equation}
+\mathrm{Reg}_i=\min\{x_i,\,X-x_i-w_i\}+\min\{y_i,\,Y-y_i-h_i\},
+\end{equation}
+the distance to the nearest vertical and horizontal edges. It is summed over macros, and lower is better.
+
+\paragraph{Timing and congestion.} Static timing analysis gives each endpoint a \emph{slack}, its
+required time minus its arrival time. The worst negative slack (WNS) is the minimum slack, and the
+total negative slack (TNS) sums all negative slacks. For both, closer to zero is better. Global routing
+assigns nets to a grid of routing tiles with a per-layer capacity. \emph{Overflow} is the demand above
+that capacity. RUDY \citep{spindler2007rudy} estimates demand before routing, by spreading each net's
+HPWL uniformly over its bounding box.
+
+\paragraph{MaskRegulate.} An episode visits the macros in a fixed order. For the current macro the
+environment builds three $224\times224$ masks over candidate grid cells $a$. The \emph{WireMask}
+$W(a)$ is the exact HPWL change of the nets joining it to other macros. The \emph{RegularMask} $R(a)$
+is the regularity change. The \emph{PositionMask} $P(a)$ marks infeasible cells. A ResNet policy,
+trained with PPO \citep{schulman2017ppo} on superblue1/3/4/5, scores the cells. At inference the actor
+first forms
+\begin{equation}
+M(a)=0.7\,W(a)+0.3\,R(a)+10\,P(a),
+\label{eq:filter}
+\end{equation}
+keeps the cells with $M(a)\le\min_{a'}M(a')+1$, and picks the policy's best cell among them. After all
+macros move, DREAMPlace re-places the standard cells around them.
+
+%=====================================================================================================
+\section{Method: inference-time timing and congestion masks}
+\label{sec:method}
+
+\paragraph{What the regulator cannot see.} On superblue4, MaskRegulate's 512 ``macros'' include 196
+large standard cells (NOR4 and NAND4 of drive Z80). Its WireMask counts only nets joining at least two
+of these 512 objects: 576 of the chip's 802{,}513 nets. It models no I/O port, so input-to-register
+paths can include nets absent from the action filter.
+
+\paragraph{Extended filter.} We add two masks to Eq.~\eqref{eq:filter} without changing the policy:
+\begin{equation}
+M'(a)=M(a)+\lambda_t\,T(a)+\lambda_c\,C(a).
+\label{eq:ext}
+\end{equation}
+With $\lambda_t=\lambda_c=0$ the code path is unchanged. Both masks are scaled to $[0,1]$ per macro,
+so $\lambda$ is comparable to the filter's tolerance of 1.
+
+\paragraph{TimingMask.} For macro $i$ at candidate cell $a$, let $p(a)$ be the location of its pin
+$p$, and let $B_p$ be the bounding box of the other pins on $p$'s net, including cells, macros and I/O
+ports. Then
+\begin{equation}
+T(a)=\sum_{p\in\text{pins}(i)} w_p\; d_1\!\big(p(a),B_p\big),
+\end{equation}
+where $d_1$ is the Manhattan distance from a point to a box. Two weightings are tested. In the
+\emph{sta} mode, $w_p=\min(1,\mathrm{slack}_p/\mathrm{WNS})$ for pins with negative slack and 0
+otherwise. In the \emph{unweighted} mode, $w_p=1$ for all pins, which needs no STA. Nets with more
+than 64 pins are skipped.
+
+\paragraph{CongestionMask.} RUDY demand $\rho(g)$ is computed for every signal net on a grid $g$.
+Routing capacity comes from the LEF: the sum of $1/\text{pitch}$ over the signal layers, derated by
+the router's layer adjustment of 0.5. Macros block metal1--4 (their OBS layers), so over a macro only
+metal5--6 remain. On superblue4 this gives 10.5 and 3.5\,$\mu$m/$\mu$m$^2$ respectively. The mask is
+the demand inside the macro's footprint $F(i,a)$ that exceeds the capacity left over a macro:
+\begin{equation}
+C(a)=\sum_{g\in F(i,a)}\max\big(0,\rho(g)-\kappa_{\mathrm{over}}\big)\,|g|.
+\end{equation}
+
+\paragraph{Guidance extraction.} Both masks are built from the regulator's own starting placement,
+the DREAMPlace reference. OpenROAD loads that placement, runs placement-parasitics STA, and dumps every
+signal net's bounding box, and each macro pin's slack and other-pin box
+(\texttt{extract\_guidance.tcl}). This takes 4--10\,min per chip. The mask code is
+\texttt{regulator\_guidance.py}. A patch generator (\texttt{make\_regulator\_ext.py}) adds three
+hooks to a copy of the pinned MaskRegulate checkout and asserts that every patch anchor is unique.
+
+%=====================================================================================================
+\section{Physical flow and experimental setup}
+\label{sec:flow}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=0.35cm, box/.style={draw, rounded corners=2pt, align=center,
+  font=\footnotesize, minimum height=1.05cm, text width=2.25cm, fill=blue!4}, new/.style={box, fill=orange!15},
+  arr/.style={-{Latex[length=2mm]}, thick}]
+\node[box] (in) {ICCAD 2015\\LEF/DEF/Verilog\\Liberty/SDC};
+\node[box, right=of in] (dp) {DREAMPlace\\start (bundled)};
+\node[new, right=of dp] (mr) {MaskRegulate\\+ $\lambda_t T$ + $\lambda_c C$};
+\node[box, right=of mr] (gr) {OpenROAD\\FastRoute, 10 it.};
+\node[box, right=of gr] (sta) {OpenSTA setup,\\GR parasitics};
+\draw[arr] (in) -- (dp); \draw[arr] (dp) -- (mr); \draw[arr] (mr) -- (gr); \draw[arr] (gr) -- (sta);
+\node[new, below=0.45cm of dp, text width=4.2cm] (g) {Guidance: STA + nets\\(\texttt{extract\_guidance.tcl})};
+\draw[arr] (dp) -- (g); \draw[arr] (g.east) -| (mr.south);
+\end{tikzpicture}
+\caption{Evaluation pipeline. Orange boxes are our additions. Every placement, including the contest and DREAMPlace references, goes through the same route-and-time protocol.}
+\label{fig:flow}
+\end{figure}
+
+\paragraph{Benchmarks and code.} ICCAD 2015 Superblue \citep{kim2015iccad}. We train nothing:
+MaskRegulate's released \texttt{pretrained\_model.pkl} was trained on superblue1/3/4/5, and
+superblue7/10/16/18 are the unseen test chips. We use the official code at commit \texttt{fe475473}
+\citep{maskregulatecode} with its bundled DREAMPlace. Each run calls
+\texttt{main.py --eval\_policy=True --n\_dmp\_eval=3 --seed=3} on CPU.
+
+\paragraph{Routing and timing.} OpenROAD build \texttt{bfd0102d7} \citep{openroad}. The default
+packaged build segfaults on these netlists. FastRoute global routing runs with a layer adjustment of
+0.5 on metal2--6 and \textbf{10 congestion iterations}. OpenSTA setup timing uses the Late Liberty
+corner and ideal clocks, with no buffering, resizing or clock-tree synthesis. Timing is reported with
+both placement-estimated and global-route parasitics. Wire RC follows the ICCAD 2015 model,
+2.535\,$\Omega/\mu$m and 0.16\,fF$/\mu$m. The LEFs have no cut layers, so detailed routing is
+impossible. ``Routed'' therefore means global-route wirelength and overflow. These are academic-flow
+metrics, not signoff.
+
+\paragraph{Input defects.} Table~\ref{tab:fixes} lists what the audit found and how each defect was
+fixed. Every fix is applied identically to every placement of a chip and logged per run.
+
+\begin{table}[t]
+\centering
+\caption{Defects in the ICCAD 2015 inputs that stop OpenROAD, and the fix applied to each.}
+\label{tab:fixes}
+\small
+\begin{tabular}{@{}L{4.6cm}L{2.6cm}L{6.9cm}@{}}
+\toprule
+Defect & Affected & Fix \\
+\midrule
+No cut layers or vias in the LEF & all chips & One cut layer and a default via between adjacent metals; routing layers unchanged \\
+DEF tracks on metal7--9, absent from the LEF & all chips & Track lines dropped and logged \\
+Pinless obstruction macros only in the DEF & 3{,}294 on sb4 & Added to a netlist copy as unconnected blockages \\
+\texttt{iccad\_clk} pin shape outside the die (GRT-0209) & all routed chips & Minimal shift inside the die \\
+MaskRegulate crops DIEAREA and rows to its canvas, stranding 4{,}681 of 6{,}623 I/O pins (GRT-0080) & every MaskRegulate output & COMPONENTS re-evaluated inside the contest floorplan (die, rows, tracks, pins) \\
+Stacked I/O pins at identical location and layer (GRT-0031/0080) & sb7: 313, sb10: 1{,}819 & Nudged along the nearest die edge to the first free spot (0.38--0.76\,$\mu$m) \\
+No per-layer RC; SPEF only for the contest placement & all chips & ICCAD 2015 wire model on every layer \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Protocol, noise and selection.} The 50-iteration default protocol could not be used. The
+MaskRegulate route crashed after 22\,h on an assertion inside FastRoute's ``extra run for hard
+benchmark'', and the contest route was stopped after 67\,h. All comparisons therefore use 10
+iterations. DREAMPlace on CPU is not bit-reproducible, so each original E2--E4 run starts from a slightly
+different reference: its HPWL was 6.40--$7.06\times10^8$ in all superblue4 runs but one. We
+therefore measured the unmasked spread directly. Four unmasked runs, all placed and routed, span
+4.012--$4.084\times10^8$ in global HPWL (1.8\%), 104.3--106.9\,m in routed WL (2.5\%),
+3.17--3.28\,M in overflow (3.3\%), $-58.9$ to $-30.9$\,ns in WNS (28\,ns) and $-78.4$ to
+$-65.0\,\mu$s in TNS (13.4\,$\mu$s). The E7 setting was chosen on superblue4 only, by a rule written down
+before any masked test-chip run: the candidate with the lowest mean relative change against the
+unmasked control in routed WL, signal-layer overflow and global-route TNS.
+
+\paragraph{Compute.} One cloud VM with 16 vCPUs and 60\,GB RAM; all runs are CPU-only. A regulator
+evaluation took 23--47\,min on the training chips and 1.2--1.7\,h on the test chips, with up to 15\,GB RAM.
+Global routing took 2.4--5.3\,h on superblue4, 2.3--2.4\,h on superblue18, 4.1--4.4\,h on superblue16 and
+10.8--13.5\,h on superblue10 (peak 17.9\,GB), single-threaded.
+
+%=====================================================================================================
+\section{Results}
+
+\subsection{Reproduction and the first routed baseline}
+\label{sec:res-base}
+
+\begin{table}[t]
+\centering
+\caption{E1: MaskRegulate against Table~1 of \citet{xue2024maskregulate}. Our runs use one seed; the paper reports 5-seed means. HPWL $\times10^8$, regularity $\times10^6$.}
+\label{tab:e1}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{MaskRegulate} & \multicolumn{2}{c}{DREAMPlace reference} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Design & HPWL & Paper & Regularity & Paper & HPWL & Paper \\
+\midrule
+superblue1 & 5.90 & 5.77 & 3.315 & 3.31 & 8.51 & 8.96 \\
+superblue3 & 7.04 & 7.05 & 3.508 & 3.54 & 12.72 & 12.87 \\
+superblue4 & 4.07 & 4.15 & 2.170 & 2.18 & 6.67 & 6.81 \\
+superblue5 & 7.07 & 6.94 & 4.239 & 4.23 & 9.20 & 8.78 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+MaskRegulate's HPWL is within $-2.0\%$ to $+2.3\%$ of the paper and its regularity within $-0.9\%$ to
+$+0.2\%$ (Table~\ref{tab:e1}). The DREAMPlace reference is within 5\% on three chips. superblue1 is at
+$-5.0\%$, inside the paper's standard deviation.
+
+\begin{table}[t]
+\centering
+\caption{First milestone, superblue4: three placements through the same global-route and timing protocol (10 iterations).}
+\label{tab:milestone}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Placement & Routed WL & Signal overflow & GR WNS & GR TNS & Violating endpoints \\
+\midrule
+Contest (timing-optimised) & 98.4\,m & 1.92\,M & $-9.65$\,ns & $-11.4\,\mu$s & 4{,}210 \\
+DREAMPlace reference & 174.8\,m & 15.35\,M & $-35.6$\,ns & $-49.4\,\mu$s & 9{,}652 \\
+MaskRegulate & 105.2\,m & 3.20\,M & $-58.9$\,ns & $-75.3\,\mu$s & 8{,}345 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:milestone} is the first routed and timed MaskRegulate result in an open flow. Against
+its own DREAMPlace start, MaskRegulate cuts routed wirelength by 40\% and signal-layer overflow by
+79\%. The routed ratio, 0.60, matches the HPWL ratio, 0.61. Its WNS and TNS are worse than the
+start's. The contest placement is the timing-optimised start, whose cells were never moved, so it is a
+reference point rather than a competitor.
+
+\subsection{Timing and congestion masks on superblue4 (E2--E4)}
+\label{sec:res-masks}
+
+\begin{table}[t]
+\centering
+\caption{E2--E4 on superblue4, first run of each variant. Changes are against the unmasked control; slack changes are signed (positive is better). The range row spans the four unmasked runs, including the control; repeats are in Table~\ref{tab:follow}.}
+\label{tab:variants}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Variant & $\lambda_t$ & $\lambda_c$ & GP HPWL & Routed WL & Signal overflow & GR WNS (ns) & GR TNS ($\mu$s) \\
+\midrule
+Control & 0 & 0 & $4.067\!\times\!10^8$ & 105.1\,m & 3.28\,M & $-53.79$ & $-78.42$ \\
+Unmasked range (4 runs) & 0 & 0 & $[-1.4,+0.4]\%$ & $[-0.8,+1.7]\%$ & $[-3.2,0]\%$ & $[-5.1,+22.9]$ & $[0,+13.4]$ \\
+\midrule
+t05 (sta) & 0.5 & 0 & $-2.8\%$ & $-2.4\%$ & $-7.3\%$ & $-19.40$ & $-1.00$ \\
+tu05 (unweighted) & 0.5 & 0 & $-1.8\%$ & $+0.2\%$ & $-6.9\%$ & $-1.57$ & $+6.84$ \\
+t2 (sta) & 2 & 0 & $-4.9\%$ & $-2.3\%$ & $\mathbf{-27.1\%}$ & $+11.74$ & $+1.25$ \\
+c05 & 0 & 0.5 & $-2.4\%$ & $-2.1\%$ & $-7.5\%$ & $+15.98$ & $+8.52$ \\
+c2 & 0 & 2 & $+6.3\%$ & $+6.7\%$ & $+27.0\%$ & $+2.09$ & $+16.12$ \\
+t05c05 & 0.5 & 0.5 & $+3.3\%$ & $+4.4\%$ & $+9.4\%$ & $-22.94$ & $-10.84$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=6pt, width=0.95\linewidth, height=5.2cm,
+  symbolic x coords={t05,tu05,t2,c05,c2,t05c05}, xtick=data,
+  ylabel={change vs.\ control (\%)}, ymin=-30, ymax=30, ytick={-30,-20,-10,0,10,20,30},
+  legend style={at={(0.5,1.03)}, anchor=south, legend columns=3, font=\footnotesize, draw=none},
+  ymajorgrids, grid style={gray!25}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  extra y ticks={0}, extra y tick style={grid=major, grid style={black}}]
+\addplot[fill=blue!55, draw=none] coordinates {(t05,-2.4) (tu05,0.2) (t2,-2.3) (c05,-2.1) (c2,6.7) (t05c05,4.4)};
+\addplot[fill=orange!80, draw=none] coordinates {(t05,-7.3) (tu05,-6.9) (t2,-27.1) (c05,-7.5) (c2,27.0) (t05c05,9.4)};
+\addplot[fill=gray!60, draw=none] coordinates {(t05,1.3) (tu05,-8.7) (t2,-1.6) (c05,-10.9) (c2,-20.6) (t05c05,13.8)};
+\legend{Routed WL, Signal overflow, $|$TNS$|$}
+\end{axis}
+\end{tikzpicture}
+\caption{Superblue4 routed changes against the unmasked control, first run of each variant; lower is better for all three. The four unmasked runs span $-0.8$ to $+1.7\%$ (WL), $-3.2$ to $0\%$ (overflow) and $-17.1$ to $0\%$ ($|$TNS$|$) against the control.}
+\label{fig:variants}
+\end{figure}
+
+Table~\ref{tab:variants} and Figure~\ref{fig:variants} give the ablation.
+
+\paragraph{E2: the timing mask cuts wirelength and congestion, not timing.} At $\lambda_t=2$, overflow
+falls 27\% and HPWL 4.9\% in the first run. A repeat (Section~\ref{sec:res-follow}) kept the direction
+with a smaller overflow cut, and both runs are below every unmasked run in routed WL and overflow. WNS
+and TNS stay inside the unmasked range in both runs. At $\lambda_t=0.5$, WNS falls to
+$-73.19$\,ns, 14.29\,ns worse than the worst unmasked run. The STA weighting gives no consistent
+advantage over the unweighted mask, which needs no timing analysis: tu05 has the better TNS, t05 the
+better wirelength. Both masks extend coverage to eligible macro-pin nets, including connections to
+standard cells and I/O ports. The STA variant further restricts these terms to negative-slack pins.
+
+\paragraph{E3: a mild congestion mask is unreliable, a strong one backfires.} At $\lambda_c=0.5$ the
+first run improves every routed metric, the only variant to do so. Its repeat went the other way, with
+higher WL and overflow than any unmasked run. At $\lambda_c=2$, overflow rises 27\% and HPWL 6.3\%,
+well outside noise; its TNS is just outside the unmasked range in the better direction. RUDY puts mean demand at 0.68 of capacity on this placement, while global routing measures
+1.20, so the mask's congestion estimate is miscalibrated and a strong weight acts on wrong evidence.
+
+\paragraph{E4: the masks conflict when combined.} With both masks at 0.5, every routed metric is worse
+than the control and worse than either mask alone; WL, overflow and TNS fall outside the unmasked
+range. Summed masks narrow the actor's admissible set
+(Eq.~\eqref{eq:filter}), so the wire and regularity terms lose control. The paired settings do not
+trace a single trade-off curve: each mask alone gives a different mix of gains. Regularity moves by at
+most 1.6\% in any variant.
+
+\paragraph{Selection for E7.} The pre-registered score gives t2 $-10.3\%$, c05 $-6.8\%$ and t05
+$-2.8\%$. The three other unmasked runs score $-2.1\%$ to $-5.4\%$ against the control, so t05 is
+inside noise. t2 was selected.
+
+\subsection{Unseen chips (E7)}
+\label{sec:res-e7}
+
+\begin{table}[t]
+\centering
+\caption{E7. Left: zero-shot MaskRegulate against Table~2 of \citet{xue2024maskregulate} (HPWL $\times10^8$, regularity $\times10^6$). Right: HPWL change from the frozen masks against zero-shot.}
+\label{tab:e7}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Zero-shot} & \multicolumn{3}{c}{Frozen masks, HPWL change} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Design & HPWL & Paper & Regularity & Paper & t2 (selected) & c05 & t05 \\
+\midrule
+superblue7 & 7.99 & 7.99 & 3.042 & 3.04 & $\mathbf{-4.8\%}$ & -- & -- \\
+superblue10 & 11.11 & 11.55 & 3.255 & 3.25 & $-1.4\%$ & -- & -- \\
+superblue16 & 5.07 & 5.16 & 1.884 & 1.87 & $-0.5\%$ & $+0.5\%$ & $+1.3\%$ \\
+superblue18 & 3.02 & 3.04 & 1.546 & 1.54 & $+0.3\%$ & $+0.2\%$ & $+1.2\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Zero-shot.} The released policy generalises as the paper reports: HPWL and regularity are
+within 5\% of Table~2 on all four unseen chips (Table~\ref{tab:e7}, left). Against each chip's
+DREAMPlace start, HPWL falls by 9\% (superblue10) to 65\% (superblue7, whose start is poor).
+
+\paragraph{Frozen masks, HPWL.} t2 keeps HPWL, changing it by $-4.8\%$ to $+0.3\%$, and regularity
+by $-0.4\%$ to $+2.0\%$. Only superblue7's change exceeds the 1.8\% unmasked spread measured on
+superblue4.
+
+\begin{table}[t]
+\centering
+\caption{E7 routed check: zero-shot against the selected t2 masks, same 10-iteration protocol. Changes in parentheses; slack changes are signed (positive is better).}
+\label{tab:e7routed}
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Design & Placement & Routed WL & Signal overflow & GR WNS (ns) & GR TNS ($\mu$s) & Viol.\ endpoints \\
+\midrule
+superblue10 & zero-shot & 278.7\,m & 13.29\,M & $-77.37$ & $-175.96$ & 12{,}598 \\
+ & t2 & $-4.3\%$ & $-6.1\%$ & $-105.55$ & $-105.98$ & $+4.0\%$ \\
+superblue16 & zero-shot & 127.7\,m & 6.18\,M & $-43.68$ & $-56.85$ & 14{,}085 \\
+ & t2 & $+2.3\%$ & $-0.7\%$ & $+5.40$ & $-28.57$ & $+9.6\%$ \\
+superblue18 & zero-shot & 79.8\,m & 7.47\,M & $-7.17$ & $-2.31$ & 1{,}449 \\
+ & t2 & $-0.3\%$ & $-0.0\%$ & $-3.05$ & $-0.55$ & $-29.4\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Frozen masks, routed.} The superblue4 gains transfer only to superblue10, and only for wirelength and congestion (Table~\ref{tab:e7routed}).
+\begin{itemize}
+  \item \textbf{superblue10:} t2 reproduces the wirelength and congestion benefit (routed WL $-4.3\%$,
+  overflow $-6.1\%$), but WNS falls from $-77$ to $-183$\,ns and TNS from $-176$ to $-282\,\mu$s. The
+  regression is already visible before routing: placement-parasitics WNS is $-148$ against $-132$\,ns.
+  \item \textbf{superblue16:} TNS is 50\% worse, with more routed wirelength.
+  \item \textbf{superblue18:} essentially unchanged. It has only four routing layers, and its overflow
+  per metre of wire is about three times superblue4's, so layer capacity rather than macro position
+  limits it.
+\end{itemize}
+
+\subsection{Follow-up tests after selection}
+\label{sec:res-follow}
+
+These runs were added after t2 had been selected and its test-chip results were known, so they do not
+affect the selection. They test whether the superblue4 effects survive a repeat and whether the
+runner-up congestion setting transfers better than t2.
+
+\begin{table}[t]
+\centering
+\caption{Superblue4 follow-up, absolute values per run (10-iteration protocol). Bold marks values outside the four-run unmasked range in the better direction.}
+\label{tab:follow}
+\small
+\begin{tabular}{@{}lrllll@{}}
+\toprule
+Setting & Runs & Routed WL (m) & Overflow (M) & GR WNS (ns) & GR TNS ($\mu$s) \\
+\midrule
+Unmasked & 4 & 104.3--106.9 & 3.17--3.28 & $-58.9$ to $-30.9$ & $-78.4$ to $-65.0$ \\
+t2 ($\lambda_t=2$) & 2 & \textbf{102.7}, \textbf{103.5} & \textbf{2.39}, \textbf{3.03} & $-42.1$, $-42.3$ & $-77.2$, $-67.3$ \\
+c05 ($\lambda_c=0.5$) & 2 & \textbf{102.9}, 107.6 & \textbf{3.03}, 3.69 & $-37.8$, $-36.2$ & $-69.9$, $\mathbf{-63.2}$ \\
+c025 ($\lambda_c=0.25$) & 1 & 106.9 & 3.25 & $-41.0$ & $-72.7$ \\
+c1 ($\lambda_c=1$) & 1 & 105.0 & \textbf{3.05} & $-43.1$ & $-73.7$ \\
+c2 ($\lambda_c=2$) & 1 & 112.2 & 4.16 & $-51.7$ & $\mathbf{-62.3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Repeats on superblue4.} t2's gain survives (Table~\ref{tab:follow}): both runs are below
+every unmasked run in routed WL and overflow. Against the unmasked mean, the two-run mean is $-2.2\%$
+in WL and $-16.0\%$ in overflow, so the first run's $-27\%$ was the luckier draw. Neither run moves
+timing outside noise. c05's repeat had higher WL and overflow than any unmasked run, and its two-run
+mean leaves WL unchanged ($-0.1\%$) and raises overflow by 4.2\%. A congestion sweep at one run per
+setting finds no clear optimum: $\lambda_c=0.25$ is inside noise, $\lambda_c=1$ lowers overflow
+without changing WL, and $\lambda_c=2$ is worse on both. The only TNS values outside the unmasked
+range, by 2--3\,$\mu$s, come from runs whose wirelength and overflow are worse than every unmasked run.
+
+\paragraph{c05 on the unseen chips.} Routed against zero-shot, c05 gave $+2.1\%$ WL, $-0.2\%$
+overflow and $-14.1\,\mu$s TNS on superblue16, and $+0.5\%$ WL, unchanged overflow and $-0.8\,\mu$s
+TNS on superblue18. That is the same pattern as t2, so the congestion setting transfers no better. On
+superblue10, c05 raised HPWL by 7.2\% and, routed, gave $+3.2\%$ WL, $+20.9\%$ overflow, $+3.6$\,ns
+WNS and $-20.5\,\mu$s TNS. Its DREAMPlace start was $17.3\times10^8$, against $12.2\times10^8$ for the
+zero-shot run, so part of that loss may come from the start. c05 avoids t2's WNS collapse on
+superblue10 but loses its wirelength and congestion gain. Both masks worsen TNS on superblue10 and
+superblue16. Because the zero-shot
+run is a single sample, part of that gap may be a favourable zero-shot draw.
+
+\subsection{Timing pilots on the training chips}
+\label{sec:res-pilots}
+
+Three further pilots ask where timing can still be recovered once the macros are placed. All use
+training chips only, so the E7 evaluation stays untouched. Slack here is from placement-stage STA
+unless marked routed. Two repeated STA runs on the same placement gave identical results, so these
+comparisons carry no STA noise; they are single placements and do not sample cell-placement noise.
+
+\begin{table}[t]
+\centering
+\caption{Training-chip timing pilots. Left: spread among the three DREAMPlace cell placements of one regulated macro layout. Right: TNS change from moving critical inverters into free sites (geometric and Elmore balance); positive is better.}
+\label{tab:pilots}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Same macros, three cell placements} & \multicolumn{3}{c}{Inverter rebalancing} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Start & WNS range & TNS range & HPWL range & TNS before & Geometric & Elmore \\
+\midrule
+superblue1 & 2.9\,ns & 0.2\,$\mu$s & 0.08\% & $-92.9\,\mu$s & $+1.2\%$ & $+0.4\%$ \\
+superblue3 & 1.8\,ns & 3.0\,$\mu$s & 0.18\% & $-70.0\,\mu$s & $-0.4\%$ & $+0.2\%$ \\
+superblue4 (E1) & 1.0\,ns & 2.1\,$\mu$s & 0.03\% & $-82.8\,\mu$s & $-0.9\%$ & $-0.5\%$ \\
+superblue4 (t2) & -- & -- & -- & $-68.0\,\mu$s & $+1.8\%$ & $+1.2\%$ \\
+superblue5 & 14.1\,ns & 0.5\,$\mu$s & 0.19\% & $-69.7\,\mu$s & $+0.3\%$ & $+0.7\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Choosing among the regulator's own cell placements.} MaskRegulate runs DREAMPlace three
+times on the regulated macro layout and keeps the lowest-HPWL result. With the macros identical, the
+three cell placements differ by 1.0--14.1\,ns in WNS and 0.2--3.0\,$\mu$s in TNS while HPWL
+differs by under 0.2\% (Table~\ref{tab:pilots}). Choosing the best-TNS candidate that loses no WNS
+and stays within 0.5\% HPWL changed TNS by at most 0.06\,$\mu$s. On superblue5 it recovered 9.8\,ns
+of WNS for 0.16\% more HPWL. Cell placement alone therefore moves WNS by up to 14\,ns at fixed macros,
+consistent with much of the 28\,ns routed spread in Section~\ref{sec:flow}.
+
+\paragraph{Rebalancing critical inverters.} The worst paths contain long point-to-point wires through
+existing inverters. We moved each single-input inverter on a violating path into a free legal site
+near the balance point of its two wires. A move was kept only if it did not lengthen the total wire
+and cut either the sum of squared stage lengths (geometric) or the summed Elmore delay of both stages,
+with neither stage slower (Elmore), by at least 15\%. Between 123 and 393 inverters moved per chip, and an
+independent check found no overlaps among 0.8--1.2\,M instances. TNS changed by $-0.9\%$ to $+1.8\%$
+and WNS by at most 3\,ns. The Elmore variant was never worse than $-0.5\%$. These changes are real but a
+small fraction of the 64\,$\mu$s TNS gap to the contest placement.
+
+\paragraph{Absolute criticality in the timing mask.} Min--max normalization per macro discards how
+critical each macro is: on superblue4, the peak pin criticality of the 365 covered macros ranges from
+0.0014 to 1.0. A paired pilot fixes the start DEF and seed and compares the original coefficient of
+2, a uniform coefficient equal to twice the mean peak (0.83), and twice each macro's own peak. The $\lambda_t=2$ arm gave 102.8\,m routed WL and 3.12\,M overflow, both
+below every unmasked run, so t2 now has three runs below that range. Its WNS ($-44.1$\,ns) and TNS
+($-65.0\,\mu$s) are inside the range. The uniform arm gave 102.5\,m and 2.94\,M, also below the
+range, with WNS $-55.5$\,ns and TNS $-76.9\,\mu$s, inside it. The per-macro peak arm gave the lowest wirelength of the three (101.7\,m, 2.91\,M
+overflow) but the worst timing: WNS $-65.2$\,ns and TNS $-83.3\,\mu$s, both outside the unmasked
+range in the worse direction. Keeping absolute criticality did not help timing; on this start it
+concentrated the mask on the most critical macros and still shortened wire rather than slack.
+
+%=====================================================================================================
+\section{Discussion}
+
+\paragraph{Net coverage and slack weighting.} On superblue4 and superblue10, t2
+reduced both routed wirelength and overflow. On superblue16, overflow fell slightly while wirelength
+rose. Its timing effect stayed inside noise on superblue4 and superblue18, while TNS was worse on
+superblue16 and both WNS and TNS were much worse on superblue10. The STA weighting had no consistent
+advantage over the unweighted mask at their shared coefficient on superblue4. Wider net coverage is
+one explanation. The normalization also removes a common scale factor from each macro's pin weights.
+
+\paragraph{Which paths set WNS?} Matching each unmasked superblue4 route's WNS to its OpenSTA path
+report identified three input-to-register paths ($-58.90$, $-53.79$ and $-49.44$\,ns) and one
+register-to-register path ($-30.89$\,ns). The first path begins at port \texttt{p31112}, yet the
+largest reported data-path increment (12.06\,ns) is internal. Endpoint type alone cannot attribute
+the delay to the I/O wire. Path extraction \citep{shi2025critical} could identify which internal
+connections to target. Timing-driven standard-cell placement \citep{liao2023dreamplace4} provides
+a complementary physical baseline.
+
+\paragraph{Where timing could still come from.} The pilots in Section~\ref{sec:res-pilots} bound
+three cheap levers after macro placement. Picking among the regulator's three cell placements and
+moving existing inverters change TNS by under 0.1\% and under 2\%, respectively. That the uniform timing weight also cuts
+wirelength and overflow supports the coverage explanation above. The contest placement's TNS is
+$-11.4\,\mu$s against $-75\,\mu$s for MaskRegulate (Table~\ref{tab:milestone}); a gap that size
+needs timing-driven cell placement or buffering, not macro or local cell moves.
+
+\paragraph{Calibration matters for congestion.} RUDY underestimates the routed demand of this placement
+by almost half. At small weights the CongestionMask's effect is inside the run-to-run noise. At a
+large weight it pushes macros on wrong evidence. Calibrating $\kappa$ and $\rho$
+against a global-route congestion map is the obvious next step.
+
+\paragraph{Single runs are fragile.} The pre-registered rule picked t2 because its 27\% overflow cut
+dominated the score, and a repeat showed that cut was about half luck. c05 was the only variant better
+than the control on all four routed metrics in its first run. A rule requiring no regression on any
+metric would have chosen it, and its repeat reversed. With routed timing noise of 28\,ns of WNS, a
+selection rule needs repeated runs per candidate, not one.
+
+%=====================================================================================================
+\section{Synthetic study (E5, E6)}
+
+The preference-conditioned regulator (E5) and diffusion starts (E6) from our proposal were evaluated
+only in a synthetic environment with synthetic timing and overflow costs. Physical E5 needs
+retraining, which was out of scope.
+
+\paragraph{E5.} The models were evaluated on eight fresh synthetic designs at equal training budgets.
+A single conditioned PPO policy reached a mean hypervolume of 3.31, against 2.81 for a bank of 35
+specialists. Its hypervolume was higher on seven of the eight designs. Greedy search (6.43) and
+simulated annealing (7.19) beat both.
+
+\paragraph{E6.} From HPWL warm starts the frozen policy finished at a mean HPWL of 105.46, against
+118.88 from uniform starts and 122.65 from edge-biased starts.
+
+\paragraph{ChipDiffusion checkpoint.} The checkpoint \citep{lee2025diffusion} loads strictly into the
+upstream model, and its 6{,}285{,}058 parameters match the configuration. Trained weights beat random
+weights on three of three netlists. A Superblue macro adapter and legaliser were not built, so physical
+E6 remains open.
+
+%=====================================================================================================
+\section{Limitations}
+\begin{itemize}
+  \item Global routing only, with no detailed routing, buffering or CTS, and the 10-iteration protocol;
+  rankings at the 50-iteration default are untested because that protocol crashed.
+  \item One run for most variants, two for c05 and three for t2. The noise floor comes from four routed
+  unmasked runs, all on superblue4; each test chip has a single zero-shot run.
+  \item The masks are built from the reference placement extracted once per chip, while each run's
+  DREAMPlace start differs slightly because DREAMPlace is not reproducible.
+  \item Mask weights were chosen on one chip; superblue7 was not routed.
+  \item The policy was not retrained with timing or congestion in its reward, which was the full form
+  of Direction~1 in our proposal.
+\end{itemize}
+
+%=====================================================================================================
+\section{Conclusion}
+
+We built an open physical evaluation for MaskRegulate on ICCAD 2015 Superblue. We reproduced its
+published HPWL and regularity on all eight chips, and produced its first routed and timed results in
+an open flow. Against a noise floor of four routed unmasked runs, one result held on repeats: a
+strong timing mask lowered routed wirelength and overflow on superblue4 in all three runs (means
+$-2.3\%$ and $-12\%$),
+and it did so again on superblue10. No setting produced a repeatable timing improvement, and a congestion
+setting that first looked best on every metric reversed on its repeat. On the other unseen chips the
+selected setting kept wirelength and congestion unchanged, and timing got worse, by up to 106\,ns of
+WNS on superblue10. The masks give the regulator coverage of nets it could not see, which helps
+wirelength and congestion. The current runs leave open whether retaining absolute slack across
+macros, targeting critical paths, or optimising standard-cell placement can improve timing.
+
+\paragraph{Future work.} Several runs per candidate before selection, and repeated zero-shot runs on the test chips; a congestion mask calibrated
+against routed demand; retraining with timing and congestion in the reward; and a legal ChipDiffusion
+start for physical E6.
+
+\paragraph{Reproducibility.} Scripts are in \texttt{execution/physical/}, with versions, hashes and
+commands in its README. Per-run metrics, logs and tables are in \texttt{results/2026-11-25-physical/} and, for the
+training-chip pilots, \texttt{results/2026-11-29-training-runs/}.
+All placed DEFs and the mask guidance are archived separately (SHA-256 \texttt{80a25a2c\ldots83175}).
+
+\bibliographystyle{apalike}
+\bibliography{references_final}
+
+\end{document}

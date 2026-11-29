@@ -1,0 +1,110 @@
+{
+ "lef": {
+  "routing_layers": [
+   "metal1",
+   "metal2",
+   "metal3",
+   "metal4",
+   "metal5",
+   "metal6"
+  ],
+  "inserted_cuts": [
+   {
+    "cut": "via1",
+    "between": [
+     "metal1",
+     "metal2"
+    ],
+    "half_size_um": 0.0325
+   },
+   {
+    "cut": "via2",
+    "between": [
+     "metal2",
+     "metal3"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via3",
+    "between": [
+     "metal3",
+     "metal4"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via4",
+    "between": [
+     "metal4",
+     "metal5"
+    ],
+    "half_size_um": 0.07
+   },
+   {
+    "cut": "via5",
+    "between": [
+     "metal5",
+     "metal6"
+    ],
+    "half_size_um": 0.07
+   }
+  ],
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ]
+ },
+ "floorplan": {
+  "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue16/superblue16.def",
+  "placed_diearea": "( 0 0 ) ( 10418000 5658000 )",
+  "floorplan_diearea": "( 0 0 ) ( 11283720 6121800 )",
+  "placed_rows": 1652,
+  "floorplan_rows": 1788,
+  "placed_pins_identical": true,
+  "components": 981559
+ },
+ "def": {
+  "dropped_tracks": [
+   "TRACKS X 1870 DO 6716 STEP 1680 LAYER metal9 ;",
+   "TRACKS Y 3610 DO 1789 STEP 3420 LAYER metal9 ;",
+   "TRACKS Y 2090 DO 3221 STEP 1900 LAYER metal8 ;",
+   "TRACKS X 1870 DO 6716 STEP 1680 LAYER metal8 ;",
+   "TRACKS X 750 DO 20149 STEP 560 LAYER metal7 ;",
+   "TRACKS Y 2090 DO 3221 STEP 1900 LAYER metal7 ;"
+  ],
+  "moved_pins": {
+   "iccad_clk": {
+    "from": [
+     5807950,
+     6121800
+    ],
+    "to": [
+     5807950,
+     6121520
+    ]
+   }
+  }
+ },
+ "verilog": {
+  "netlist_instances": 981241,
+  "added_instances": 318,
+  "added_by_cell": {
+   "INV_X1": 318
+  }
+ },
+ "inputs": {
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue16/superblue16.lef": "50751d3865c4225d25a37fd67d419aa0068ff91bf5e25810e233edad8b621799",
+  "/home/aditya_birari121_gmail_com/work/macro-regulator/results/dmp_results/e7_superblue16/seed_3_2026-11-26_14-49-03/e7_superblue16/seed_3_2026-11-26_14-49-03/superblue16/0_0_50.7048.def": "90f1c70d9b53c2e439cabaf56a70ae77236a33720f492cf23098543d587dad08",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue16/superblue16.def": "79ea9131541e5ea5939e2a472771a3080acdab4351e1e4e1f5c5ea9ff9670229",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue16/superblue16.v": "59dd93390c547a2b1e70bc6863abea83da24bb72ded70ade3df0b7e869abe693"
+ },
+ "outputs": {
+  "runs/e7_route/superblue16/zeroshot/openroad_inputs/superblue16.lef": "b124621b7c39f5eb3a9bcfe5762b6139da5547d8dc2f616bb13666a6e68bff8b",
+  "runs/e7_route/superblue16/zeroshot/openroad_inputs/0_0_50.7048.def": "06496efcf13770feca9f6e41e3f18db4dc854a379432cb2b453533c98362797b",
+  "runs/e7_route/superblue16/zeroshot/openroad_inputs/superblue16.v": "9b874fef99c1a0391e4e10f7edfe2ac24256423706ebe883eaba98f04fc32abd"
+ }
+}

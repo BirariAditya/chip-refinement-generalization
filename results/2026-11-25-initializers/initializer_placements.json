@@ -1,0 +1,10754 @@
+[
+  {
+    "objectives": [
+      145.5,
+      16.0,
+      0.03200000000000003,
+      111.38942182001006
+    ],
+    "initial": [
+      166.0,
+      23.0,
+      3.1320000000000006,
+      127.3181868131868
+    ],
+    "normalized": [
+      0.8765060240963856,
+      0.6956521739130435,
+      0.010217113665389535,
+      0.8748901049262591
+    ],
+    "legal": true,
+    "reward_sum": 0.3856836458497305,
+    "positions": [
+      [
+        3.0,
+        8.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        5.0,
+        9.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.07556840000000076,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      119.0,
+      31.0,
+      0.0,
+      103.79
+    ],
+    "initial": [
+      166.0,
+      23.0,
+      3.1320000000000006,
+      127.3181868131868
+    ],
+    "normalized": [
+      0.7168674698795181,
+      1.3478260869565217,
+      0.0,
+      0.8152016816913238
+    ],
+    "legal": true,
+    "reward_sum": 0.28002619036815907,
+    "positions": [
+      [
+        2.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.0696216999999999,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.0,
+      23.0,
+      0.0,
+      82.70689839572192
+    ],
+    "initial": [
+      166.0,
+      23.0,
+      3.1320000000000006,
+      127.3181868131868
+    ],
+    "normalized": [
+      0.6927710843373494,
+      1.0,
+      0.0,
+      0.649607887654552
+    ],
+    "legal": true,
+    "reward_sum": 0.4144052570020247,
+    "positions": [
+      [
+        1.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.06411750000000005,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      112.5,
+      24.0,
+      0.0,
+      79.0726961926962
+    ],
+    "initial": [
+      166.0,
+      23.0,
+      3.1320000000000006,
+      127.3181868131868
+    ],
+    "normalized": [
+      0.677710843373494,
+      1.0434782608695652,
+      0.0,
+      0.6210636372690344
+    ],
+    "legal": true,
+    "reward_sum": 0.41443681462197657,
+    "positions": [
+      [
+        2.0,
+        5.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 451,
+    "seconds": 0.07524880000000067,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      143.5,
+      8.0,
+      0.04800000000000004,
+      96.41356725146198
+    ],
+    "initial": [
+      207.5,
+      15.0,
+      6.328000000000002,
+      149.36347664031874
+    ],
+    "normalized": [
+      0.691566265060241,
+      0.5333333333333333,
+      0.007585335018963342,
+      0.6454962713785439
+    ],
+    "legal": true,
+    "reward_sum": 0.5305046988022297,
+    "positions": [
+      [
+        0.0,
+        9.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        1.0,
+        9.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.0746639999999994,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      120.5,
+      19.0,
+      0.0,
+      93.14140350877193
+    ],
+    "initial": [
+      207.5,
+      15.0,
+      6.328000000000002,
+      149.36347664031874
+    ],
+    "normalized": [
+      0.5807228915662651,
+      1.2666666666666666,
+      0.0,
+      0.6235888826628291
+    ],
+    "legal": true,
+    "reward_sum": 0.38225538977605983,
+    "positions": [
+      [
+        0.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.08311750000000018,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.5,
+      28.0,
+      0.3960000000000008,
+      107.67999999999999
+    ],
+    "initial": [
+      207.5,
+      15.0,
+      6.328000000000002,
+      149.36347664031874
+    ],
+    "normalized": [
+      0.5903614457831325,
+      1.8666666666666667,
+      0.06257901390644764,
+      0.7209259078730709
+    ],
+    "legal": true,
+    "reward_sum": 0.18986674144267057,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.08982069999999975,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      135.5,
+      23.0,
+      0.0,
+      99.53573426573428
+    ],
+    "initial": [
+      207.5,
+      15.0,
+      6.328000000000002,
+      149.36347664031874
+    ],
+    "normalized": [
+      0.653012048192771,
+      1.5333333333333334,
+      0.0,
+      0.6663994204247512
+    ],
+    "legal": true,
+    "reward_sum": 0.2868137995122861,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        4.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.05966270000000051,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      101.5,
+      29.0,
+      0.0,
+      77.61999999999999
+    ],
+    "initial": [
+      103.5,
+      36.0,
+      0.0,
+      89.27846153846156
+    ],
+    "normalized": [
+      0.9806763285024155,
+      0.8055555555555556,
+      0.0,
+      0.8694146232186243
+    ],
+    "legal": true,
+    "reward_sum": 0.08608837318085118,
+    "positions": [
+      [
+        3.0,
+        6.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        2.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 470,
+    "seconds": 0.08475630000000045,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 456
+  },
+  {
+    "objectives": [
+      114.0,
+      26.0,
+      0.0,
+      83.16368131868131
+    ],
+    "initial": [
+      103.5,
+      36.0,
+      0.0,
+      89.27846153846156
+    ],
+    "normalized": [
+      1.1014492753623188,
+      0.7222222222222222,
+      0.0,
+      0.9315088979535566
+    ],
+    "legal": true,
+    "reward_sum": 0.06120490111547559,
+    "positions": [
+      [
+        3.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.10091369999999955,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 456
+  },
+  {
+    "objectives": [
+      109.5,
+      28.0,
+      0.0,
+      84.0621978021978
+    ],
+    "initial": [
+      103.5,
+      36.0,
+      0.0,
+      89.27846153846156
+    ],
+    "normalized": [
+      1.0579710144927537,
+      0.7777777777777778,
+      0.0,
+      0.9415731000918226
+    ],
+    "legal": true,
+    "reward_sum": 0.055669526909411494,
+    "positions": [
+      [
+        3.0,
+        6.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.08619610000000044,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 456
+  },
+  {
+    "objectives": [
+      118.0,
+      27.0,
+      0.0,
+      97.07000000000001
+    ],
+    "initial": [
+      103.5,
+      36.0,
+      0.0,
+      89.27846153846156
+    ],
+    "normalized": [
+      1.1400966183574879,
+      0.75,
+      0.0,
+      1.087272319966914
+    ],
+    "legal": true,
+    "reward_sum": 0.00565776541889949,
+    "positions": [
+      [
+        2.0,
+        7.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.0892704000000002,
+    "design_seed": 401,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 456
+  },
+  {
+    "objectives": [
+      166.0,
+      8.0,
+      1.3719999999999999,
+      120.93541365669074
+    ],
+    "initial": [
+      177.5,
+      14.0,
+      4.792,
+      145.0647619047619
+    ],
+    "normalized": [
+      0.9352112676056338,
+      0.5714285714285714,
+      0.2863105175292153,
+      0.8336649925781936
+    ],
+    "legal": true,
+    "reward_sum": 0.34334616271459645,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.1167006000000006,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      121.5,
+      31.0,
+      0.0,
+      101.38285714285715
+    ],
+    "initial": [
+      177.5,
+      14.0,
+      4.792,
+      145.0647619047619
+    ],
+    "normalized": [
+      0.6845070422535211,
+      2.2142857142857144,
+      0.0,
+      0.6988799747895851
+    ],
+    "legal": true,
+    "reward_sum": 0.10058181716779488,
+    "positions": [
+      [
+        2.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.1212654999999998,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      117.0,
+      29.0,
+      0.0,
+      101.78999999999999
+    ],
+    "initial": [
+      177.5,
+      14.0,
+      4.792,
+      145.0647619047619
+    ],
+    "normalized": [
+      0.6591549295774648,
+      2.0714285714285716,
+      0.0,
+      0.7016866030278759
+    ],
+    "legal": true,
+    "reward_sum": 0.14193247399152198,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.18480440000000087,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      143.5,
+      28.0,
+      0.2600000000000007,
+      114.52303030303032
+    ],
+    "initial": [
+      177.5,
+      14.0,
+      4.792,
+      145.0647619047619
+    ],
+    "normalized": [
+      0.8084507042253521,
+      2.0,
+      0.05425709515859781,
+      0.789461401923488
+    ],
+    "legal": true,
+    "reward_sum": 0.08695769967314053,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        2.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.07212260000000015,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      160.0,
+      5.0,
+      1.1640000000000006,
+      114.60411938938253
+    ],
+    "initial": [
+      213.0,
+      8.0,
+      7.564000000000001,
+      154.416174750602
+    ],
+    "normalized": [
+      0.7511737089201878,
+      0.625,
+      0.15388683236382872,
+      0.7421769097342293
+    ],
+    "legal": true,
+    "reward_sum": 0.4319406372454385,
+    "positions": [
+      [
+        9.0,
+        0.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        9.0,
+        2.0
+      ],
+      [
+        7.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        9.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 475,
+    "seconds": 0.11737579999999959,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      155.5,
+      19.0,
+      0.8400000000000003,
+      110.53605042016807
+    ],
+    "initial": [
+      213.0,
+      8.0,
+      7.564000000000001,
+      154.416174750602
+    ],
+    "normalized": [
+      0.7300469483568075,
+      2.375,
+      0.11105235325224752,
+      0.715832072635494
+    ],
+    "legal": true,
+    "reward_sum": 0.017017156438862754,
+    "positions": [
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        8.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.057064600000000354,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      129.5,
+      20.0,
+      0.20000000000000018,
+      90.98992898913953
+    ],
+    "initial": [
+      213.0,
+      8.0,
+      7.564000000000001,
+      154.416174750602
+    ],
+    "normalized": [
+      0.607981220657277,
+      2.5,
+      0.026441036488630373,
+      0.5892512823614341
+    ],
+    "legal": true,
+    "reward_sum": 0.06908161512316464,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        9.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.08357559999999964,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      121.0,
+      24.0,
+      0.0,
+      90.45166666666667
+    ],
+    "initial": [
+      213.0,
+      8.0,
+      7.564000000000001,
+      154.416174750602
+    ],
+    "normalized": [
+      0.568075117370892,
+      3.0,
+      0.0,
+      0.5857654925901086
+    ],
+    "legal": true,
+    "reward_sum": -0.03846015249025016,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.09377999999999886,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      95.5,
+      27.0,
+      0.0,
+      73.90333333333334
+    ],
+    "initial": [
+      90.0,
+      31.0,
+      0.0,
+      77.04142857142857
+    ],
+    "normalized": [
+      1.0611111111111111,
+      0.8709677419354839,
+      0.0,
+      0.9592674318702987
+    ],
+    "legal": true,
+    "reward_sum": 0.027163428770776585,
+    "positions": [
+      [
+        6.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        6.0,
+        3.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        7.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 472,
+    "seconds": 0.0531352000000016,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 467
+  },
+  {
+    "objectives": [
+      108.5,
+      28.0,
+      0.0,
+      81.78857142857144
+    ],
+    "initial": [
+      90.0,
+      31.0,
+      0.0,
+      77.04142857142857
+    ],
+    "normalized": [
+      1.2055555555555555,
+      0.9032258064516129,
+      0.0,
+      1.0616180533664636
+    ],
+    "legal": true,
+    "reward_sum": -0.042599853843408,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        6.0,
+        2.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.06272780000000111,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 467
+  },
+  {
+    "objectives": [
+      115.5,
+      26.0,
+      0.0,
+      86.52833333333334
+    ],
+    "initial": [
+      90.0,
+      31.0,
+      0.0,
+      77.04142857142857
+    ],
+    "normalized": [
+      1.2833333333333334,
+      0.8387096774193549,
+      0.0,
+      1.1231403017547765
+    ],
+    "legal": true,
+    "reward_sum": -0.06129582812686615,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        2.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        9.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.06934870000000082,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 467
+  },
+  {
+    "objectives": [
+      109.0,
+      28.0,
+      0.0,
+      80.08428571428571
+    ],
+    "initial": [
+      90.0,
+      31.0,
+      0.0,
+      77.04142857142857
+    ],
+    "normalized": [
+      1.211111111111111,
+      0.9032258064516129,
+      0.0,
+      1.0394963748632462
+    ],
+    "legal": true,
+    "reward_sum": -0.03845832310649254,
+    "positions": [
+      [
+        7.0,
+        5.0
+      ],
+      [
+        6.0,
+        2.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.08810120000000055,
+    "design_seed": 401,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 467
+  },
+  {
+    "objectives": [
+      119.5,
+      13.0,
+      0.0,
+      88.64236842105264
+    ],
+    "initial": [
+      159.0,
+      23.0,
+      1.104,
+      119.31794372294374
+    ],
+    "normalized": [
+      0.7515723270440252,
+      0.5652173913043478,
+      0.0,
+      0.7429089511203798
+    ],
+    "legal": true,
+    "reward_sum": 0.4850753326328118,
+    "positions": [
+      [
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 455,
+    "seconds": 0.10127480000000055,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      104.0,
+      26.0,
+      0.0,
+      82.68
+    ],
+    "initial": [
+      159.0,
+      23.0,
+      1.104,
+      119.31794372294374
+    ],
+    "normalized": [
+      0.6540880503144654,
+      1.1304347826086956,
+      0.0,
+      0.6929385255916156
+    ],
+    "legal": true,
+    "reward_sum": 0.38063466037130583,
+    "positions": [
+      [
+        6.0,
+        5.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.108838200000001,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.0,
+      24.0,
+      0.0,
+      93.95307692307692
+    ],
+    "initial": [
+      159.0,
+      23.0,
+      1.104,
+      119.31794372294374
+    ],
+    "normalized": [
+      0.7672955974842768,
+      1.0434782608695652,
+      0.0,
+      0.7874178350008777
+    ],
+    "legal": true,
+    "reward_sum": 0.35045207666132017,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        3.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.1140276999999994,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      109.0,
+      27.0,
+      0.0,
+      88.53039215686275
+    ],
+    "initial": [
+      159.0,
+      23.0,
+      1.104,
+      119.31794372294374
+    ],
+    "normalized": [
+      0.6855345911949685,
+      1.173913043478261,
+      0.0,
+      0.7419704815097242
+    ],
+    "legal": true,
+    "reward_sum": 0.3496454709542616,
+    "positions": [
+      [
+        1.0,
+        4.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        3.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.08228270000000037,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      151.0,
+      11.0,
+      0.27200000000000113,
+      107.77671865715982
+    ],
+    "initial": [
+      208.5,
+      12.0,
+      5.684,
+      149.9784936408621
+    ],
+    "normalized": [
+      0.7242206235011991,
+      0.9166666666666666,
+      0.04785362420830421,
+      0.7186144895896975
+    ],
+    "legal": true,
+    "reward_sum": 0.39816114900853317,
+    "positions": [
+      [
+        8.0,
+        9.0
+      ],
+      [
+        7.0,
+        0.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        6.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 469,
+    "seconds": 0.08043660000000052,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      108.5,
+      28.0,
+      0.0,
+      88.53692307692307
+    ],
+    "initial": [
+      208.5,
+      12.0,
+      5.684,
+      149.9784936408621
+    ],
+    "normalized": [
+      0.5203836930455635,
+      2.3333333333333335,
+      0.0,
+      0.5903307929531099
+    ],
+    "legal": true,
+    "reward_sum": 0.1389880451669983,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.08393399999999929,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      126.5,
+      25.0,
+      0.18800000000000017,
+      103.34581699346404
+    ],
+    "initial": [
+      208.5,
+      12.0,
+      5.684,
+      149.9784936408621
+    ],
+    "normalized": [
+      0.6067146282973621,
+      2.0833333333333335,
+      0.03307529908515133,
+      0.6890709093327442
+    ],
+    "legal": true,
+    "reward_sum": 0.14695145748785227,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.07157319999999956,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      117.5,
+      30.0,
+      0.0,
+      96.96000000000001
+    ],
+    "initial": [
+      208.5,
+      12.0,
+      5.684,
+      149.9784936408621
+    ],
+    "normalized": [
+      0.5635491606714629,
+      2.5,
+      0.0,
+      0.6464926913600029
+    ],
+    "legal": true,
+    "reward_sum": 0.07248953699213359,
+    "positions": [
+      [
+        6.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.06373680000000093,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      93.5,
+      21.0,
+      0.0,
+      63.36262371615314
+    ],
+    "initial": [
+      89.5,
+      35.0,
+      0.0,
+      78.37952380952382
+    ],
+    "normalized": [
+      1.0446927374301676,
+      0.6,
+      0.0,
+      0.8084078677249378
+    ],
+    "legal": true,
+    "reward_sum": 0.13672484871122367,
+    "positions": [
+      [
+        1.0,
+        4.0
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        0.0,
+        3.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.07673699999999961,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      94.5,
+      28.0,
+      0.0,
+      82.02000000000001
+    ],
+    "initial": [
+      89.5,
+      35.0,
+      0.0,
+      78.37952380952382
+    ],
+    "normalized": [
+      1.0558659217877095,
+      0.8,
+      0.0,
+      1.0464467760651774
+    ],
+    "legal": true,
+    "reward_sum": 0.024421825536778276,
+    "positions": [
+      [
+        1.0,
+        4.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        0.0,
+        3.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        2.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.0894326000000003,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      100.0,
+      23.0,
+      0.0,
+      84.98901960784315
+    ],
+    "initial": [
+      89.5,
+      35.0,
+      0.0,
+      78.37952380952382
+    ],
+    "normalized": [
+      1.1173184357541899,
+      0.6571428571428571,
+      0.0,
+      1.0843268174782688
+    ],
+    "legal": true,
+    "reward_sum": 0.03530297240617106,
+    "positions": [
+      [
+        8.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.0792552999999998,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      107.0,
+      26.0,
+      0.0,
+      83.12818181818182
+    ],
+    "initial": [
+      89.5,
+      35.0,
+      0.0,
+      78.37952380952382
+    ],
+    "normalized": [
+      1.1955307262569832,
+      0.7428571428571429,
+      0.0,
+      1.0605854409143654
+    ],
+    "legal": true,
+    "reward_sum": 0.00025667249287713613,
+    "positions": [
+      [
+        4.0,
+        7.0
+      ],
+      [
+        1.0,
+        2.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        2.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 457,
+    "seconds": 0.06306050000000063,
+    "design_seed": 402,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      147.0,
+      7.0,
+      0.11600000000000055,
+      119.17999999999999
+    ],
+    "initial": [
+      185.5,
+      11.0,
+      2.8080000000000007,
+      151.89251461988303
+    ],
+    "normalized": [
+      0.7924528301886793,
+      0.6363636363636364,
+      0.041310541310541495,
+      0.7846337938261975
+    ],
+    "legal": true,
+    "reward_sum": 0.4363097995777364,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        1.0,
+        9.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        8.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 473,
+    "seconds": 0.0833800999999994,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      134.0,
+      23.0,
+      0.0,
+      110.44953152111044
+    ],
+    "initial": [
+      185.5,
+      11.0,
+      2.8080000000000007,
+      151.89251461988303
+    ],
+    "normalized": [
+      0.7223719676549866,
+      2.090909090909091,
+      0.0,
+      0.7271558562152634
+    ],
+    "legal": true,
+    "reward_sum": 0.11489077130516481,
+    "positions": [
+      [
+        9.0,
+        8.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.07654899999999998,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      124.0,
+      26.0,
+      0.0,
+      102.71351648351649
+    ],
+    "initial": [
+      185.5,
+      11.0,
+      2.8080000000000007,
+      151.89251461988303
+    ],
+    "normalized": [
+      0.6684636118598383,
+      2.3636363636363638,
+      0.0,
+      0.6762250051660615
+    ],
+    "legal": true,
+    "reward_sum": 0.07291875483443414,
+    "positions": [
+      [
+        7.0,
+        8.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.08628030000000031,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      114.5,
+      26.0,
+      0.0,
+      94.8752380952381
+    ],
+    "initial": [
+      185.5,
+      11.0,
+      2.8080000000000007,
+      151.89251461988303
+    ],
+    "normalized": [
+      0.6172506738544474,
+      2.3636363636363638,
+      0.0,
+      0.6246208928245549
+    ],
+    "legal": true,
+    "reward_sum": 0.0986230174211585,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        5.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.08667939999999952,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      164.0,
+      4.0,
+      1.0,
+      111.39616613649508
+    ],
+    "initial": [
+      210.5,
+      8.0,
+      6.140000000000001,
+      157.07
+    ],
+    "normalized": [
+      0.7790973871733967,
+      0.5,
+      0.16286644951140064,
+      0.7092135107690526
+    ],
+    "legal": true,
+    "reward_sum": 0.4622056631365375,
+    "positions": [
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 477,
+    "seconds": 0.08585810000000116,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      128.5,
+      13.0,
+      0.05600000000000005,
+      95.24684210526316
+    ],
+    "initial": [
+      210.5,
+      8.0,
+      6.140000000000001,
+      157.07
+    ],
+    "normalized": [
+      0.6104513064133017,
+      1.625,
+      0.009120521172638443,
+      0.6063974158353801
+    ],
+    "legal": true,
+    "reward_sum": 0.2872576891446699,
+    "positions": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        1.0,
+        2.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 469,
+    "seconds": 0.0774436000000005,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      139.5,
+      23.0,
+      0.0,
+      108.51037878787879
+    ],
+    "initial": [
+      210.5,
+      8.0,
+      6.140000000000001,
+      157.07
+    ],
+    "normalized": [
+      0.66270783847981,
+      2.875,
+      0.0,
+      0.6908408912451697
+    ],
+    "legal": true,
+    "reward_sum": -0.05713718243124491,
+    "positions": [
+      [
+        7.0,
+        2.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        2.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.08845320000000001,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      112.5,
+      20.0,
+      0.0,
+      82.07854341736694
+    ],
+    "initial": [
+      210.5,
+      8.0,
+      6.140000000000001,
+      157.07
+    ],
+    "normalized": [
+      0.5344418052256532,
+      2.5,
+      0.0,
+      0.5225602815137642
+    ],
+    "legal": true,
+    "reward_sum": 0.11074947831514566,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.09952589999999972,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      98.0,
+      20.0,
+      0.0,
+      76.39750000000001
+    ],
+    "initial": [
+      106.5,
+      28.0,
+      0.040000000000000036,
+      92.38285714285715
+    ],
+    "normalized": [
+      0.92018779342723,
+      0.7142857142857143,
+      0.0,
+      0.8269661965732665
+    ],
+    "legal": true,
+    "reward_sum": 0.23464007392844738,
+    "positions": [
+      [
+        9.0,
+        4.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.0856413000000007,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      109.0,
+      26.0,
+      0.0,
+      89.90321428571428
+    ],
+    "initial": [
+      106.5,
+      28.0,
+      0.040000000000000036,
+      92.38285714285715
+    ],
+    "normalized": [
+      1.0234741784037558,
+      0.9285714285714286,
+      0.0,
+      0.9731590585761117
+    ],
+    "legal": true,
+    "reward_sum": 0.11869883361217601,
+    "positions": [
+      [
+        7.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        7.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.04998080000000016,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      114.0,
+      29.0,
+      0.0,
+      91.46027777777778
+    ],
+    "initial": [
+      106.5,
+      28.0,
+      0.040000000000000036,
+      92.38285714285715
+    ],
+    "normalized": [
+      1.0704225352112675,
+      1.0357142857142858,
+      0.0,
+      0.9900135220579643
+    ],
+    "legal": true,
+    "reward_sum": 0.07596241425412067,
+    "positions": [
+      [
+        6.0,
+        3.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        9.0,
+        2.0
+      ],
+      [
+        7.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.08103440000000006,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      104.0,
+      29.0,
+      0.0,
+      87.16190476190476
+    ],
+    "initial": [
+      106.5,
+      28.0,
+      0.040000000000000036,
+      92.38285714285715
+    ],
+    "normalized": [
+      0.9765258215962441,
+      1.0357142857142858,
+      0.0,
+      0.9434857013257458
+    ],
+    "legal": true,
+    "reward_sum": 0.11106854784093116,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        7.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 459,
+    "seconds": 0.07000200000000056,
+    "design_seed": 402,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      105.0,
+      21.0,
+      0.0,
+      73.69619047619047
+    ],
+    "initial": [
+      146.0,
+      23.0,
+      0.20800000000000107,
+      105.10118131868131
+    ],
+    "normalized": [
+      0.7191780821917808,
+      0.9130434782608695,
+      0.0,
+      0.7011927891917163
+    ],
+    "legal": true,
+    "reward_sum": 0.4166464125889083,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        2.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 458,
+    "seconds": 0.08204059999999913,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      97.0,
+      23.0,
+      0.0,
+      81.52610389610389
+    ],
+    "initial": [
+      146.0,
+      23.0,
+      0.20800000000000107,
+      105.10118131868131
+    ],
+    "normalized": [
+      0.6643835616438356,
+      1.0,
+      0.0,
+      0.7756916037785101
+    ],
+    "legal": true,
+    "reward_sum": 0.3899812086444136,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        6.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 457,
+    "seconds": 0.09530700000000003,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      95.0,
+      28.0,
+      0.0,
+      75.49175324675325
+    ],
+    "initial": [
+      146.0,
+      23.0,
+      0.20800000000000107,
+      105.10118131868131
+    ],
+    "normalized": [
+      0.6506849315068494,
+      1.2173913043478262,
+      0.0,
+      0.7182769241941421
+    ],
+    "legal": true,
+    "reward_sum": 0.3534117099877956,
+    "positions": [
+      [
+        1.0,
+        4.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        7.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 457,
+    "seconds": 0.05687029999999993,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      98.0,
+      28.0,
+      0.0,
+      82.2339393939394
+    ],
+    "initial": [
+      146.0,
+      23.0,
+      0.20800000000000107,
+      105.10118131868131
+    ],
+    "normalized": [
+      0.6712328767123288,
+      1.2173913043478262,
+      0.0,
+      0.7824264043673754
+    ],
+    "legal": true,
+    "reward_sum": 0.33223735364311735,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        5.0,
+        6.0
+      ],
+      [
+        5.0,
+        8.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.035051799999999744,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.5,
+      8.0,
+      0.0,
+      87.68
+    ],
+    "initial": [
+      200.5,
+      12.0,
+      5.000000000000001,
+      141.42556776556776
+    ],
+    "normalized": [
+      0.5760598503740648,
+      0.6666666666666666,
+      0.0,
+      0.6199727629543026
+    ],
+    "legal": true,
+    "reward_sum": 0.5343251800012414,
+    "positions": [
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        7.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.0560451000000004,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      120.0,
+      17.0,
+      0.0,
+      95.22650793650794
+    ],
+    "initial": [
+      200.5,
+      12.0,
+      5.000000000000001,
+      141.42556776556776
+    ],
+    "normalized": [
+      0.5985037406483791,
+      1.4166666666666667,
+      0.0,
+      0.6733330432468825
+    ],
+    "legal": true,
+    "reward_sum": 0.327874137359518,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.07666900000000076,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      110.5,
+      20.0,
+      0.0,
+      89.34428571428572
+    ],
+    "initial": [
+      200.5,
+      12.0,
+      5.000000000000001,
+      141.42556776556776
+    ],
+    "normalized": [
+      0.5511221945137157,
+      1.6666666666666667,
+      0.0,
+      0.6317406896494565
+    ],
+    "legal": true,
+    "reward_sum": 0.2876176122925403,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        8.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.08866560000000057,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      118.5,
+      21.0,
+      0.0,
+      97.50857142857144
+    ],
+    "initial": [
+      200.5,
+      12.0,
+      5.000000000000001,
+      141.42556776556776
+    ],
+    "normalized": [
+      0.5910224438902744,
+      1.75,
+      0.0,
+      0.6894691884158121
+    ],
+    "legal": true,
+    "reward_sum": 0.24237709192347842,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        5.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.1037770000000009,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      97.5,
+      26.0,
+      0.0,
+      69.41563492063491
+    ],
+    "initial": [
+      85.0,
+      36.0,
+      0.0,
+      72.86142857142858
+    ],
+    "normalized": [
+      1.1470588235294117,
+      0.7222222222222222,
+      0.0,
+      0.952707574935679
+    ],
+    "legal": true,
+    "reward_sum": 0.04450284482817174,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        6.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.08320629999999873,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      94.5,
+      26.0,
+      0.0,
+      79.55142857142857
+    ],
+    "initial": [
+      85.0,
+      36.0,
+      0.0,
+      72.86142857142858
+    ],
+    "normalized": [
+      1.111764705882353,
+      0.7222222222222222,
+      0.0,
+      1.0918181283453914
+    ],
+    "legal": true,
+    "reward_sum": 0.01854873588750836,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        6.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.07177669999999914,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      95.5,
+      28.0,
+      0.0,
+      75.5464010989011
+    ],
+    "initial": [
+      85.0,
+      36.0,
+      0.0,
+      72.86142857142858
+    ],
+    "normalized": [
+      1.1235294117647059,
+      0.7777777777777778,
+      0.0,
+      1.0368503964321858
+    ],
+    "legal": true,
+    "reward_sum": 0.015460603506332663,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        6.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        7.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.0709149999999994,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      97.0,
+      28.0,
+      0.0,
+      77.90325396825398
+    ],
+    "initial": [
+      85.0,
+      36.0,
+      0.0,
+      72.86142857142858
+    ],
+    "normalized": [
+      1.1411764705882352,
+      0.7777777777777778,
+      0.0,
+      1.0691974546159595
+    ],
+    "legal": true,
+    "reward_sum": 0.0029620742545068586,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.09506859999999939,
+    "design_seed": 403,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 462
+  },
+  {
+    "objectives": [
+      155.0,
+      5.0,
+      0.0,
+      106.81921568627453
+    ],
+    "initial": [
+      204.0,
+      11.0,
+      6.784000000000001,
+      170.43291866028707
+    ],
+    "normalized": [
+      0.7598039215686274,
+      0.45454545454545453,
+      0.0,
+      0.6267522525926483
+    ],
+    "legal": true,
+    "reward_sum": 0.5397245928233174,
+    "positions": [
+      [
+        1.0,
+        9.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        8.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 470,
+    "seconds": 0.08722220000000114,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      132.5,
+      19.0,
+      0.0,
+      99.95009768009767
+    ],
+    "initial": [
+      204.0,
+      11.0,
+      6.784000000000001,
+      170.43291866028707
+    ],
+    "normalized": [
+      0.6495098039215687,
+      1.7272727272727273,
+      0.0,
+      0.5864483133057279
+    ],
+    "legal": true,
+    "reward_sum": 0.2591922888749941,
+    "positions": [
+      [
+        4.0,
+        8.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.08908770000000032,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      111.5,
+      21.0,
+      0.0,
+      92.69421356421357
+    ],
+    "initial": [
+      204.0,
+      11.0,
+      6.784000000000001,
+      170.43291866028707
+    ],
+    "normalized": [
+      0.5465686274509803,
+      1.9090909090909092,
+      0.0,
+      0.543875058250777
+    ],
+    "legal": true,
+    "reward_sum": 0.2501163513018334,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        8.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.0786011000000002,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      114.5,
+      20.0,
+      0.0,
+      90.79300144300144
+    ],
+    "initial": [
+      204.0,
+      11.0,
+      6.784000000000001,
+      170.43291866028707
+    ],
+    "normalized": [
+      0.5612745098039216,
+      1.8181818181818181,
+      0.0,
+      0.5327198651334093
+    ],
+    "legal": true,
+    "reward_sum": 0.27195595172021275,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        7.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.0903413000000004,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.5,
+      7.0,
+      0.23600000000000065,
+      83.62255847953216
+    ],
+    "initial": [
+      201.0,
+      8.0,
+      5.639999999999999,
+      149.35143102855176
+    ],
+    "normalized": [
+      0.6094527363184079,
+      0.875,
+      0.0418439716312058,
+      0.5599046350185014
+    ],
+    "legal": true,
+    "reward_sum": 0.4784496642579712,
+    "positions": [
+      [
+        9.0,
+        0.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 473,
+    "seconds": 0.07066509999999937,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      113.5,
+      20.0,
+      0.0,
+      81.68866946778712
+    ],
+    "initial": [
+      201.0,
+      8.0,
+      5.639999999999999,
+      149.35143102855176
+    ],
+    "normalized": [
+      0.5646766169154229,
+      2.5,
+      0.0,
+      0.5469560546237455
+    ],
+    "legal": true,
+    "reward_sum": 0.09709183211520786,
+    "positions": [
+      [
+        8.0,
+        6.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.08572860000000126,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      116.0,
+      21.0,
+      0.0,
+      85.75484848484848
+    ],
+    "initial": [
+      201.0,
+      8.0,
+      5.639999999999999,
+      149.35143102855176
+    ],
+    "normalized": [
+      0.5771144278606966,
+      2.625,
+      0.0,
+      0.5741816325044424
+    ],
+    "legal": true,
+    "reward_sum": 0.055925984908715254,
+    "positions": [
+      [
+        7.0,
+        8.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        6.0,
+        3.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.07027320000000081,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      91.0,
+      24.0,
+      0.0,
+      71.58666666666666
+    ],
+    "initial": [
+      201.0,
+      8.0,
+      5.639999999999999,
+      149.35143102855176
+    ],
+    "normalized": [
+      0.4527363184079602,
+      3.0,
+      0.0,
+      0.47931691162022627
+    ],
+    "legal": true,
+    "reward_sum": 0.016986692492953384,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.07132209999999972,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      93.5,
+      21.0,
+      0.0,
+      65.54235431235432
+    ],
+    "initial": [
+      126.0,
+      26.0,
+      1.0119999999999996,
+      110.78999999999999
+    ],
+    "normalized": [
+      0.7420634920634921,
+      0.8076923076923077,
+      0.0,
+      0.5915908864730962
+    ],
+    "legal": true,
+    "reward_sum": 0.46466332844277597,
+    "positions": [
+      [
+        6.0,
+        7.0
+      ],
+      [
+        6.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.06440360000000034,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      117.0,
+      17.0,
+      0.0,
+      95.68
+    ],
+    "initial": [
+      126.0,
+      26.0,
+      1.0119999999999996,
+      110.78999999999999
+    ],
+    "normalized": [
+      0.9285714285714286,
+      0.6538461538461539,
+      0.0,
+      0.8636158498059393
+    ],
+    "legal": true,
+    "reward_sum": 0.38849164194411956,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        6.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 455,
+    "seconds": 0.08842639999999946,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      115.0,
+      20.0,
+      0.0,
+      94.94428571428571
+    ],
+    "initial": [
+      126.0,
+      26.0,
+      1.0119999999999996,
+      110.78999999999999
+    ],
+    "normalized": [
+      0.9126984126984127,
+      0.7692307692307693,
+      0.0,
+      0.8569752298428173
+    ],
+    "legal": true,
+    "reward_sum": 0.3652738970570002,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        8.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.0808219999999995,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      112.5,
+      27.0,
+      0.0,
+      92.47999999999998
+    ],
+    "initial": [
+      126.0,
+      26.0,
+      1.0119999999999996,
+      110.78999999999999
+    ],
+    "normalized": [
+      0.8928571428571429,
+      1.0384615384615385,
+      0.0,
+      0.8347323765682821
+    ],
+    "legal": true,
+    "reward_sum": 0.30848723552825913,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        5.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.07307600000000036,
+    "design_seed": 403,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      112.5,
+      20.0,
+      0.0,
+      72.03230392156863
+    ],
+    "initial": [
+      177.5,
+      24.0,
+      3.0680000000000005,
+      130.17999999999998
+    ],
+    "normalized": [
+      0.6338028169014085,
+      0.8333333333333334,
+      0.0,
+      0.5533284983988987
+    ],
+    "legal": true,
+    "reward_sum": 0.4948838378415899,
+    "positions": [
+      [
+        3.0,
+        4.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.05633989999999933,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      110.5,
+      28.0,
+      0.0,
+      84.995
+    ],
+    "initial": [
+      177.5,
+      24.0,
+      3.0680000000000005,
+      130.17999999999998
+    ],
+    "normalized": [
+      0.6225352112676056,
+      1.1666666666666667,
+      0.0,
+      0.6529036718389923
+    ],
+    "legal": true,
+    "reward_sum": 0.38947361255668383,
+    "positions": [
+      [
+        3.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        1.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 456,
+    "seconds": 0.08680350000000026,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      117.0,
+      29.0,
+      0.0,
+      92.0879761904762
+    ],
+    "initial": [
+      177.5,
+      24.0,
+      3.0680000000000005,
+      130.17999999999998
+    ],
+    "normalized": [
+      0.6591549295774648,
+      1.2083333333333333,
+      0.0,
+      0.7073895851165787
+    ],
+    "legal": true,
+    "reward_sum": 0.3562805379931558,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.06813610000000025,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      102.5,
+      24.0,
+      0.0,
+      77.10663865546219
+    ],
+    "initial": [
+      177.5,
+      24.0,
+      3.0680000000000005,
+      130.17999999999998
+    ],
+    "normalized": [
+      0.5774647887323944,
+      1.0,
+      0.0,
+      0.5923078710666938
+    ],
+    "legal": true,
+    "reward_sum": 0.45755683505022793,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        1.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.05704670000000078,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      143.0,
+      7.0,
+      0.41600000000000037,
+      104.26
+    ],
+    "initial": [
+      222.0,
+      14.0,
+      7.976000000000001,
+      165.3403693339684
+    ],
+    "normalized": [
+      0.6441441441441441,
+      0.5,
+      0.052156469408224715,
+      0.6305780035449593
+    ],
+    "legal": true,
+    "reward_sum": 0.5432803457256679,
+    "positions": [
+      [
+        1.0,
+        4.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        8.0,
+        9.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.051786699999999186,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      128.5,
+      23.0,
+      0.0,
+      86.95615061409181
+    ],
+    "initial": [
+      222.0,
+      14.0,
+      7.976000000000001,
+      165.3403693339684
+    ],
+    "normalized": [
+      0.5788288288288288,
+      1.6428571428571428,
+      0.0,
+      0.5259220779799424
+    ],
+    "legal": true,
+    "reward_sum": 0.3130979875835215,
+    "positions": [
+      [
+        2.0,
+        4.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        0.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.09323180000000164,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      119.0,
+      29.0,
+      0.0,
+      98.07523809523808
+    ],
+    "initial": [
+      222.0,
+      14.0,
+      7.976000000000001,
+      165.3403693339684
+    ],
+    "normalized": [
+      0.536036036036036,
+      2.0714285714285716,
+      0.0,
+      0.5931717613206576
+    ],
+    "legal": true,
+    "reward_sum": 0.19984090780368374,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.07064180000000064,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      125.0,
+      24.0,
+      0.02400000000000002,
+      92.74031690531692
+    ],
+    "initial": [
+      222.0,
+      14.0,
+      7.976000000000001,
+      165.3403693339684
+    ],
+    "normalized": [
+      0.5630630630630631,
+      1.7142857142857142,
+      0.0030090270812437336,
+      0.5609054659723919
+    ],
+    "legal": true,
+    "reward_sum": 0.28968418239939675,
+    "positions": [
+      [
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.07298970000000082,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      93.5,
+      25.0,
+      0.0,
+      69.90107142857143
+    ],
+    "initial": [
+      81.0,
+      31.0,
+      0.0,
+      71.35333333333332
+    ],
+    "normalized": [
+      1.154320987654321,
+      0.8064516129032258,
+      0.0,
+      0.9796468947291148
+    ],
+    "legal": true,
+    "reward_sum": 0.014895126178334609,
+    "positions": [
+      [
+        3.0,
+        4.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.07848390000000016,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      106.0,
+      24.0,
+      0.0,
+      86.705
+    ],
+    "initial": [
+      81.0,
+      31.0,
+      0.0,
+      71.35333333333332
+    ],
+    "normalized": [
+      1.308641975308642,
+      0.7741935483870968,
+      0.0,
+      1.2151499579557135
+    ],
+    "legal": true,
+    "reward_sum": -0.07449637041286306,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 469,
+    "seconds": 0.06992490000000018,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      97.0,
+      28.0,
+      0.0,
+      79.04142857142855
+    ],
+    "initial": [
+      81.0,
+      31.0,
+      0.0,
+      71.35333333333332
+    ],
+    "normalized": [
+      1.1975308641975309,
+      0.9032258064516129,
+      0.0,
+      1.1077468266574124
+    ],
+    "legal": true,
+    "reward_sum": -0.05212587432663904,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        2.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 469,
+    "seconds": 0.08322889999999994,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      108.0,
+      27.0,
+      0.0,
+      83.90857142857142
+    ],
+    "initial": [
+      81.0,
+      31.0,
+      0.0,
+      71.35333333333332
+    ],
+    "normalized": [
+      1.3333333333333333,
+      0.8709677419354839,
+      0.0,
+      1.1759586764725511
+    ],
+    "legal": true,
+    "reward_sum": -0.09506493793534207,
+    "positions": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.05310159999999975,
+    "design_seed": 404,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      136.0,
+      12.0,
+      0.0,
+      82.22819613135401
+    ],
+    "initial": [
+      183.0,
+      17.0,
+      4.468000000000001,
+      132.2673949579832
+    ],
+    "normalized": [
+      0.7431693989071039,
+      0.7058823529411765,
+      0.0,
+      0.6216815274654428
+    ],
+    "legal": true,
+    "reward_sum": 0.48231668017156926,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        8.0,
+        9.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.05973610000000029,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      121.5,
+      19.0,
+      0.0,
+      77.1255462184874
+    ],
+    "initial": [
+      183.0,
+      17.0,
+      4.468000000000001,
+      132.2673949579832
+    ],
+    "normalized": [
+      0.6639344262295082,
+      1.1176470588235294,
+      0.0,
+      0.5831032375211406
+    ],
+    "legal": true,
+    "reward_sum": 0.4088288193564554,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        0.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.05373430000000212,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.5,
+      24.0,
+      0.0,
+      79.05577337007678
+    ],
+    "initial": [
+      183.0,
+      17.0,
+      4.468000000000001,
+      132.2673949579832
+    ],
+    "normalized": [
+      0.6311475409836066,
+      1.411764705882353,
+      0.0,
+      0.5976966084135101
+    ],
+    "legal": true,
+    "reward_sum": 0.33984778618013256,
+    "positions": [
+      [
+        8.0,
+        3.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        2.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.06234999999999857,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      102.0,
+      25.0,
+      0.0,
+      72.14642533936652
+    ],
+    "initial": [
+      183.0,
+      17.0,
+      4.468000000000001,
+      132.2673949579832
+    ],
+    "normalized": [
+      0.5573770491803278,
+      1.4705882352941178,
+      0.0,
+      0.5454588817016086
+    ],
+    "legal": true,
+    "reward_sum": 0.3566439584559864,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07018389999999997,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      116.5,
+      8.0,
+      0.0,
+      88.68
+    ],
+    "initial": [
+      192.0,
+      8.0,
+      0.4200000000000008,
+      133.29968253968255
+    ],
+    "normalized": [
+      0.6067708333333334,
+      1.0,
+      0.0,
+      0.6652679009464293
+    ],
+    "legal": true,
+    "reward_sum": 0.43199031643005936,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        8.0,
+        9.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        0.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 474,
+    "seconds": 0.03843100000000277,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      129.5,
+      17.0,
+      0.0,
+      86.39076563958916
+    ],
+    "initial": [
+      192.0,
+      8.0,
+      0.4200000000000008,
+      133.29968253968255
+    ],
+    "normalized": [
+      0.6744791666666666,
+      2.125,
+      0.0,
+      0.6480943089558456
+    ],
+    "legal": true,
+    "reward_sum": 0.1381066310943719,
+    "positions": [
+      [
+        7.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        7.0,
+        9.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 472,
+    "seconds": 0.06203620000000143,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      106.5,
+      19.0,
+      0.0,
+      79.64205128205128
+    ],
+    "initial": [
+      192.0,
+      8.0,
+      0.4200000000000008,
+      133.29968253968255
+    ],
+    "normalized": [
+      0.5546875,
+      2.375,
+      0.0,
+      0.5974661736973177
+    ],
+    "legal": true,
+    "reward_sum": 0.11821158157567056,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        2.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 476,
+    "seconds": 0.07217520000000022,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      117.0,
+      30.0,
+      0.0,
+      88.21575396825398
+    ],
+    "initial": [
+      192.0,
+      8.0,
+      0.4200000000000008,
+      133.29968253968255
+    ],
+    "normalized": [
+      0.609375,
+      3.75,
+      0.0,
+      0.6617851767350807
+    ],
+    "legal": true,
+    "reward_sum": -0.2552900441837702,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        4.0
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 471,
+    "seconds": 0.055340900000000914,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      82.0,
+      35.0,
+      0.0,
+      68.73582417582418
+    ],
+    "initial": [
+      82.5,
+      35.0,
+      0.0,
+      71.75999999999999
+    ],
+    "normalized": [
+      0.9939393939393939,
+      1.0,
+      0.0,
+      0.9578570816029012
+    ],
+    "legal": true,
+    "reward_sum": 0.012050881114426228,
+    "positions": [
+      [
+        6.0,
+        4.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.06156089999999992,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 472
+  },
+  {
+    "objectives": [
+      105.5,
+      20.0,
+      0.0,
+      84.35941176470588
+    ],
+    "initial": [
+      82.5,
+      35.0,
+      0.0,
+      71.75999999999999
+    ],
+    "normalized": [
+      1.2787878787878788,
+      0.5714285714285714,
+      0.0,
+      1.1755770870221
+    ],
+    "legal": true,
+    "reward_sum": -0.006448384309637539,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.06686700000000201,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 472
+  },
+  {
+    "objectives": [
+      101.5,
+      25.0,
+      0.0,
+      78.27488095238095
+    ],
+    "initial": [
+      82.5,
+      35.0,
+      0.0,
+      71.75999999999999
+    ],
+    "normalized": [
+      1.2303030303030302,
+      0.7142857142857143,
+      0.0,
+      1.090787081276212
+    ],
+    "legal": true,
+    "reward_sum": -0.008843956466239117,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.06884489999999843,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 472
+  },
+  {
+    "objectives": [
+      106.5,
+      23.0,
+      0.0,
+      83.62
+    ],
+    "initial": [
+      82.5,
+      35.0,
+      0.0,
+      71.75999999999999
+    ],
+    "normalized": [
+      1.290909090909091,
+      0.6571428571428571,
+      0.0,
+      1.1652731326644372
+    ],
+    "legal": true,
+    "reward_sum": -0.028331270179096316,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.0769631000000004,
+    "design_seed": 404,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 472
+  },
+  {
+    "objectives": [
+      111.0,
+      24.0,
+      0.0,
+      80.95705882352942
+    ],
+    "initial": [
+      174.5,
+      26.0,
+      1.6640000000000006,
+      140.18000000000004
+    ],
+    "normalized": [
+      0.6361031518624641,
+      0.9230769230769231,
+      0.0,
+      0.5775221773685932
+    ],
+    "legal": true,
+    "reward_sum": 0.4658244369230049,
+    "positions": [
+      [
+        0.0,
+        6.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        4.0,
+        6.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        2.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 455,
+    "seconds": 0.05696400000000068,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      136.5,
+      24.0,
+      0.0,
+      99.22979458450048
+    ],
+    "initial": [
+      174.5,
+      26.0,
+      1.6640000000000006,
+      140.18000000000004
+    ],
+    "normalized": [
+      0.7822349570200573,
+      0.9230769230769231,
+      0.0,
+      0.7078741231595125
+    ],
+    "legal": true,
+    "reward_sum": 0.3967034991858768,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.0717817000000025,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      123.5,
+      29.0,
+      0.0,
+      92.14877641965877
+    ],
+    "initial": [
+      174.5,
+      26.0,
+      1.6640000000000006,
+      140.18000000000004
+    ],
+    "normalized": [
+      0.7077363896848138,
+      1.1153846153846154,
+      0.0,
+      0.6573603682383988
+    ],
+    "legal": true,
+    "reward_sum": 0.379879656673043,
+    "positions": [
+      [
+        2.0,
+        6.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        3.0,
+        6.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.06657960000000074,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      125.5,
+      27.0,
+      0.0,
+      89.50999999999999
+    ],
+    "initial": [
+      174.5,
+      26.0,
+      1.6640000000000006,
+      140.18000000000004
+    ],
+    "normalized": [
+      0.7191977077363897,
+      1.0384615384615385,
+      0.0,
+      0.6385361677842771
+    ],
+    "legal": true,
+    "reward_sum": 0.40095114650444874,
+    "positions": [
+      [
+        2.0,
+        7.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.08002210000000076,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      131.5,
+      12.0,
+      0.1519999999999997,
+      104.3768671679198
+    ],
+    "initial": [
+      188.0,
+      15.0,
+      2.5,
+      129.26911865911865
+    ],
+    "normalized": [
+      0.699468085106383,
+      0.8,
+      0.060799999999999875,
+      0.80743853018106
+    ],
+    "legal": true,
+    "reward_sum": 0.4080733461781393,
+    "positions": [
+      [
+        3.0,
+        9.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        6.0,
+        9.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        6.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 472,
+    "seconds": 0.08225429999999889,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      124.0,
+      26.0,
+      0.0,
+      108.92035714285714
+    ],
+    "initial": [
+      188.0,
+      15.0,
+      2.5,
+      129.26911865911865
+    ],
+    "normalized": [
+      0.6595744680851063,
+      1.7333333333333334,
+      0.0,
+      0.8425860582377684
+    ],
+    "legal": true,
+    "reward_sum": 0.19112653508594793,
+    "positions": [
+      [
+        0.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.08533919999999995,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      142.5,
+      23.0,
+      0.7760000000000007,
+      122.40280701754385
+    ],
+    "initial": [
+      188.0,
+      15.0,
+      2.5,
+      129.26911865911865
+    ],
+    "normalized": [
+      0.7579787234042553,
+      1.5333333333333334,
+      0.3104000000000003,
+      0.9468835889592379
+    ],
+    "legal": true,
+    "reward_sum": 0.1128510885757933,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        1.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.06108700000000056,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      119.0,
+      28.0,
+      0.4040000000000008,
+      98.76
+    ],
+    "initial": [
+      188.0,
+      15.0,
+      2.5,
+      129.26911865911865
+    ],
+    "normalized": [
+      0.6329787234042553,
+      1.8666666666666667,
+      0.16160000000000033,
+      0.7639875712344657
+    ],
+    "legal": true,
+    "reward_sum": 0.143691759673653,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        2.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.09726799999999969,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      85.0,
+      35.0,
+      0.0,
+      67.09333333333333
+    ],
+    "initial": [
+      98.0,
+      39.0,
+      0.0,
+      78.26166666666667
+    ],
+    "normalized": [
+      0.8673469387755102,
+      0.8974358974358975,
+      0.0,
+      0.8572949719956555
+    ],
+    "legal": true,
+    "reward_sum": 0.09448054794823418,
+    "positions": [
+      [
+        4.0,
+        6.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        5.0,
+        6.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.07925559999999976,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 458
+  },
+  {
+    "objectives": [
+      100.5,
+      32.0,
+      0.0,
+      86.99388888888889
+    ],
+    "initial": [
+      98.0,
+      39.0,
+      0.0,
+      78.26166666666667
+    ],
+    "normalized": [
+      1.0255102040816326,
+      0.8205128205128205,
+      0.0,
+      1.1115772586266868
+    ],
+    "legal": true,
+    "reward_sum": 0.010599929194715002,
+    "positions": [
+      [
+        4.0,
+        7.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        3.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.09539540000000102,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 458
+  },
+  {
+    "objectives": [
+      97.0,
+      29.0,
+      0.0,
+      72.01835164835165
+    ],
+    "initial": [
+      98.0,
+      39.0,
+      0.0,
+      78.26166666666667
+    ],
+    "normalized": [
+      0.9897959183673469,
+      0.7435897435897436,
+      0.0,
+      0.9202251206212277
+    ],
+    "legal": true,
+    "reward_sum": 0.08659730435542043,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        3.0,
+        4.0
+      ],
+      [
+        3.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.08789219999999887,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 458
+  },
+  {
+    "objectives": [
+      95.0,
+      30.0,
+      0.0,
+      75.21000000000001
+    ],
+    "initial": [
+      98.0,
+      39.0,
+      0.0,
+      78.26166666666667
+    ],
+    "normalized": [
+      0.9693877551020408,
+      0.7692307692307693,
+      0.0,
+      0.9610068786336436
+    ],
+    "legal": true,
+    "reward_sum": 0.07509364925838657,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        2.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.05217999999999989,
+    "design_seed": 405,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 458
+  },
+  {
+    "objectives": [
+      180.5,
+      5.0,
+      0.608000000000001,
+      127.07000000000002
+    ],
+    "initial": [
+      224.5,
+      12.0,
+      10.164000000000001,
+      171.54222222222225
+    ],
+    "normalized": [
+      0.8040089086859689,
+      0.4166666666666667,
+      0.05981896890987809,
+      0.7407505764696738
+    ],
+    "legal": true,
+    "reward_sum": 0.49468871981695317,
+    "positions": [
+      [
+        8.0,
+        9.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 470,
+    "seconds": 0.07115839999999807,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      153.0,
+      16.0,
+      0.18800000000000017,
+      112.56999999999998
+    ],
+    "initial": [
+      224.5,
+      12.0,
+      10.164000000000001,
+      171.54222222222225
+    ],
+    "normalized": [
+      0.6815144766146993,
+      1.3333333333333333,
+      0.01849665486029124,
+      0.6562232816021968
+    ],
+    "legal": true,
+    "reward_sum": 0.3276080633973698,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        0.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07627659999999992,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      120.0,
+      21.0,
+      0.0,
+      94.23040100250628
+    ],
+    "initial": [
+      224.5,
+      12.0,
+      10.164000000000001,
+      171.54222222222225
+    ],
+    "normalized": [
+      0.534521158129176,
+      1.75,
+      0.0,
+      0.5493131648978913
+    ],
+    "legal": true,
+    "reward_sum": 0.29154141924323324,
+    "positions": [
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.08152920000000208,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      118.5,
+      26.0,
+      0.0,
+      92.11114055878764
+    ],
+    "initial": [
+      224.5,
+      12.0,
+      10.164000000000001,
+      171.54222222222225
+    ],
+    "normalized": [
+      0.5278396436525612,
+      2.1666666666666665,
+      0.0,
+      0.5369590026615336
+    ],
+    "legal": true,
+    "reward_sum": 0.19213367175480958,
+    "positions": [
+      [
+        6.0,
+        8.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        4.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.07303100000000029,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      188.5,
+      3.0,
+      1.5040000000000004,
+      129.89997248022019
+    ],
+    "initial": [
+      223.5,
+      9.0,
+      10.431999999999999,
+      167.24251400560223
+    ],
+    "normalized": [
+      0.843400447427293,
+      0.3333333333333333,
+      0.14417177914110435,
+      0.7767162150879222
+    ],
+    "legal": true,
+    "reward_sum": 0.4755945562525868,
+    "positions": [
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 473,
+    "seconds": 0.06539230000000273,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      129.5,
+      19.0,
+      0.7519999999999998,
+      88.17232492997198
+    ],
+    "initial": [
+      223.5,
+      9.0,
+      10.431999999999999,
+      167.24251400560223
+    ],
+    "normalized": [
+      0.5794183445190156,
+      2.111111111111111,
+      0.07208588957055213,
+      0.5272123864809782
+    ],
+    "legal": true,
+    "reward_sum": 0.17754306707958567,
+    "positions": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        6.0,
+        1.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.0558569999999996,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      135.5,
+      22.0,
+      0.30000000000000027,
+      93.51443159781395
+    ],
+    "initial": [
+      223.5,
+      9.0,
+      10.431999999999999,
+      167.24251400560223
+    ],
+    "normalized": [
+      0.6062639821029083,
+      2.4444444444444446,
+      0.02875766871165647,
+      0.559154663237611
+    ],
+    "legal": true,
+    "reward_sum": 0.09034481037584499,
+    "positions": [
+      [
+        6.0,
+        1.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        2.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.0971782999999995,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      142.5,
+      21.0,
+      0.0,
+      103.80320209202563
+    ],
+    "initial": [
+      223.5,
+      9.0,
+      10.431999999999999,
+      167.24251400560223
+    ],
+    "normalized": [
+      0.6375838926174496,
+      2.3333333333333335,
+      0.0,
+      0.6206747292052095
+    ],
+    "legal": true,
+    "reward_sum": 0.1021020112110019,
+    "positions": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.05344000000000193,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      106.0,
+      15.0,
+      0.0,
+      84.52000933706816
+    ],
+    "initial": [
+      106.0,
+      22.0,
+      0.0,
+      89.38393772893772
+    ],
+    "normalized": [
+      1.0,
+      0.6818181818181818,
+      0.0,
+      0.9455838653403286
+    ],
+    "legal": true,
+    "reward_sum": 0.09314948821037242,
+    "positions": [
+      [
+        8.0,
+        9.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.05475720000000095,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      117.0,
+      26.0,
+      0.0,
+      91.095
+    ],
+    "initial": [
+      106.0,
+      22.0,
+      0.0,
+      89.38393772893772
+    ],
+    "normalized": [
+      1.1037735849056605,
+      1.1818181818181819,
+      0.0,
+      1.019142838350344
+    ],
+    "legal": true,
+    "reward_sum": -0.07618365126854656,
+    "positions": [
+      [
+        6.0,
+        7.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.08751949999999908,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      106.0,
+      26.0,
+      0.0,
+      87.00333333333332
+    ],
+    "initial": [
+      106.0,
+      22.0,
+      0.0,
+      89.38393772893772
+    ],
+    "normalized": [
+      1.0,
+      1.1818181818181819,
+      0.0,
+      0.9733665303175193
+    ],
+    "legal": true,
+    "reward_sum": -0.03879617803392527,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.059544199999997716,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      110.5,
+      27.0,
+      0.0,
+      82.00707792207793
+    ],
+    "initial": [
+      106.0,
+      22.0,
+      0.0,
+      89.38393772893772
+    ],
+    "normalized": [
+      1.0424528301886793,
+      1.2272727272727273,
+      0.0,
+      0.9174699616699526
+    ],
+    "legal": true,
+    "reward_sum": -0.04679887978283978,
+    "positions": [
+      [
+        5.0,
+        8.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.07506130000000155,
+    "design_seed": 405,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 469
+  },
+  {
+    "objectives": [
+      140.0,
+      5.0,
+      0.0680000000000005,
+      99.45687306501547
+    ],
+    "initial": [
+      197.0,
+      24.0,
+      4.94,
+      155.4507858807859
+    ],
+    "normalized": [
+      0.7106598984771574,
+      0.20833333333333334,
+      0.013765182186234919,
+      0.6397965278946112
+    ],
+    "legal": true,
+    "reward_sum": 0.6068612645271658,
+    "positions": [
+      [
+        1.0,
+        9.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.07933459999999926,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.5,
+      18.0,
+      0.0,
+      90.06103641456582
+    ],
+    "initial": [
+      197.0,
+      24.0,
+      4.94,
+      155.4507858807859
+    ],
+    "normalized": [
+      0.6218274111675127,
+      0.75,
+      0.0,
+      0.5793540116524917
+    ],
+    "legal": true,
+    "reward_sum": 0.5122046442949989,
+    "positions": [
+      [
+        0.0,
+        6.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 452,
+    "seconds": 0.09700980000000214,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      114.0,
+      25.0,
+      0.0,
+      82.63966386554623
+    ],
+    "initial": [
+      197.0,
+      24.0,
+      4.94,
+      155.4507858807859
+    ],
+    "normalized": [
+      0.5786802030456852,
+      1.0416666666666667,
+      0.0,
+      0.5316130336511904
+    ],
+    "legal": true,
+    "reward_sum": 0.46201002415911446,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        3.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 455,
+    "seconds": 0.06915070000000156,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      126.0,
+      26.0,
+      0.0,
+      94.24638655462186
+    ],
+    "initial": [
+      197.0,
+      24.0,
+      4.94,
+      155.4507858807859
+    ],
+    "normalized": [
+      0.6395939086294417,
+      1.0833333333333333,
+      0.0,
+      0.6062779677865299
+    ],
+    "legal": true,
+    "reward_sum": 0.41769869756267375,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        3.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 451,
+    "seconds": 0.08050330000000017,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      130.5,
+      8.0,
+      0.0,
+      97.82105263157894
+    ],
+    "initial": [
+      205.0,
+      17.0,
+      5.504,
+      146.58689415847317
+    ],
+    "normalized": [
+      0.6365853658536585,
+      0.47058823529411764,
+      0.0,
+      0.6673246826952065
+    ],
+    "legal": true,
+    "reward_sum": 0.5563754290392543,
+    "positions": [
+      [
+        1.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.08108730000000008,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      125.0,
+      17.0,
+      0.0,
+      89.27010025062657
+    ],
+    "initial": [
+      205.0,
+      17.0,
+      5.504,
+      146.58689415847317
+    ],
+    "normalized": [
+      0.6097560975609756,
+      1.0,
+      0.0,
+      0.608991006754791
+    ],
+    "legal": true,
+    "reward_sum": 0.4453132239210583,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.09578070000000238,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      118.0,
+      22.0,
+      0.0,
+      83.30081232492998
+    ],
+    "initial": [
+      205.0,
+      17.0,
+      5.504,
+      146.58689415847317
+    ],
+    "normalized": [
+      0.5756097560975609,
+      1.2941176470588236,
+      0.0,
+      0.5682691676029001
+    ],
+    "legal": true,
+    "reward_sum": 0.3905008573101788,
+    "positions": [
+      [
+        2.0,
+        7.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.05726539999999858,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.5,
+      24.0,
+      0.0,
+      98.73424836601308
+    ],
+    "initial": [
+      205.0,
+      17.0,
+      5.504,
+      146.58689415847317
+    ],
+    "normalized": [
+      0.5975609756097561,
+      1.411764705882353,
+      0.0,
+      0.673554405616049
+    ],
+    "legal": true,
+    "reward_sum": 0.32927997822296057,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.05440250000000191,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      104.5,
+      18.0,
+      0.0,
+      78.53198830409357
+    ],
+    "initial": [
+      93.0,
+      29.0,
+      0.0,
+      81.14833333333334
+    ],
+    "normalized": [
+      1.1236559139784945,
+      0.6206896551724138,
+      0.0,
+      0.9677584871830627
+    ],
+    "legal": true,
+    "reward_sum": 0.07197398591650722,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 471,
+    "seconds": 0.07325159999999897,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 459
+  },
+  {
+    "objectives": [
+      116.0,
+      19.0,
+      0.0,
+      87.91877769289535
+    ],
+    "initial": [
+      93.0,
+      29.0,
+      0.0,
+      81.14833333333334
+    ],
+    "normalized": [
+      1.2473118279569892,
+      0.6551724137931034,
+      0.0,
+      1.0834329441092896
+    ],
+    "legal": true,
+    "reward_sum": 0.003520703535154413,
+    "positions": [
+      [
+        0.0,
+        8.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.08210989999999896,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 459
+  },
+  {
+    "objectives": [
+      103.0,
+      25.0,
+      0.0,
+      79.46166666666667
+    ],
+    "initial": [
+      93.0,
+      29.0,
+      0.0,
+      81.14833333333334
+    ],
+    "normalized": [
+      1.10752688172043,
+      0.8620689655172413,
+      0.0,
+      0.9792150177658198
+    ],
+    "legal": true,
+    "reward_sum": 0.01279728374912718,
+    "positions": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 471,
+    "seconds": 0.056889000000001744,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 459
+  },
+  {
+    "objectives": [
+      109.5,
+      29.0,
+      0.0,
+      83.12
+    ],
+    "initial": [
+      93.0,
+      29.0,
+      0.0,
+      81.14833333333334
+    ],
+    "normalized": [
+      1.1774193548387097,
+      1.0,
+      0.0,
+      1.0242970691531967
+    ],
+    "legal": true,
+    "reward_sum": -0.050429105997976606,
+    "positions": [
+      [
+        2.0,
+        7.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.06144559999999899,
+    "design_seed": 406,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 459
+  },
+  {
+    "objectives": [
+      132.5,
+      9.0,
+      0.0680000000000005,
+      99.10730994152048
+    ],
+    "initial": [
+      189.5,
+      14.0,
+      3.2879999999999994,
+      150.1756680161943
+    ],
+    "normalized": [
+      0.6992084432717678,
+      0.6428571428571429,
+      0.02068126520681281,
+      0.6599425276459112
+    ],
+    "legal": true,
+    "reward_sum": 0.4943276552545914,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.0673950000000012,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      130.5,
+      17.0,
+      0.0,
+      103.73536114040759
+    ],
+    "initial": [
+      189.5,
+      14.0,
+      3.2879999999999994,
+      150.1756680161943
+    ],
+    "normalized": [
+      0.6886543535620053,
+      1.2142857142857142,
+      0.0,
+      0.6907601112133639
+    ],
+    "legal": true,
+    "reward_sum": 0.35157495523472915,
+    "positions": [
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07681450000000112,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      129.0,
+      23.0,
+      0.0,
+      94.80706293706295
+    ],
+    "initial": [
+      189.5,
+      14.0,
+      3.2879999999999994,
+      150.1756680161943
+    ],
+    "normalized": [
+      0.6807387862796834,
+      1.6428571428571428,
+      0.0,
+      0.6313077490478642
+    ],
+    "legal": true,
+    "reward_sum": 0.26127408045382733,
+    "positions": [
+      [
+        3.0,
+        8.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.079009199999998,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      132.0,
+      20.0,
+      0.0,
+      100.35461538461537
+    ],
+    "initial": [
+      189.5,
+      14.0,
+      3.2879999999999994,
+      150.1756680161943
+    ],
+    "normalized": [
+      0.6965699208443272,
+      1.4285714285714286,
+      0.0,
+      0.6682481703613502
+    ],
+    "legal": true,
+    "reward_sum": 0.3016526200557235,
+    "positions": [
+      [
+        3.0,
+        8.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        1.0,
+        4.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.08940780000000004,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      159.5,
+      5.0,
+      0.09200000000000008,
+      113.43076711386308
+    ],
+    "initial": [
+      200.5,
+      10.0,
+      4.456,
+      143.39531288113332
+    ],
+    "normalized": [
+      0.7955112219451371,
+      0.5,
+      0.020646319569120303,
+      0.7910353890568992
+    ],
+    "legal": true,
+    "reward_sum": 0.47320176735721076,
+    "positions": [
+      [
+        8.0,
+        1.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 471,
+    "seconds": 0.050143799999997185,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      141.0,
+      21.0,
+      0.0,
+      108.31009931245224
+    ],
+    "initial": [
+      200.5,
+      10.0,
+      4.456,
+      143.39531288113332
+    ],
+    "normalized": [
+      0.7032418952618454,
+      2.1,
+      0.0,
+      0.7553252413643062
+    ],
+    "legal": true,
+    "reward_sum": 0.11035821584346207,
+    "positions": [
+      [
+        6.0,
+        2.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.07864610000000027,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      142.0,
+      23.0,
+      0.0,
+      105.510756302521
+    ],
+    "initial": [
+      200.5,
+      10.0,
+      4.456,
+      143.39531288113332
+    ],
+    "normalized": [
+      0.7082294264339152,
+      2.3,
+      0.0,
+      0.7358033828482491
+    ],
+    "legal": true,
+    "reward_sum": 0.06399179767945891,
+    "positions": [
+      [
+        6.0,
+        2.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        3.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.09209090000000231,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      137.0,
+      20.0,
+      0.0,
+      106.19008403361345
+    ],
+    "initial": [
+      200.5,
+      10.0,
+      4.456,
+      143.39531288113332
+    ],
+    "normalized": [
+      0.683291770573566,
+      2.0,
+      0.0,
+      0.7405408301011838
+    ],
+    "legal": true,
+    "reward_sum": 0.14404184983131252,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        1.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.16059339999999978,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.0,
+      21.0,
+      0.0,
+      80.91333333333333
+    ],
+    "initial": [
+      104.5,
+      27.0,
+      0.0,
+      90.105
+    ],
+    "normalized": [
+      1.1004784688995215,
+      0.7777777777777778,
+      0.0,
+      0.8979893827571536
+    ],
+    "legal": true,
+    "reward_sum": 0.055938592641386786,
+    "positions": [
+      [
+        6.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        9.0,
+        4.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 469,
+    "seconds": 0.11902010000000018,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      118.5,
+      27.0,
+      0.0,
+      90.0305791267556
+    ],
+    "initial": [
+      104.5,
+      27.0,
+      0.0,
+      90.105
+    ],
+    "normalized": [
+      1.1339712918660287,
+      1.0,
+      0.0,
+      0.9991740649992297
+    ],
+    "legal": true,
+    "reward_sum": -0.0332863392163146,
+    "positions": [
+      [
+        4.0,
+        6.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.1295262000000008,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      109.5,
+      33.0,
+      0.0,
+      95.03
+    ],
+    "initial": [
+      104.5,
+      27.0,
+      0.0,
+      90.105
+    ],
+    "normalized": [
+      1.0478468899521531,
+      1.2222222222222223,
+      0.0,
+      1.0546584540258588
+    ],
+    "legal": true,
+    "reward_sum": -0.0811818915500585,
+    "positions": [
+      [
+        4.0,
+        6.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        3.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 470,
+    "seconds": 0.07710469999999958,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      109.0,
+      27.0,
+      0.0,
+      84.15725490196077
+    ],
+    "initial": [
+      104.5,
+      27.0,
+      0.0,
+      90.105
+    ],
+    "normalized": [
+      1.0430622009569377,
+      1.0,
+      0.0,
+      0.9339909539088925
+    ],
+    "legal": true,
+    "reward_sum": 0.00573671128354241,
+    "positions": [
+      [
+        6.0,
+        4.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.12850150000000227,
+    "design_seed": 406,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      104.0,
+      12.0,
+      0.0,
+      77.48315789473683
+    ],
+    "initial": [
+      161.5,
+      27.0,
+      1.588,
+      121.65046536796535
+    ],
+    "normalized": [
+      0.6439628482972136,
+      0.4444444444444444,
+      0.0,
+      0.6369326879298626
+    ],
+    "legal": true,
+    "reward_sum": 0.5686650048321198,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        9.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.05474059999999881,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      109.0,
+      30.0,
+      0.0,
+      90.92999999999999
+    ],
+    "initial": [
+      161.5,
+      27.0,
+      1.588,
+      121.65046536796535
+    ],
+    "normalized": [
+      0.6749226006191951,
+      1.1111111111111112,
+      0.0,
+      0.7474693970545625
+    ],
+    "legal": true,
+    "reward_sum": 0.3666242228037829,
+    "positions": [
+      [
+        4.0,
+        7.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        9.0,
+        4.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.07482770000000016,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      112.5,
+      27.0,
+      0.0,
+      87.42428571428573
+    ],
+    "initial": [
+      161.5,
+      27.0,
+      1.588,
+      121.65046536796535
+    ],
+    "normalized": [
+      0.6965944272445821,
+      1.0,
+      0.0,
+      0.7186514696006044
+    ],
+    "legal": true,
+    "reward_sum": 0.39618852578870345,
+    "positions": [
+      [
+        5.0,
+        7.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        9.0,
+        3.0
+      ],
+      [
+        7.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.05214739999999907,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      116.0,
+      29.0,
+      0.0,
+      87.5045238095238
+    ],
+    "initial": [
+      161.5,
+      27.0,
+      1.588,
+      121.65046536796535
+    ],
+    "normalized": [
+      0.718266253869969,
+      1.0740740740740742,
+      0.0,
+      0.7193110486247813
+    ],
+    "legal": true,
+    "reward_sum": 0.37208715585779395,
+    "positions": [
+      [
+        5.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        6.0,
+        1.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.06947410000000076,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      127.5,
+      7.0,
+      0.2600000000000007,
+      96.82011695906432
+    ],
+    "initial": [
+      197.5,
+      14.0,
+      5.112000000000001,
+      147.66790849673203
+    ],
+    "normalized": [
+      0.6455696202531646,
+      0.5,
+      0.050860719874804505,
+      0.6556611923653474
+    ],
+    "legal": true,
+    "reward_sum": 0.536977116876671,
+    "positions": [
+      [
+        8.0,
+        0.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        8.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.050909099999998375,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      102.0,
+      23.0,
+      0.0,
+      86.85384615384615
+    ],
+    "initial": [
+      197.5,
+      14.0,
+      5.112000000000001,
+      147.66790849673203
+    ],
+    "normalized": [
+      0.5164556962025316,
+      1.6428571428571428,
+      0.0,
+      0.5881700840624303
+    ],
+    "legal": true,
+    "reward_sum": 0.3131292692194737,
+    "positions": [
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.056639700000001625,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      108.0,
+      21.0,
+      0.5919999999999996,
+      86.12289377289376
+    ],
+    "initial": [
+      197.5,
+      14.0,
+      5.112000000000001,
+      147.66790849673203
+    ],
+    "normalized": [
+      0.5468354430379747,
+      1.5,
+      0.1158059467918622,
+      0.5832201095663226
+    ],
+    "legal": true,
+    "reward_sum": 0.3135346251509601,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.06245979999999918,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      111.5,
+      26.0,
+      0.0,
+      88.03347985347985
+    ],
+    "initial": [
+      197.5,
+      14.0,
+      5.112000000000001,
+      147.66790849673203
+    ],
+    "normalized": [
+      0.5645569620253165,
+      1.8571428571428572,
+      0.0,
+      0.5961585069475545
+    ],
+    "legal": true,
+    "reward_sum": 0.245535418471068,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        5.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.07273589999999786,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      86.5,
+      19.0,
+      0.0,
+      69.05843137254902
+    ],
+    "initial": [
+      99.5,
+      35.0,
+      0.0,
+      89.67999999999999
+    ],
+    "normalized": [
+      0.8693467336683417,
+      0.5428571428571428,
+      0.0,
+      0.7700538734673175
+    ],
+    "legal": true,
+    "reward_sum": 0.20443556250179945,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.052845299999997764,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 460
+  },
+  {
+    "objectives": [
+      99.0,
+      21.0,
+      0.0,
+      79.34315789473685
+    ],
+    "initial": [
+      99.5,
+      35.0,
+      0.0,
+      89.67999999999999
+    ],
+    "normalized": [
+      0.9949748743718593,
+      0.6,
+      0.0,
+      0.8847363725996527
+    ],
+    "legal": true,
+    "reward_sum": 0.130072188257122,
+    "positions": [
+      [
+        8.0,
+        2.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        9.0,
+        5.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.06332199999999943,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 460
+  },
+  {
+    "objectives": [
+      90.5,
+      22.0,
+      0.0,
+      72.73
+    ],
+    "initial": [
+      99.5,
+      35.0,
+      0.0,
+      89.67999999999999
+    ],
+    "normalized": [
+      0.9095477386934674,
+      0.6285714285714286,
+      0.0,
+      0.8109946476360393
+    ],
+    "legal": true,
+    "reward_sum": 0.16272154627476615,
+    "positions": [
+      [
+        8.0,
+        2.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        9.0,
+        4.0
+      ],
+      [
+        9.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.07583179999999956,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 460
+  },
+  {
+    "objectives": [
+      102.5,
+      28.0,
+      0.0,
+      85.14456709956711
+    ],
+    "initial": [
+      99.5,
+      35.0,
+      0.0,
+      89.67999999999999
+    ],
+    "normalized": [
+      1.0301507537688441,
+      0.8,
+      0.0,
+      0.9494264841610963
+    ],
+    "legal": true,
+    "reward_sum": 0.05510569051751486,
+    "positions": [
+      [
+        7.0,
+        2.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        4.0,
+        1.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 459,
+    "seconds": 0.10285690000000258,
+    "design_seed": 407,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 460
+  },
+  {
+    "objectives": [
+      125.5,
+      7.0,
+      0.9199999999999999,
+      97.54999999999998
+    ],
+    "initial": [
+      183.5,
+      12.0,
+      5.896000000000003,
+      138.12968684909862
+    ],
+    "normalized": [
+      0.6839237057220708,
+      0.5833333333333334,
+      0.1560379918588873,
+      0.7062203804644082
+    ],
+    "legal": true,
+    "reward_sum": 0.4676211471553251,
+    "positions": [
+      [
+        8.0,
+        2.0
+      ],
+      [
+        7.0,
+        9.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 474,
+    "seconds": 0.08110470000000092,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      121.5,
+      20.0,
+      0.004000000000000448,
+      90.39011204481793
+    ],
+    "initial": [
+      183.5,
+      12.0,
+      5.896000000000003,
+      138.12968684909862
+    ],
+    "normalized": [
+      0.662125340599455,
+      1.6666666666666667,
+      0.0006784260515604555,
+      0.6543858464224686
+    ],
+    "legal": true,
+    "reward_sum": 0.25403593006496233,
+    "positions": [
+      [
+        6.0,
+        5.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        9.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.12426729999999964,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      120.5,
+      27.0,
+      0.0,
+      92.34047952047953
+    ],
+    "initial": [
+      183.5,
+      12.0,
+      5.896000000000003,
+      138.12968684909862
+    ],
+    "normalized": [
+      0.6566757493188011,
+      2.25,
+      0.0,
+      0.6685056748254121
+    ],
+    "legal": true,
+    "reward_sum": 0.10620464396394667,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        8.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.12657139999999956,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      133.0,
+      25.0,
+      0.0,
+      102.11635642135641
+    ],
+    "initial": [
+      183.5,
+      12.0,
+      5.896000000000003,
+      138.12968684909862
+    ],
+    "normalized": [
+      0.7247956403269755,
+      2.0833333333333335,
+      0.0,
+      0.7392788527271087
+    ],
+    "legal": true,
+    "reward_sum": 0.1131480434031456,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        4.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.1335341000000021,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      116.5,
+      12.0,
+      0.18400000000000016,
+      88.92011695906432
+    ],
+    "initial": [
+      171.5,
+      11.0,
+      2.1679999999999997,
+      128.77766769865838
+    ],
+    "normalized": [
+      0.6793002915451894,
+      1.0909090909090908,
+      0.08487084870848717,
+      0.6904933017356604
+    ],
+    "legal": true,
+    "reward_sum": 0.36360661677539297,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        9.0,
+        2.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        9.0,
+        4.0
+      ],
+      [
+        8.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.04825830000000053,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      104.5,
+      23.0,
+      0.0,
+      80.29315789473685
+    ],
+    "initial": [
+      171.5,
+      11.0,
+      2.1679999999999997,
+      128.77766769865838
+    ],
+    "normalized": [
+      0.60932944606414,
+      2.090909090909091,
+      0.0,
+      0.6235021904778087
+    ],
+    "legal": true,
+    "reward_sum": 0.1690648181372401,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        1.0
+      ],
+      [
+        6.0,
+        3.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        9.0,
+        1.0
+      ],
+      [
+        7.0,
+        3.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.07903780000000182,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      113.5,
+      25.0,
+      0.0,
+      84.78267206477732
+    ],
+    "initial": [
+      171.5,
+      11.0,
+      2.1679999999999997,
+      128.77766769865838
+    ],
+    "normalized": [
+      0.6618075801749271,
+      2.272727272727273,
+      0.0,
+      0.6583647116763289
+    ],
+    "legal": true,
+    "reward_sum": 0.10177510885536782,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        9.0,
+        4.0
+      ],
+      [
+        6.0,
+        2.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.11516050000000178,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      119.5,
+      28.0,
+      0.0,
+      87.86620869326752
+    ],
+    "initial": [
+      171.5,
+      11.0,
+      2.1679999999999997,
+      128.77766769865838
+    ],
+    "normalized": [
+      0.6967930029154519,
+      2.5454545454545454,
+      0.0,
+      0.6823093651523161
+    ],
+    "legal": true,
+    "reward_sum": 0.018860771619421648,
+    "positions": [
+      [
+        7.0,
+        6.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        7.0,
+        4.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 464,
+    "seconds": 0.12440980000000224,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      96.0,
+      15.0,
+      0.0,
+      83.38999999999999
+    ],
+    "initial": [
+      95.5,
+      28.0,
+      0.0,
+      79.3854945054945
+    ],
+    "normalized": [
+      1.0052356020942408,
+      0.5357142857142857,
+      0.0,
+      1.050443793534955
+    ],
+    "legal": true,
+    "reward_sum": 0.10215157966412958,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 466,
+    "seconds": 0.13620389999999816,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 468
+  },
+  {
+    "objectives": [
+      94.0,
+      26.0,
+      0.0,
+      75.81
+    ],
+    "initial": [
+      95.5,
+      28.0,
+      0.0,
+      79.3854945054945
+    ],
+    "normalized": [
+      0.9842931937172775,
+      0.9285714285714286,
+      0.0,
+      0.9549603548133465
+    ],
+    "legal": true,
+    "reward_sum": 0.03304375572448687,
+    "positions": [
+      [
+        8.0,
+        8.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        6.0,
+        4.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.17129830000000013,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 468
+  },
+  {
+    "objectives": [
+      102.5,
+      24.0,
+      0.0,
+      84.84071428571428
+    ],
+    "initial": [
+      95.5,
+      28.0,
+      0.0,
+      79.3854945054945
+    ],
+    "normalized": [
+      1.0732984293193717,
+      0.8571428571428571,
+      0.0,
+      1.0687180928228923
+    ],
+    "legal": true,
+    "reward_sum": 0.00021015517871970663,
+    "positions": [
+      [
+        8.0,
+        3.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        8.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.21271499999999932,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 468
+  },
+  {
+    "objectives": [
+      104.5,
+      26.0,
+      0.0,
+      79.26287545787545
+    ],
+    "initial": [
+      95.5,
+      28.0,
+      0.0,
+      79.3854945054945
+    ],
+    "normalized": [
+      1.094240837696335,
+      0.9285714285714286,
+      0.0,
+      0.9984553973193356
+    ],
+    "legal": true,
+    "reward_sum": -0.005316915896774821,
+    "positions": [
+      [
+        7.0,
+        3.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.16099940000000146,
+    "design_seed": 407,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 468
+  },
+  {
+    "objectives": [
+      122.0,
+      20.0,
+      0.0,
+      77.42988304093568
+    ],
+    "initial": [
+      167.0,
+      23.0,
+      2.4480000000000004,
+      119.21749066293185
+    ],
+    "normalized": [
+      0.7305389221556886,
+      0.8695652173913043,
+      0.0,
+      0.6494842544526972
+    ],
+    "legal": true,
+    "reward_sum": 0.4376029015000774,
+    "positions": [
+      [
+        3.0,
+        4.0
+      ],
+      [
+        1.0,
+        6.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        3.0,
+        6.0
+      ],
+      [
+        0.0,
+        9.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 460,
+    "seconds": 0.09541180000000082,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.0,
+      23.0,
+      0.0,
+      101.84742081447963
+    ],
+    "initial": [
+      167.0,
+      23.0,
+      2.4480000000000004,
+      119.21749066293185
+    ],
+    "normalized": [
+      0.7305389221556886,
+      1.0,
+      0.0,
+      0.8542993167205366
+    ],
+    "legal": true,
+    "reward_sum": 0.35379044028094364,
+    "positions": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        0.0,
+        6.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        9.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 456,
+    "seconds": 0.08934290000000189,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      105.0,
+      25.0,
+      0.0,
+      85.9204761904762
+    ],
+    "initial": [
+      167.0,
+      23.0,
+      2.4480000000000004,
+      119.21749066293185
+    ],
+    "normalized": [
+      0.6287425149700598,
+      1.0869565217391304,
+      0.0,
+      0.7207036124707776
+    ],
+    "legal": true,
+    "reward_sum": 0.390899337705008,
+    "positions": [
+      [
+        3.0,
+        6.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        3.0,
+        8.0
+      ],
+      [
+        2.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 454,
+    "seconds": 0.08528929999999946,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      131.0,
+      26.0,
+      0.0,
+      106.8897619047619
+    ],
+    "initial": [
+      167.0,
+      23.0,
+      2.4480000000000004,
+      119.21749066293185
+    ],
+    "normalized": [
+      0.7844311377245509,
+      1.1304347826086956,
+      0.0,
+      0.8965946297844449
+    ],
+    "legal": true,
+    "reward_sum": 0.29713486247057713,
+    "positions": [
+      [
+        2.0,
+        5.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        8.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 453,
+    "seconds": 0.0788271000000016,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      136.5,
+      6.0,
+      0.524,
+      101.7096160130719
+    ],
+    "initial": [
+      237.5,
+      10.0,
+      9.948,
+      180.04266178266175
+    ],
+    "normalized": [
+      0.5747368421052632,
+      0.6,
+      0.052673904302372336,
+      0.5649195307712709
+    ],
+    "legal": true,
+    "reward_sum": 0.5519174307052734,
+    "positions": [
+      [
+        9.0,
+        8.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        7.0,
+        9.0
+      ],
+      [
+        9.0,
+        0.0
+      ]
+    ],
+    "objective_candidates": 472,
+    "seconds": 0.07638250000000113,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      129.0,
+      18.0,
+      0.0,
+      107.68
+    ],
+    "initial": [
+      237.5,
+      10.0,
+      9.948,
+      180.04266178266175
+    ],
+    "normalized": [
+      0.5431578947368421,
+      1.8,
+      0.0,
+      0.598080471227346
+    ],
+    "legal": true,
+    "reward_sum": 0.264690408508953,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        0.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        9.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 463,
+    "seconds": 0.08447220000000044,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      122.0,
+      23.0,
+      0.0,
+      94.86411764705883
+    ],
+    "initial": [
+      237.5,
+      10.0,
+      9.948,
+      180.04266178266175
+    ],
+    "normalized": [
+      0.5136842105263157,
+      2.3,
+      0.0,
+      0.5268979957737678
+    ],
+    "legal": true,
+    "reward_sum": 0.1648544484249791,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        7.0,
+        8.0
+      ],
+      [
+        6.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.09571829999999792,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      131.5,
+      20.0,
+      0.0,
+      93.7475
+    ],
+    "initial": [
+      237.5,
+      10.0,
+      9.948,
+      180.04266178266175
+    ],
+    "normalized": [
+      0.5536842105263158,
+      2.0,
+      0.0,
+      0.5206960343275038
+    ],
+    "legal": true,
+    "reward_sum": 0.2314049387865451,
+    "positions": [
+      [
+        8.0,
+        7.0
+      ],
+      [
+        7.0,
+        5.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        1.0,
+        8.0
+      ],
+      [
+        8.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07732790000000023,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      103.5,
+      23.0,
+      0.0,
+      64.38142287537025
+    ],
+    "initial": [
+      87.0,
+      30.0,
+      0.0,
+      77.66
+    ],
+    "normalized": [
+      1.1896551724137931,
+      0.7666666666666667,
+      0.0,
+      0.8290165191265806
+    ],
+    "legal": true,
+    "reward_sum": 0.0536654104482399,
+    "positions": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0
+      ],
+      [
+        0.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.05898170000000036,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      110.0,
+      25.0,
+      0.0,
+      76.76113826232248
+    ],
+    "initial": [
+      87.0,
+      30.0,
+      0.0,
+      77.66
+    ],
+    "normalized": [
+      1.264367816091954,
+      0.8333333333333334,
+      0.0,
+      0.9884256794015256
+    ],
+    "legal": true,
+    "reward_sum": -0.02153170720670324,
+    "positions": [
+      [
+        0.0,
+        5.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 467,
+    "seconds": 0.07222909999999771,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      101.5,
+      29.0,
+      0.0,
+      80.32
+    ],
+    "initial": [
+      87.0,
+      30.0,
+      0.0,
+      77.66
+    ],
+    "normalized": [
+      1.1666666666666667,
+      0.9666666666666667,
+      0.0,
+      1.034251867113057
+    ],
+    "legal": true,
+    "reward_sum": -0.04189630011159755,
+    "positions": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        3.0,
+        1.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.05286969999999869,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      105.5,
+      28.0,
+      0.0,
+      74.184652014652
+    ],
+    "initial": [
+      87.0,
+      30.0,
+      0.0,
+      77.66
+    ],
+    "normalized": [
+      1.2126436781609196,
+      0.9333333333333333,
+      0.0,
+      0.955249188960237
+    ],
+    "legal": true,
+    "reward_sum": -0.025306550113622466,
+    "positions": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        3.0,
+        1.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        3.0,
+        7.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.07055200000000283,
+    "design_seed": 408,
+    "start_seed": 9101,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 463
+  },
+  {
+    "objectives": [
+      122.0,
+      7.0,
+      0.0,
+      94.83
+    ],
+    "initial": [
+      180.0,
+      11.0,
+      1.9599999999999995,
+      129.6494117647059
+    ],
+    "normalized": [
+      0.6777777777777778,
+      0.6363636363636364,
+      0.0,
+      0.7314340937551043
+    ],
+    "legal": true,
+    "reward_sum": 0.4886061230258704,
+    "positions": [
+      [
+        7.0,
+        8.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        0.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ],
+      [
+        9.0,
+        8.0
+      ],
+      [
+        9.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.06172779999999989,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      121.0,
+      19.0,
+      0.0,
+      82.88009976865239
+    ],
+    "initial": [
+      180.0,
+      11.0,
+      1.9599999999999995,
+      129.6494117647059
+    ],
+    "normalized": [
+      0.6722222222222223,
+      1.7272727272727273,
+      0.0,
+      0.6392632148541272
+    ],
+    "legal": true,
+    "reward_sum": 0.2403104589127308,
+    "positions": [
+      [
+        1.0,
+        6.0
+      ],
+      [
+        2.0,
+        7.0
+      ],
+      [
+        0.0,
+        4.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        0.0,
+        7.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07139520000000132,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.0,
+      23.0,
+      0.0,
+      94.55857142857143
+    ],
+    "initial": [
+      180.0,
+      11.0,
+      1.9599999999999995,
+      129.6494117647059
+    ],
+    "normalized": [
+      0.6388888888888888,
+      2.090909090909091,
+      0.0,
+      0.7293405356916001
+    ],
+    "legal": true,
+    "reward_sum": 0.13521537112760507,
+    "positions": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        6.0,
+        8.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        1.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.07980039999999988,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      115.0,
+      22.0,
+      0.0,
+      95.19087662337662
+    ],
+    "initial": [
+      180.0,
+      11.0,
+      1.9599999999999995,
+      129.6494117647059
+    ],
+    "normalized": [
+      0.6388888888888888,
+      2.0,
+      0.0,
+      0.7342175743622632
+    ],
+    "legal": true,
+    "reward_sum": 0.156723384187212,
+    "positions": [
+      [
+        4.0,
+        7.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        1.0,
+        7.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        2.0,
+        8.0
+      ],
+      [
+        8.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 461,
+    "seconds": 0.08255940000000095,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "uniform",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      146.5,
+      5.0,
+      0.0,
+      97.74174603174605
+    ],
+    "initial": [
+      192.0,
+      9.0,
+      5.58,
+      133.21849673202613
+    ],
+    "normalized": [
+      0.7630208333333334,
+      0.5555555555555556,
+      0.0,
+      0.7336950080464962
+    ],
+    "legal": true,
+    "reward_sum": 0.4869321507661537,
+    "positions": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        9.0,
+        9.0
+      ]
+    ],
+    "objective_candidates": 473,
+    "seconds": 0.03956810000000033,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      138.5,
+      12.0,
+      0.0,
+      113.0451515151515
+    ],
+    "initial": [
+      192.0,
+      9.0,
+      5.58,
+      133.21849673202613
+    ],
+    "normalized": [
+      0.7213541666666666,
+      1.3333333333333333,
+      0.0,
+      0.8485694876331322
+    ],
+    "legal": true,
+    "reward_sum": 0.27418575309171694,
+    "positions": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        3.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 473,
+    "seconds": 0.08422459999999887,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      106.5,
+      23.0,
+      0.0,
+      82.59145604395606
+    ],
+    "initial": [
+      192.0,
+      9.0,
+      5.58,
+      133.21849673202613
+    ],
+    "normalized": [
+      0.5546875,
+      2.5555555555555554,
+      0.0,
+      0.6199698845881123
+    ],
+    "legal": true,
+    "reward_sum": 0.06744676496408304,
+    "positions": [
+      [
+        8.0,
+        5.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        9.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.06507260000000059,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      109.5,
+      22.0,
+      0.0,
+      76.35746857717444
+    ],
+    "initial": [
+      192.0,
+      9.0,
+      5.58,
+      133.21849673202613
+    ],
+    "normalized": [
+      0.5703125,
+      2.4444444444444446,
+      0.0,
+      0.573174675066108
+    ],
+    "legal": true,
+    "reward_sum": 0.10301709512236189,
+    "positions": [
+      [
+        8.0,
+        4.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        8.0,
+        1.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.06868860000000154,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "edge_biased",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 0
+  },
+  {
+    "objectives": [
+      79.5,
+      27.0,
+      0.0,
+      60.831568627450984
+    ],
+    "initial": [
+      79.5,
+      32.0,
+      0.0,
+      70.84372549019608
+    ],
+    "normalized": [
+      1.0,
+      0.84375,
+      0.0,
+      0.8586726376476255
+    ],
+    "legal": true,
+    "reward_sum": 0.07439434058809365,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        8.0,
+        6.0
+      ],
+      [
+        9.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 468,
+    "seconds": 0.06041829999999848,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "greedy",
+    "model_seed": null,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      101.0,
+      28.0,
+      0.0,
+      85.04000000000002
+    ],
+    "initial": [
+      79.5,
+      32.0,
+      0.0,
+      70.84372549019608
+    ],
+    "normalized": [
+      1.270440251572327,
+      0.875,
+      0.0,
+      1.2003885935073888
+    ],
+    "legal": true,
+    "reward_sum": -0.08645721126992897,
+    "positions": [
+      [
+        9.0,
+        6.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        5.0,
+        7.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0
+      ],
+      [
+        7.0,
+        5.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.09684139999999886,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 17,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      102.0,
+      28.0,
+      0.0,
+      82.60285714285715
+    ],
+    "initial": [
+      79.5,
+      32.0,
+      0.0,
+      70.84372549019608
+    ],
+    "normalized": [
+      1.2830188679245282,
+      0.875,
+      0.0,
+      1.1659869179845488
+    ],
+    "legal": true,
+    "reward_sum": -0.0810014464772693,
+    "positions": [
+      [
+        7.0,
+        3.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        2.0,
+        5.0
+      ],
+      [
+        8.0,
+        5.0
+      ],
+      [
+        7.0,
+        6.0
+      ],
+      [
+        6.0,
+        6.0
+      ]
+    ],
+    "objective_candidates": 462,
+    "seconds": 0.06214600000000203,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 29,
+    "initializer_objective_calls": 464
+  },
+  {
+    "objectives": [
+      98.5,
+      23.0,
+      0.0,
+      67.53647058823528
+    ],
+    "initial": [
+      79.5,
+      32.0,
+      0.0,
+      70.84372549019608
+    ],
+    "normalized": [
+      1.2389937106918238,
+      0.71875,
+      0.0,
+      0.9533161916729169
+    ],
+    "legal": true,
+    "reward_sum": 0.022235024408814794,
+    "positions": [
+      [
+        7.0,
+        4.0
+      ],
+      [
+        7.0,
+        2.0
+      ],
+      [
+        6.0,
+        7.0
+      ],
+      [
+        8.0,
+        4.0
+      ],
+      [
+        8.0,
+        7.0
+      ],
+      [
+        8.0,
+        8.0
+      ]
+    ],
+    "objective_candidates": 465,
+    "seconds": 0.06994279999999975,
+    "design_seed": 408,
+    "start_seed": 9102,
+    "initializer": "hpwl_warm_start",
+    "method": "conditioned",
+    "model_seed": 43,
+    "initializer_objective_calls": 464
+  }
+]

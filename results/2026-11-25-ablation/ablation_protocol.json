@@ -1,0 +1,97 @@
+{
+  "scope": "synthetic CPU, matched mask-and-reward bundles with joint arm",
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "training_design_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "episodes_per_policy": 128,
+  "evaluation_design_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "start_seeds": [
+    9101,
+    9102
+  ],
+  "unnormalized_weights_and_training_timing_metric": {
+    "wire_regularity": [
+      [
+        0.7,
+        0.3,
+        0,
+        0
+      ],
+      "path"
+    ],
+    "timing": [
+      [
+        0.7,
+        0.3,
+        0.3,
+        0
+      ],
+      "path"
+    ],
+    "critical_net": [
+      [
+        0.7,
+        0.3,
+        0.3,
+        0
+      ],
+      "critical_net"
+    ],
+    "congestion": [
+      [
+        0.7,
+        0.3,
+        0,
+        0.3
+      ],
+      "path"
+    ],
+    "timing_congestion": [
+      [
+        0.7,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "path"
+    ]
+  },
+  "evaluated_objectives": [
+    "hpwl",
+    "regularity",
+    "timing_proxy",
+    "overflow_proxy"
+  ],
+  "evaluation_timing_metric": "path",
+  "checkpoint_rule": "last fixed-budget model",
+  "torch": "1.7.1+cpu",
+  "numpy": "1.21.2",
+  "source_sha256": {
+    "ablate.py": "ce810be8c2f46ecc6d621b8c3f84507764ecfd4f837096dbe0ef0ccd860b7e9a",
+    "run.py": "b8e8574359a40416c1788667cef306d5e22ac428c5ae34fe6fc878ebdcd8a627",
+    "objectives.py": "bc804f8435a855b8214d53889c248ee7400222489bc39a091fab98e6f154ba34",
+    "ppo.py": "2f0ccd54be00ac6cd76fefceecddf9793c74cf3f8d365181160d05195e624289",
+    "placement_rl.py": "aaabc40de33a10adc3769017c557c707c9c026460a25c28b1979a27bd4b818ab"
+  }
+}

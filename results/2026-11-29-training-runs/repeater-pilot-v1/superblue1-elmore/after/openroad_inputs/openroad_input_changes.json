@@ -1,0 +1,160 @@
+{
+ "lef": {
+  "routing_layers": [
+   "metal1",
+   "metal2",
+   "metal3",
+   "metal4",
+   "metal5",
+   "metal6"
+  ],
+  "inserted_cuts": [
+   {
+    "cut": "via1",
+    "between": [
+     "metal1",
+     "metal2"
+    ],
+    "half_size_um": 0.0325
+   },
+   {
+    "cut": "via2",
+    "between": [
+     "metal2",
+     "metal3"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via3",
+    "between": [
+     "metal3",
+     "metal4"
+    ],
+    "half_size_um": 0.035
+   },
+   {
+    "cut": "via4",
+    "between": [
+     "metal4",
+     "metal5"
+    ],
+    "half_size_um": 0.07
+   },
+   {
+    "cut": "via5",
+    "between": [
+     "metal5",
+     "metal6"
+    ],
+    "half_size_um": 0.07
+   }
+  ],
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ]
+ },
+ "floorplan": {
+  "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue1/superblue1.def",
+  "placed_diearea": "( 0 0 ) ( 15638000 5730000 )",
+  "floorplan_diearea": "( 0 0 ) ( 17086320 6262020 )",
+  "placed_rows": 1673,
+  "floorplan_rows": 1829,
+  "placed_pins_identical": true,
+  "components": 1209716
+ },
+ "def": {
+  "dropped_tracks": [
+   "TRACKS X 1870 DO 10170 STEP 1680 LAYER metal9 ;",
+   "TRACKS Y 3610 DO 1830 STEP 3420 LAYER metal9 ;",
+   "TRACKS Y 2090 DO 3295 STEP 1900 LAYER metal8 ;",
+   "TRACKS X 1870 DO 10170 STEP 1680 LAYER metal8 ;",
+   "TRACKS X 750 DO 30510 STEP 560 LAYER metal7 ;",
+   "TRACKS Y 2090 DO 3295 STEP 1900 LAYER metal7 ;"
+  ],
+  "moved_pins": {},
+  "separated_pins": {
+   "p17776": {
+    "from": [
+     5532420,
+     7220
+    ],
+    "to": [
+     5533940,
+     7220
+    ],
+    "reason": "stacked"
+   },
+   "p17812": {
+    "from": [
+     5608420,
+     7220
+    ],
+    "to": [
+     5609940,
+     7220
+    ],
+    "reason": "stacked"
+   },
+   "p17920": {
+    "from": [
+     5533940,
+     7220
+    ],
+    "to": [
+     5536980,
+     7220
+    ],
+    "reason": "stacked"
+   },
+   "p17988": {
+    "from": [
+     5609940,
+     7220
+    ],
+    "to": [
+     5611460,
+     7220
+    ],
+    "reason": "stacked"
+   },
+   "p18824": {
+    "from": [
+     14102180,
+     6262020
+    ],
+    "to": [
+     14103700,
+     6262020
+    ],
+    "reason": "stacked"
+   }
+  }
+ },
+ "verilog": {
+  "netlist_instances": 1206104,
+  "added_instances": 3612,
+  "added_by_cell": {
+   "block_9x9_0": 49,
+   "block_23x9_0": 2,
+   "block_26x9_0": 3304,
+   "block_100x144_0": 251,
+   "block_43x63_0": 6
+  }
+ },
+ "inputs": {
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue1/superblue1.lef": "3c4ed09082348558ce26168e83148d6bbcc805f26ed282d6cf27d80a686ac9e8",
+  "/home/aditya_birari121_gmail_com/work/repeater-pilot-v1/superblue1-elmore/balanced.def": "d893be968839b5cbbd28aa2fa1d836b082510c58a3f22ce1e66b7f0330261e44",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue1/superblue1.def": "d196263c4760bebb619612026007c3033d502ad78cf11546400e3e4092406ca7",
+  "/home/aditya_birari121_gmail_com/work/benchmark/superblue1/superblue1.v": "74fb6409fce19d646e6d356f34fd186ca0e385f20dbe9915f2b273143393c77f"
+ },
+ "outputs": {
+  "after/openroad_inputs/superblue1.lef": "0ebade14c2a807ce24b51d46cc319ab7147a1caa1a07932c6258dc7bb956cf08",
+  "after/openroad_inputs/balanced.def": "081d6430a7fae54f978ef0ba58e428bf03ac9d04ea337110cb4c5930406e2bed",
+  "after/openroad_inputs/superblue1.v": "11670e3e4e909337a0c560ab4240a3f6048a6991569fc4339c5c61f0595b0988"
+ }
+}

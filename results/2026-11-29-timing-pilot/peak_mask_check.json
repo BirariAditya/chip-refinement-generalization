@@ -1,0 +1,52 @@
+{
+  "guidance_dir": "/home/aditya_birari121_gmail_com/work/guidance/superblue4",
+  "timing_coeff": 1.0,
+  "congestion_coeff": 1.0,
+  "timing_mode": "sta_peak",
+  "layer_adjustment": 0.5,
+  "max_net_pins": 64,
+  "reference_wns_ps": -39115.48418500388,
+  "mean_macro_peak": 0.41438688460727713,
+  "macro_peak_quartiles": [
+    0.0013843173339624334,
+    0.3080442939901748,
+    0.42012908725887815,
+    0.4820092031454722,
+    1.0
+  ],
+  "timing_terms": 10938,
+  "timing_terms_negative_slack": 10938,
+  "macros_with_timing_terms": 365,
+  "nets": 802259,
+  "capacity_per_um2": 10.526315789473685,
+  "capacity_over_macro_per_um2": 3.5087719298245617,
+  "pitch_um": {
+    "metal1": 0.19,
+    "metal2": 0.19,
+    "metal3": 0.19,
+    "metal4": 0.285,
+    "metal5": 0.285,
+    "metal6": 0.285
+  },
+  "signal_layers": [
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6"
+  ],
+  "macro_blocked_layers": [
+    "metal2",
+    "metal3",
+    "metal4"
+  ],
+  "mean_density_over_capacity": 0.6777024305064899,
+  "cells_over_macro_capacity": 0.6386064443956132,
+  "design": "superblue4",
+  "load_s": 30.1,
+  "guidance_s": 5.3,
+  "masks_s": 0.8,
+  "macros": 512,
+  "macros_with_nonzero_timing_mask": 365,
+  "reference_position_mask_quantile_mean": 0.1476210027744953
+}

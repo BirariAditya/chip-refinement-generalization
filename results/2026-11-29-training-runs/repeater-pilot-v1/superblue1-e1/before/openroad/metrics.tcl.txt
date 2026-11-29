@@ -1,0 +1,13 @@
+settings.signal_layers	metal2-metal6
+settings.layer_adjustment	0.5
+settings.wire_r_kohm_per_um	0.002535
+settings.wire_c_ff_per_um	0.16
+settings.congestion_iterations	10
+tool.openroad_version	bfd0102d755e211351947d25a58d646d100e25fc
+design.instances	1209716
+design.nets	1215710
+design.unplaced_instances	0
+placement_parasitics.wns_ps	-119849.87224877841
+placement_parasitics.tns_ps	-92859299.91165176
+placement_parasitics.violating_endpoints	10351
+status	repeater_extraction_complete

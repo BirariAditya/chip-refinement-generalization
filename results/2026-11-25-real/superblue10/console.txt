@@ -1,0 +1,37 @@
+Parsing authentic benchmark with unmodified ProblemInstance...
+read database from benchmark C:\Users\adity\OneDrive\文件\New project\chip-refinement-research\benchmarks\superblue\superblue10
+node_net_num_max 26
+node_area_max = 1361642.2541999999
+Parsed 512 selected modules, 313 selected nets; compressed/full grid: 203 224
+official_pretrained step 1 elapsed 0.5
+official_pretrained step 65 elapsed 33.53
+official_pretrained step 129 elapsed 64.16
+official_pretrained step 193 elapsed 87.29
+official_pretrained step 257 elapsed 108.2
+official_pretrained step 321 elapsed 129.74
+official_pretrained step 385 elapsed 155.78
+official_pretrained step 449 elapsed 182.01
+official_pretrained step 512 elapsed 204.3
+matched_mask_greedy step 1 elapsed 0.41
+matched_mask_greedy step 65 elapsed 14.98
+matched_mask_greedy step 129 elapsed 26.7
+matched_mask_greedy step 193 elapsed 34.65
+matched_mask_greedy step 257 elapsed 41.73
+matched_mask_greedy step 321 elapsed 48.92
+matched_mask_greedy step 385 elapsed 57.36
+matched_mask_greedy step 449 elapsed 63.92
+matched_mask_greedy step 512 elapsed 69.84
+fatal: cannot change to 'C:\Users\adity\.cache\chip-refinement-reproduction\macro-regulator': Permission denied
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Traceback (most recent call last):
+  File "reproduction/real_circuit_component.py", line 269, in <module>
+    main()
+  File "reproduction/real_circuit_component.py", line 224, in main
+    'source_commit': subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip(),
+  File "C:\Users\adity\AppData\Roaming\uv\python\cpython-3.8-windows-x86_64-none\lib\subprocess.py", line 415, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "C:\Users\adity\AppData\Roaming\uv\python\cpython-3.8-windows-x86_64-none\lib\subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Users\\adity\\.cache\\chip-refinement-reproduction\\macro-regulator', 'rev-parse', 'HEAD']' returned non-zero exit status 128.

@@ -1,0 +1,133 @@
+{
+ "design": "superblue4",
+ "stages": {
+  "global_route": {
+   "source": "openroad.log",
+   "routed_wirelength_um": 102500763.0,
+   "max_rss_kb": 7656084,
+   "exit_status": 0,
+   "wall_seconds": 10957.0,
+   "capacity": 42888178,
+   "demand": 30647125,
+   "usage_percent": 71.46,
+   "total_overflow": 3190545,
+   "signal_layer_overflow": 2940499,
+   "max_h_overflow": 45,
+   "max_v_overflow": 26,
+   "layers": {
+    "metal1": {
+     "resource": 0,
+     "demand": 250046,
+     "usage_percent": 0.0,
+     "max_h_overflow": 11,
+     "max_v_overflow": 1,
+     "overflow": 250046
+    },
+    "metal2": {
+     "resource": 7708785,
+     "demand": 4609613,
+     "usage_percent": 59.8,
+     "max_h_overflow": 2,
+     "max_v_overflow": 8,
+     "overflow": 132102
+    },
+    "metal3": {
+     "resource": 7721012,
+     "demand": 7208540,
+     "usage_percent": 93.36,
+     "max_h_overflow": 16,
+     "max_v_overflow": 2,
+     "overflow": 1603217
+    },
+    "metal4": {
+     "resource": 5480174,
+     "demand": 3416226,
+     "usage_percent": 62.34,
+     "max_h_overflow": 2,
+     "max_v_overflow": 6,
+     "overflow": 113799
+    },
+    "metal5": {
+     "resource": 10990097,
+     "demand": 9223106,
+     "usage_percent": 83.92,
+     "max_h_overflow": 12,
+     "max_v_overflow": 2,
+     "overflow": 947053
+    },
+    "metal6": {
+     "resource": 10988110,
+     "demand": 5939594,
+     "usage_percent": 54.05,
+     "max_h_overflow": 2,
+     "max_v_overflow": 7,
+     "overflow": 144328
+    }
+   }
+  },
+  "sta_placement_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": -44385.03253823001,
+   "tns_ps": -76849813.92230839,
+   "violating_endpoints": 7957.0
+  },
+  "sta_global_route_parasitics": {
+   "source": "openroad/metrics.tcl.txt",
+   "wns_ps": -55531.38038294492,
+   "tns_ps": -76911470.38713098,
+   "violating_endpoints": 8073.0
+  }
+ },
+ "openroad_settings": {
+  "settings.signal_layers": "metal2-metal6",
+  "settings.layer_adjustment": 0.5,
+  "settings.wire_r_kohm_per_um": 0.002535,
+  "settings.wire_c_ff_per_um": 0.16,
+  "settings.congestion_iterations": 10.0,
+  "design.instances": 795645.0,
+  "design.nets": 802513.0,
+  "design.unplaced_instances": 0.0,
+  "status": "complete"
+ },
+ "provenance": [
+  "design=superblue4",
+  "placed_def=/home/aditya_birari121_gmail_com/work/peak-pilot-r1/ext/results/dmp_results/x_paired_mean_superblue4/seed_3_2026-11-29_12-54-14/x_paired_mean_superblue4/seed_3_2026-11-29_12-54-14/superblue4/0_0_39.5461.def",
+  "placed_def_sha256=262ae28fb9a02ebe6daac7176ecd1fefad69f44700a146df3dfbf8b88367cd76",
+  "date=2026-11-29T13:17:42+00:00 host=aditya-chipdiffusion-gpu nproc=16",
+  "research_repo=unknown",
+  "openroad_env=or23 2.0_9990_gbfd0102d7"
+ ],
+ "input_changes": {
+  "inserted_vias": [
+   "via1_default",
+   "via2_default",
+   "via3_default",
+   "via4_default",
+   "via5_default"
+  ],
+  "dropped_tracks": 6,
+  "moved_pins": {
+   "iccad_clk": {
+    "from": [
+     6391470,
+     6299640
+    ],
+    "to": [
+     6391470,
+     6299360
+    ]
+   }
+  },
+  "added_obstruction_instances": 3294,
+  "floorplan": {
+   "floorplan_def": "/home/aditya_birari121_gmail_com/work/benchmark/superblue4/superblue4.def",
+   "placed_diearea": "( 0 0 ) ( 10452000 5822000 )",
+   "floorplan_diearea": "( 0 0 ) ( 11336920 6299640 )",
+   "placed_rows": 1700,
+   "floorplan_rows": 1840,
+   "placed_pins_identical": true,
+   "components": 795645
+  }
+ },
+ "complete": true
+}

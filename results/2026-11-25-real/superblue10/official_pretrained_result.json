@@ -1,0 +1,15 @@
+{
+  "out_of_bounds_count": 0,
+  "overlap_pair_count": 0,
+  "rectangle_area_fraction": 0.6786624281103643,
+  "legal_rectangle_geometry": true,
+  "upstream_macro_hpwl": 512250.29053571424,
+  "independent_macro_hpwl": 532242.1015624997,
+  "hpwl_implementations_agree": false,
+  "upstream_regularity": 3253431.3805571203,
+  "steps": 512,
+  "complete_pass": true,
+  "pass_seconds": 204.29688610000002,
+  "total_raw_proxy_reward": -5775.266244396278,
+  "illegal_action_penalties": 0
+}

@@ -1,0 +1,397 @@
+{
+  "scope": "synthetic CPU follow-up with frozen checkpoints and same-start controls",
+  "pilot_protocol_sha256": "99a64e46bb039b0df9f1feb5319e2215581393d7afcbcf5fec56ab126f8c83df",
+  "pilot_runs_sha256": "2e7aa20aae361b2da95fe304ba728927342ab01b368957119a0fb5eb3876d90b",
+  "current_pilot_source_sha256": {
+    "objectives.py": "bc804f8435a855b8214d53889c248ee7400222489bc39a091fab98e6f154ba34",
+    "ppo.py": "2f0ccd54be00ac6cd76fefceecddf9793c74cf3f8d365181160d05195e624289",
+    "run_experiments.py": "e827af220f3b3aa45c00523cb7eafffd52f4ebea62e9bd5eca4fafe6c3f39bea",
+    "test_execution.py": "401c1f26ff51658a1ca752d582ab57dcffebb3735aaf14ba82a144c44c93a4fb"
+  },
+  "files_differing_from_archived_pilot_hash": [
+    "objectives.py",
+    "ppo.py",
+    "run_experiments.py"
+  ],
+  "source_sha256": {
+    "run.py": "b8e8574359a40416c1788667cef306d5e22ac428c5ae34fe6fc878ebdcd8a627",
+    "placement_rl.py": "aaabc40de33a10adc3769017c557c707c9c026460a25c28b1979a27bd4b818ab"
+  },
+  "checkpoint_sha256": {
+    "seed_17/conditioned.pt": "8bfaac5fc33888ceb5c3bde0b2488952f891a9e6b9cdcb6c24a43c709ce23a1d",
+    "seed_17/chebyshev.pt": "a7b12958188d8fd7977f95fdb77c77491c40651ce922a74d2818cf9f0c60f329",
+    "seed_17/specialist_00.pt": "ac2dbb21c25020d5a2d946eaba92f93b4a452d0ea84b6cb1cc5abbe5151658ec",
+    "seed_17/specialist_01.pt": "a3ce06233c6a9d84b1246cf81227b3285c05de59568632f6c85ecf08186103c4",
+    "seed_17/specialist_02.pt": "6a1c677fc7709136798fb5808f4022761f16c56a355c5d1bc557c38746d90f74",
+    "seed_17/specialist_03.pt": "a287a1ccd715c7d2c441c302b4b1ffe5d9d44983eb86d4616d2682242a3d9f0d",
+    "seed_17/specialist_04.pt": "5654de23381f6acde5ae12c289c927e742ae11c5d5f2b0aa9974820dfbc7b4f9",
+    "seed_17/specialist_05.pt": "f12334d5132befb15318a84a5d5c819d1bb5963e421f3e25967b4e2e83dd6951",
+    "seed_17/specialist_06.pt": "91182cf43915156e544da1dc78925ab87913ee7693c94a17891a7d28670e4ed9",
+    "seed_17/specialist_07.pt": "08d20a8edccd4fd6fda489c8d599aae44a020ef7db9e1c7c73c0a47359600894",
+    "seed_17/specialist_08.pt": "8345bb15697b8bb1ab8533c8090e926de419bef23a258068bb91ea86b1196771",
+    "seed_17/specialist_09.pt": "5995b3fbe02ebcffbce7206fd1ffd28b47bf07500a82a9bfe16100c875653eb3",
+    "seed_17/specialist_10.pt": "9689fd3806e35a21ab1d2cb704caad3172c54194a3b111a516ff73c2bce01d76",
+    "seed_17/specialist_11.pt": "2a7d878e2b99459521993144fb646c4b91476251c9e5a137be1122b3c7bd1db5",
+    "seed_17/specialist_12.pt": "ea784962801a6edd5cc41571c6883dc35e5e972ea1e30cad4ced3be6336b13e1",
+    "seed_17/specialist_13.pt": "8103efc7ee0c6a50941f61e22e7bed07d9812f77c3b2e2db82838c74c7fa3897",
+    "seed_17/specialist_14.pt": "23f31d05b96bd0bb04198507eb56985a51fd3cb5fb9d21b6759e42e341bba3d3",
+    "seed_17/specialist_15.pt": "dab20910598009948889c821acf38752ca2780182bd43b6aa349ab45afa4ae95",
+    "seed_17/specialist_16.pt": "1562946509e30a2a8fbd2cdc1ba3bb15d5b6cc8b5e24d1748b1a524907fb6e34",
+    "seed_17/specialist_17.pt": "c9673cd0d21c9090fde03424e02c9139351e0d2d78ceac12109841bf9e8e3d1b",
+    "seed_17/specialist_18.pt": "9366758ef2d551ee8f0829444762f43cc3d70248c7d5a0dd70d4d106f6b1287c",
+    "seed_17/specialist_19.pt": "e18b93eb4e54826eada95448cf2b26d16b870fad2b82f006c6e4125441999069",
+    "seed_17/specialist_20.pt": "321bda93bbabc287b658bcda62115cf9481a1d48b2a6117bc2380b09b21c93f8",
+    "seed_17/specialist_21.pt": "17e824a7ee94c9ab5c28c3972c2ce1753086ba7adfad473bec26c2f0e87d14c1",
+    "seed_17/specialist_22.pt": "c79adec5af715b15fbe69ce6b057f529072a06bfb1b764c9ef434cb04b506a97",
+    "seed_17/specialist_23.pt": "0c45d01dbd9192dc9ac395f0a109c9234d4bcf796ccb60c912dc3a526703d787",
+    "seed_17/specialist_24.pt": "6f5efbe07086dc6e5ff3619a949039446b1ab373ff346ab457338272ae6214a4",
+    "seed_17/specialist_25.pt": "0af4e2cb90f908559efb29f83fe5a291aa44f26fb2bae2cee897e3654e7d4722",
+    "seed_17/specialist_26.pt": "e56820630542cd7b2dfea905809f8ad541b51e1e960a2f9c8ed9bab9ab7e21dc",
+    "seed_17/specialist_27.pt": "20577a102292bf48f0663b07ceca8363accc26b5d79182e669a05ac9b2c937e4",
+    "seed_17/specialist_28.pt": "b20fd1ecf4ca6409e018640b89c9d9a5a4372ae6b8d862beaa746fb109f59ad1",
+    "seed_17/specialist_29.pt": "775fb863ce4d5be1406dfca3c38c80a3e14e4f3e361403852cb5a185637713dd",
+    "seed_17/specialist_30.pt": "e57e956b339935042aeeb0c65cc8e056a3c2ba041bbfffd1799a7636f2de0de3",
+    "seed_17/specialist_31.pt": "6e6784dae76fef51103e108b1930e2f394bdc95e505db4066f314efa7d7a701f",
+    "seed_17/specialist_32.pt": "8ae968c706d84d59d6fcefd327d63b0a2522481bdef77cd6544bb1e9f5555c8f",
+    "seed_17/specialist_33.pt": "79181056593c29ccdc28799820d1c3173fc186d678df7131baf3e6ac4e663bf0",
+    "seed_17/specialist_34.pt": "2a6c565f9307e306eb727571e4d483aebe34c3f0a0e7d6783c73521a3e209180",
+    "seed_29/conditioned.pt": "8e811e65ed22de33983b70bc8694aa9207da7572dabd577f0bfe24cd8c810024",
+    "seed_29/chebyshev.pt": "6b2db136e2b863d74567355bcb585a0a6d3c81636aa38bfaac703c2a9b108aa3",
+    "seed_29/specialist_00.pt": "0ad7932e83eb0ca29d7fba3f346e128ae5acfaf591454f5a53793c4d4d764853",
+    "seed_29/specialist_01.pt": "caa73ee16bf04cc5b8912cc776b5c5978727aa65cc640e98d13f85226974ee03",
+    "seed_29/specialist_02.pt": "d2a4ec73a8f9e971d5aee99e6da206d8ca6abada0c89e4b2e74b00223879cd2c",
+    "seed_29/specialist_03.pt": "1af6d599bc2ee5785cf0fa6baba09a8e6ecc42fb846663fbefed6fb80019325f",
+    "seed_29/specialist_04.pt": "57d18d0ebcffbdae85d678aa845a19e0bd321df5849d2bd66b76263d5992ed49",
+    "seed_29/specialist_05.pt": "54ff8cee92c287beeab8e9675d32f773aa5f8ebb864bd3267d8ed7dd640ec58e",
+    "seed_29/specialist_06.pt": "0280c048b8052973ffbd3548f0c6d691da749ee46b4d1d668c5a887bc356a060",
+    "seed_29/specialist_07.pt": "fa72425a8c372e73bc4e8fe99d064c794ef86ccbaaecb23befd581eced627c03",
+    "seed_29/specialist_08.pt": "ebf9584831f5baf3eac7ead676573959465a2ee742d327427aff4f8d70158398",
+    "seed_29/specialist_09.pt": "8c28d669464362038e7f66f3e8be2c6b7501c842b3e67c300f2b369bbd0a18e2",
+    "seed_29/specialist_10.pt": "10445f96f2b820b23d427d4a82530184cb30821c048e2324716ee8b404bdda6a",
+    "seed_29/specialist_11.pt": "213a4f2660258b03d77c08b035a0ec171948d41f113e606924667789cfb4f8e2",
+    "seed_29/specialist_12.pt": "3c2c7bb9eebff06768d6a892c0597a92374a817a453b98d3676c0ec90e8339ea",
+    "seed_29/specialist_13.pt": "89f6cfde02ed0a175102fdfef06ac2674df6ab006728506f1300e82050389f53",
+    "seed_29/specialist_14.pt": "b8bf70405f90247fdf0a88f2b8ec35a929c636fb272e37fcef10a76b572f2829",
+    "seed_29/specialist_15.pt": "5237973f760420f2ee6e0982cd6f2cbb9b52537d1eaf97fae754beaa4c5eedf4",
+    "seed_29/specialist_16.pt": "a87fd6444b5e482161bc6da9a179242d0bee4d1c594decf21d3de206fa232fdb",
+    "seed_29/specialist_17.pt": "bbff905e3e3be7820c39810ee0c292c4f8e8421a124b6fe1b7f971fc66709e58",
+    "seed_29/specialist_18.pt": "e7aba643b724a9feb77c8b49a56924c332667cfc68c7235e0b801ede426dba5d",
+    "seed_29/specialist_19.pt": "e8f687ca6ee0bb58af3743581095ef12f92542015638f87815307e632ecaff57",
+    "seed_29/specialist_20.pt": "919244c3dcb250dd1abf9ec6b9247d6059b99834b37d697b531334c446c17798",
+    "seed_29/specialist_21.pt": "8467d307ee3c96397d45af7d82101b0f608b776610a8fcf9b693ea51cbbeb5d4",
+    "seed_29/specialist_22.pt": "28b1497a2187c3cb6023b755009da36427dfe160a3ac9bda6fa5a44f800df007",
+    "seed_29/specialist_23.pt": "1dbcf0eb643ad1d0f6e42a9dc0c71d6f6923d5a0bbafac4bb0ec7b5f7faa2a83",
+    "seed_29/specialist_24.pt": "73552c9fa90dc8f21f019986751d2a8603fbb6bc3bc2a5316f0ada14796631bf",
+    "seed_29/specialist_25.pt": "018aca43487883038fd3ce32a8633bab51e9bd5cf34aea165a3571a11d6d4ae0",
+    "seed_29/specialist_26.pt": "47b1ea40193e8db2e5be92d28a495e7e483479ba67de7561ff0a8f8c170a6d56",
+    "seed_29/specialist_27.pt": "f15a2b627100696eeccf0dec7b7d35895fd8dfc1b5968955309f28a5942028c9",
+    "seed_29/specialist_28.pt": "5cea06ebfb37e3418dca0d4fb3e2f96a0c7b1fc43f0c20a67cd4f13ae6dc3f0c",
+    "seed_29/specialist_29.pt": "8680a050a16e134b6e5638f15d9350b0f0e92dae063983d7588022762d5b4c16",
+    "seed_29/specialist_30.pt": "9ef9244232f8449b0b3683459d3d82f980e0f52441e6b6cf1764bc5592dd5943",
+    "seed_29/specialist_31.pt": "60a92f35d3ea815a082f1bc2981f6895f4bced574c544428c3166f2d5f5ab20c",
+    "seed_29/specialist_32.pt": "f51a876406f177e364b4900a3cb612e0ee27850b116b488e48e47d9aca6932df",
+    "seed_29/specialist_33.pt": "11de50edbb075bceba8dfde7383d97dc3332e5100c0696cc17ebe0a2d6f6deae",
+    "seed_29/specialist_34.pt": "013ecf5640ef23d02b38e5a892bf98c01c6d5f14897b3226cd46b0760f676026",
+    "seed_43/conditioned.pt": "fae9f557aac3276782756780da8ecefa6e31cb30beef34bcced8a1bf36ed6158",
+    "seed_43/chebyshev.pt": "229755d677eb856fe1f3ddaf2c2a08e03e771bfefc97d1973b4f9604d8b960ff",
+    "seed_43/specialist_00.pt": "134cdf8bc8b6d85f232cd93734cdd38d16cdce9cd303ab311e54706b1662b904",
+    "seed_43/specialist_01.pt": "c14d118fee60352950fcbf512b9804b06c53e1091a82c69741e6b430a0552de6",
+    "seed_43/specialist_02.pt": "de2d2b20c097ae087302829f736deee1b49bc561930317f45fb205952273cdfb",
+    "seed_43/specialist_03.pt": "8c9400e723c4dbf5b790aae8d1c03efaa86c884588c1a2bb3b2f86fdc3b51476",
+    "seed_43/specialist_04.pt": "57818e5d577963b44d24d5cd51f3727728e27b883f58ebda1bb43d7aefca8fc2",
+    "seed_43/specialist_05.pt": "08b0703c9b18a486406c6efc9a246aa4ed9e107fd4894b58e0e9be6791e6f7c7",
+    "seed_43/specialist_06.pt": "442bc5a215bde6ee19dcb5b489291295861bb83056302f428f2487a411a42574",
+    "seed_43/specialist_07.pt": "b35c23c3035e672d0412ba9f8f6ea3214fffc353cec372108acd0c72b5372bfd",
+    "seed_43/specialist_08.pt": "964afb031e2e37a79ef79d5f9cf98a06a5f7e4b2c1ec1076c63ead7c55b39a74",
+    "seed_43/specialist_09.pt": "392f2d50d5ec781eebf31b5bd14d6036ca5f451b321fca49a3fbe36e9237d1bd",
+    "seed_43/specialist_10.pt": "b1111911c85825ec8fada9d2295c1f64cf8b16245c34fb9e56e745ca763099d0",
+    "seed_43/specialist_11.pt": "79586c12d79513c8d7d894f553ca7fc9f11faef6c00e14cbd81b5e9dc3c8524d",
+    "seed_43/specialist_12.pt": "480ed03c949b72099773876b5a597635674f5b5a0ac64348a0d9c4d3c3d193ad",
+    "seed_43/specialist_13.pt": "5e84292ea11692e55d8b1fdbd3c87b59887dbb72f542a87554adc80565d2f642",
+    "seed_43/specialist_14.pt": "b995ca8f10172129f38dfe9ceb1df4acc21ad720fed39b8c7d0ae7b689725d43",
+    "seed_43/specialist_15.pt": "fe098ffbb178d27d31c8b540c7ec1b6f441039aab58b8e29a08fc15929971d3c",
+    "seed_43/specialist_16.pt": "162dd7876515062f49e4b6dfdb1d328e004993ba3ac140b14a9af3e20ef00fa8",
+    "seed_43/specialist_17.pt": "e8c3377d1b053a1c715222be456467674ff0a14d3831a219f7a7fc28b93e49b2",
+    "seed_43/specialist_18.pt": "01a691e1c2633728b4f2e3cea546b03478edc3d0d7c58375c06350f247e4b527",
+    "seed_43/specialist_19.pt": "c75a4062c3aab1a14b9fc9cb6782555dc977e61312bd714d01e646067e84bd69",
+    "seed_43/specialist_20.pt": "a5e23bbb923c2343b3787c315bb983e003a0a3e4ed2e3bdd26414a06ec18aacd",
+    "seed_43/specialist_21.pt": "764d33c1fdc5494bc6b402d74eb054b48345330119e2505779a3ac4ad98b11b3",
+    "seed_43/specialist_22.pt": "91a68995f33ac01a601650aac452763b4affff5e198a75c31834177414727b3d",
+    "seed_43/specialist_23.pt": "32c9980277de9fa8f53d088f81352090a95fabe42e7a90a21f9f33de71e7672b",
+    "seed_43/specialist_24.pt": "6d243d3d5dbb5806bc22d311259df3841945d0012549a00a42a0cc88c4e06fc1",
+    "seed_43/specialist_25.pt": "00fa03c8a3050f8cff64dcc8cb47071917409d268dce884716e129bba43043b2",
+    "seed_43/specialist_26.pt": "b388b91018afc2a08abd8846fdd83814b6b95f050a697a3edb3b7a9c12ecb2ae",
+    "seed_43/specialist_27.pt": "050236c0484970c0954f68ef0e449dd245e88c1fe6848a6ba6f2f1f8258f13f3",
+    "seed_43/specialist_28.pt": "53ac2455eafcf04f1c87ffb22914d24aab30027dd6a34b8829f09babcc86b8ff",
+    "seed_43/specialist_29.pt": "9c8bc286ce3520daaf0723431e79367caabf47195b35c560c5ea398ed3862a75",
+    "seed_43/specialist_30.pt": "b2d49478d7c87ffbceecd38b626262e6a6319c7b20c3fae08f97fe4a38d7354e",
+    "seed_43/specialist_31.pt": "3401afdcfc7069e03849180d659d42c59dbd5c03c20c1833681f0e95699087e6",
+    "seed_43/specialist_32.pt": "77c190a20a4efd60503f94e1ac9887c78897630109b375e8c3a41adbd06b17a4",
+    "seed_43/specialist_33.pt": "7162d85d6c8a0e0bd43c029d191f739e55bec28e42fa682d732335725f91b042",
+    "seed_43/specialist_34.pt": "5b7601b8df5b999eb71acac96baceb076a1ac36133aa5b7d088508296ff54448"
+  },
+  "design_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "start_seeds": [
+    9101,
+    9102
+  ],
+  "model_seeds": [
+    17,
+    29,
+    43
+  ],
+  "initializer": "uniform",
+  "objectives": [
+    "hpwl",
+    "regularity",
+    "timing_proxy",
+    "overflow_proxy"
+  ],
+  "preferences": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25,
+      0.75
+    ],
+    [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.75,
+      0.25
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.0,
+      0.75
+    ],
+    [
+      0.0,
+      0.25,
+      0.25,
+      0.5
+    ],
+    [
+      0.0,
+      0.25,
+      0.5,
+      0.25
+    ],
+    [
+      0.0,
+      0.25,
+      0.75,
+      0.0
+    ],
+    [
+      0.0,
+      0.5,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.5,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.5,
+      0.5,
+      0.0
+    ],
+    [
+      0.0,
+      0.75,
+      0.0,
+      0.25
+    ],
+    [
+      0.0,
+      0.75,
+      0.25,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.0,
+      0.0,
+      0.75
+    ],
+    [
+      0.25,
+      0.0,
+      0.25,
+      0.5
+    ],
+    [
+      0.25,
+      0.0,
+      0.5,
+      0.25
+    ],
+    [
+      0.25,
+      0.0,
+      0.75,
+      0.0
+    ],
+    [
+      0.25,
+      0.25,
+      0.0,
+      0.5
+    ],
+    [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.25,
+      0.5,
+      0.0
+    ],
+    [
+      0.25,
+      0.5,
+      0.0,
+      0.25
+    ],
+    [
+      0.25,
+      0.5,
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.75,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.0,
+      0.5
+    ],
+    [
+      0.5,
+      0.0,
+      0.25,
+      0.25
+    ],
+    [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.25,
+      0.0,
+      0.25
+    ],
+    [
+      0.5,
+      0.25,
+      0.25,
+      0.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    [
+      0.75,
+      0.0,
+      0.0,
+      0.25
+    ],
+    [
+      0.75,
+      0.0,
+      0.25,
+      0.0
+    ],
+    [
+      0.75,
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "reference": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "normalization_floor": [
+    1,
+    1,
+    0.1,
+    0.1
+  ],
+  "max_queries_per_set": 35,
+  "max_objective_calls_per_set": 21105,
+  "annealing_proposals_per_query": 602,
+  "annealing_temperature_range": [
+    0.1,
+    0.001
+  ],
+  "annealing_seed_prefix": 20261125,
+  "annealing_selection": "best weighted sum encountered",
+  "timing_scope": "set generation and scoring, excludes input/checkpoint loading and independent validation",
+  "python": "3.8.20",
+  "torch": "1.7.1+cpu",
+  "numpy": "1.21.2",
+  "torch_threads": 1
+}

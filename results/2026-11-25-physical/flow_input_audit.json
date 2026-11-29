@@ -1,0 +1,4938 @@
+[
+ {
+  "design": "superblue1",
+  "archive_manifest": [
+   "superblue1.v",
+   "superblue1.sdc",
+   "superblue1.lef",
+   "superblue1.def",
+   "superblue1_Early.lib",
+   "superblue1_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue1.def": 98703036,
+   "superblue1.iccad2015": 99,
+   "superblue1.lef": 2251398,
+   "superblue1.sdc": 715639,
+   "superblue1.v": 129744416,
+   "superblue1_Early.lib": 3505445,
+   "superblue1_Late.lib": 3533849
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 259,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 47
+   },
+   "block_macros": {
+    "block_103x1512_109": [
+     39.14,
+     287.28
+    ],
+    "block_103x1629_118": [
+     39.14,
+     309.51
+    ],
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_535x495_91": [
+     203.3,
+     94.05
+    ],
+    "block_197x171_30": [
+     74.86,
+     32.49
+    ],
+    "block_535x945_130": [
+     203.3,
+     179.55
+    ],
+    "block_546x675_77": [
+     207.48,
+     128.25
+    ],
+    "block_197x171_33": [
+     74.86,
+     32.49
+    ],
+    "block_779x1035_82": [
+     296.02,
+     196.65
+    ],
+    "block_341x369_72": [
+     129.58,
+     70.11
+    ],
+    "block_567x648_53": [
+     215.46,
+     123.12
+    ],
+    "block_414x1755_310": [
+     157.32,
+     333.45
+    ],
+    "block_546x675_82": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_75": [
+     129.58,
+     70.11
+    ],
+    "block_414x1755_310f": [
+     157.32,
+     333.45
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_159x2070_142": [
+     60.42,
+     393.3
+    ],
+    "block_684x2925_380": [
+     259.92,
+     555.75
+    ],
+    "block_684x2925_380yf": [
+     259.92,
+     555.75
+    ],
+    "block_716x810_113": [
+     272.08,
+     153.9
+    ],
+    "block_232x297_50": [
+     88.16,
+     56.43
+    ],
+    "block_684x1161_169": [
+     259.92,
+     220.59
+    ],
+    "block_197x171_32": [
+     74.86,
+     32.49
+    ],
+    "block_716x810_114": [
+     272.08,
+     153.9
+    ],
+    "block_684x1170_169": [
+     259.92,
+     222.3
+    ],
+    "block_719x1035_113": [
+     273.22,
+     196.65
+    ],
+    "block_1219x6795_1243": [
+     463.22,
+     1291.05
+    ],
+    "block_546x675_87": [
+     207.48,
+     128.25
+    ],
+    "block_416x441_118": [
+     158.08,
+     83.79
+    ],
+    "block_719x1728_181": [
+     273.22,
+     328.32
+    ],
+    "block_546x675_72": [
+     207.48,
+     128.25
+    ],
+    "block_719x1035_113f": [
+     273.22,
+     196.65
+    ],
+    "block_1219x6795_1243f": [
+     463.22,
+     1291.05
+    ],
+    "block_719x1728_181f": [
+     273.22,
+     328.32
+    ],
+    "block_1980x3861_165": [
+     752.4,
+     733.59
+    ],
+    "block_546x675_78": [
+     207.48,
+     128.25
+    ],
+    "block_416x441_112": [
+     158.08,
+     83.79
+    ],
+    "block_1980x3861_165f": [
+     752.4,
+     733.59
+    ],
+    "block_252x2070_144": [
+     95.76,
+     393.3
+    ],
+    "block_315x2592_178": [
+     119.7,
+     492.48
+    ],
+    "block_315x2592_179": [
+     119.7,
+     492.48
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_23x9_0": [
+     8.74,
+     1.71
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 1209716,
+    "PINS": 6528,
+    "SPECIALNETS": 2
+   },
+   "rows": 1829,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 10170,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 1830,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3295,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 10170,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 30510,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3295,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10985,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 30510,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 30510,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10985,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16479,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 30510,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 44964,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16479,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16479,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 44964,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 44964,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16479,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 1159346,
+    "FIXED": 50370
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    17086320,
+    6262020
+   ],
+   "die_um": [
+    8543.16,
+    3131.01
+   ],
+   "distinct_cell_types": 253,
+   "block_macro_instances": 3787,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 3037,
+    "set_input_transition": 3037,
+    "set_output_delay": 3491,
+    "set_load": 3491
+   },
+   "clocks": [
+    {
+     "period": 9500.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 254,
+   "late_cells": 254,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_103x1512_109",
+    "block_103x1629_118",
+    "block_1219x6795_1243",
+    "block_1219x6795_1243f",
+    "block_159x2070_142",
+    "block_197x171_30",
+    "block_197x171_32",
+    "block_197x171_33",
+    "block_1980x3861_165",
+    "block_1980x3861_165f",
+    "block_232x297_50",
+    "block_252x2070_144",
+    "block_315x2592_178",
+    "block_315x2592_179",
+    "block_341x369_72",
+    "block_341x369_75",
+    "block_341x369_76",
+    "block_414x1755_310",
+    "block_414x1755_310f",
+    "block_416x441_112",
+    "block_416x441_118",
+    "block_535x495_91",
+    "block_535x945_130",
+    "block_546x675_72",
+    "block_546x675_77",
+    "block_546x675_78",
+    "block_546x675_82",
+    "block_546x675_87",
+    "block_567x648_53",
+    "block_684x1161_169",
+    "block_684x1170_169",
+    "block_684x2925_380",
+    "block_684x2925_380yf",
+    "block_716x810_113",
+    "block_716x810_114",
+    "block_719x1035_113",
+    "block_719x1035_113f",
+    "block_719x1728_181",
+    "block_719x1728_181f",
+    "block_73x72_14",
+    "block_73x72_15",
+    "block_779x1035_82"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue3",
+  "archive_manifest": [
+   "superblue3.v",
+   "superblue3.sdc",
+   "superblue3.lef",
+   "superblue3.def",
+   "superblue3_Early.lib",
+   "superblue3_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue3.def": 94410536,
+   "superblue3.iccad2015": 99,
+   "superblue3.lef": 7010463,
+   "superblue3.sdc": 733430,
+   "superblue3.v": 127916225,
+   "superblue3_Early.lib": 8060939,
+   "superblue3_Late.lib": 8089343
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 317,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 105
+   },
+   "block_macros": {
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_533x1215_91": [
+     202.54,
+     230.85
+    ],
+    "block_546x675_88": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_535x945_130": [
+     203.3,
+     179.55
+    ],
+    "block_197x171_33": [
+     74.86,
+     32.49
+    ],
+    "block_7596x3465_370": [
+     2886.48,
+     658.35
+    ],
+    "block_646x2655_74": [
+     245.48,
+     504.45
+    ],
+    "block_533x3717_657": [
+     202.54,
+     706.23
+    ],
+    "block_416x441_105": [
+     158.08,
+     83.79
+    ],
+    "block_779x1467_106": [
+     296.02,
+     278.73
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_535x549_99": [
+     203.3,
+     104.31
+    ],
+    "block_197x171_32": [
+     74.86,
+     32.49
+    ],
+    "block_779x2844_174": [
+     296.02,
+     540.36
+    ],
+    "block_341x369_80": [
+     129.58,
+     70.11
+    ],
+    "block_2456x1746_322": [
+     933.28,
+     331.74
+    ],
+    "block_546x675_83": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_84": [
+     129.58,
+     70.11
+    ],
+    "block_1657x2799_1266": [
+     629.66,
+     531.81
+    ],
+    "block_644x666_91": [
+     244.72,
+     126.54
+    ],
+    "block_336x333_85": [
+     127.68,
+     63.27
+    ],
+    "block_414x1665_290": [
+     157.32,
+     316.35
+    ],
+    "block_546x675_72": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_71": [
+     129.58,
+     70.11
+    ],
+    "block_535x549_106": [
+     203.3,
+     104.31
+    ],
+    "block_779x5265_948": [
+     296.02,
+     1000.35
+    ],
+    "block_416x441_108": [
+     158.08,
+     83.79
+    ],
+    "block_533x1125_122": [
+     202.54,
+     213.75
+    ],
+    "block_1596x3978_542": [
+     606.48,
+     755.82
+    ],
+    "block_716x810_89": [
+     272.08,
+     153.9
+    ],
+    "block_232x297_54": [
+     88.16,
+     56.43
+    ],
+    "block_1338x1746_319": [
+     508.44,
+     331.74
+    ],
+    "block_546x675_87": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_82": [
+     129.58,
+     70.11
+    ],
+    "block_1338x1746_319f": [
+     508.44,
+     331.74
+    ],
+    "block_546x675_82": [
+     207.48,
+     128.25
+    ],
+    "block_2456x1746_322f": [
+     933.28,
+     331.74
+    ],
+    "block_2456x1755_322": [
+     933.28,
+     333.45
+    ],
+    "block_546x675_77": [
+     207.48,
+     128.25
+    ],
+    "block_2456x6183_356": [
+     933.28,
+     1174.77
+    ],
+    "block_416x441_120": [
+     158.08,
+     83.79
+    ],
+    "block_2456x6183_356f": [
+     933.28,
+     1174.77
+    ],
+    "block_779x1125_90": [
+     296.02,
+     213.75
+    ],
+    "block_535x747_156": [
+     203.3,
+     141.93
+    ],
+    "block_546x675_78": [
+     207.48,
+     128.25
+    ],
+    "block_2953x3276_1641": [
+     1122.14,
+     622.44
+    ],
+    "block_644x666_92": [
+     244.72,
+     126.54
+    ],
+    "block_336x333_86": [
+     127.68,
+     63.27
+    ],
+    "block_414x1962_350": [
+     157.32,
+     372.78
+    ],
+    "block_546x675_73": [
+     207.48,
+     128.25
+    ],
+    "block_126x2403_162": [
+     47.88,
+     456.57
+    ],
+    "block_3369x4428_2245": [
+     1280.22,
+     841.32
+    ],
+    "block_345x378_86": [
+     131.1,
+     71.82
+    ],
+    "block_779x5571_1004": [
+     296.02,
+     1058.49
+    ],
+    "block_416x432_108": [
+     158.08,
+     82.08
+    ],
+    "block_779x5571_1004f": [
+     296.02,
+     1058.49
+    ],
+    "block_189x1980_137": [
+     71.82,
+     376.2
+    ],
+    "block_189x1980_136": [
+     71.82,
+     376.2
+    ],
+    "block_533x1188_205": [
+     202.54,
+     225.72
+    ],
+    "block_779x1296_98": [
+     296.02,
+     246.24
+    ],
+    "block_1338x1683_180": [
+     508.44,
+     319.77
+    ],
+    "block_341x369_77": [
+     129.58,
+     70.11
+    ],
+    "block_779x1386_102": [
+     296.02,
+     263.34
+    ],
+    "block_414x1620_282": [
+     157.32,
+     307.8
+    ],
+    "block_341x369_72": [
+     129.58,
+     70.11
+    ],
+    "block_575x441_31": [
+     218.5,
+     83.79
+    ],
+    "block_414x4230_750": [
+     157.32,
+     803.7
+    ],
+    "block_416x441_104": [
+     158.08,
+     83.79
+    ],
+    "block_414x1701_298": [
+     157.32,
+     323.19
+    ],
+    "block_126x2043_138": [
+     47.88,
+     388.17
+    ],
+    "block_414x1431_246": [
+     157.32,
+     271.89
+    ],
+    "block_414x1431_246f": [
+     157.32,
+     271.89
+    ],
+    "block_1591x2133_394": [
+     604.58,
+     405.27
+    ],
+    "block_1338x1773_192": [
+     508.44,
+     336.87
+    ],
+    "block_1009x918_401": [
+     383.42,
+     174.42
+    ],
+    "block_644x666_90": [
+     244.72,
+     126.54
+    ],
+    "block_294x270_66": [
+     111.72,
+     51.3
+    ],
+    "block_323x801_41": [
+     122.74,
+     152.19
+    ],
+    "block_126x1863_126": [
+     47.88,
+     353.97
+    ],
+    "block_535x846_184": [
+     203.3,
+     160.74
+    ],
+    "block_414x1035_170": [
+     157.32,
+     196.65
+    ],
+    "block_341x369_68": [
+     129.58,
+     70.11
+    ],
+    "block_126x1080_74": [
+     47.88,
+     205.2
+    ],
+    "block_414x2565_462": [
+     157.32,
+     487.35
+    ],
+    "block_341x369_75": [
+     129.58,
+     70.11
+    ],
+    "block_414x5220_934": [
+     157.32,
+     991.8
+    ],
+    "block_189x2259_154": [
+     71.82,
+     429.21
+    ],
+    "block_189x2313_158": [
+     71.82,
+     439.47
+    ],
+    "block_414x6129_1110": [
+     157.32,
+     1164.51
+    ],
+    "block_416x441_112": [
+     158.08,
+     83.79
+    ],
+    "block_414x6129_1110f": [
+     157.32,
+     1164.51
+    ],
+    "block_126x1710_116": [
+     47.88,
+     324.9
+    ],
+    "block_535x801_170": [
+     203.3,
+     152.19
+    ],
+    "block_414x3519_618": [
+     157.32,
+     668.61
+    ],
+    "block_414x3519_618f": [
+     157.32,
+     668.61
+    ],
+    "block_1004x3474_655": [
+     381.52,
+     660.06
+    ],
+    "block_1004x3474_656": [
+     381.52,
+     660.06
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_23x9_0": [
+     8.74,
+     1.71
+    ],
+    "block_4x9_0": [
+     1.52,
+     1.71
+    ],
+    "block_7x9_0": [
+     2.66,
+     1.71
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 1213253,
+    "PINS": 6482,
+    "SPECIALNETS": 2
+   },
+   "rows": 1840,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 11564,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 1841,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3315,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 11564,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 34693,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3315,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 11051,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 34693,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 34693,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 11051,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 34693,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 51128,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 51128,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 51128,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 1160765,
+    "FIXED": 52488
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    19428640,
+    6299640
+   ],
+   "die_um": [
+    9714.32,
+    3149.82
+   ],
+   "distinct_cell_types": 304,
+   "block_macro_instances": 2074,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 3854,
+    "set_input_transition": 3854,
+    "set_output_delay": 2628,
+    "set_load": 2628
+   },
+   "clocks": [
+    {
+     "period": 10000.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 310,
+   "late_cells": 310,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1004x3474_655",
+    "block_1004x3474_656",
+    "block_1009x918_401",
+    "block_126x1080_74",
+    "block_126x1710_116",
+    "block_126x1863_126",
+    "block_126x2043_138",
+    "block_126x2403_162",
+    "block_1338x1683_180",
+    "block_1338x1746_319",
+    "block_1338x1746_319f",
+    "block_1338x1773_192",
+    "block_1591x2133_394",
+    "block_1596x3978_542",
+    "block_1657x2799_1266",
+    "block_189x1980_136",
+    "block_189x1980_137",
+    "block_189x2259_154",
+    "block_189x2313_158",
+    "block_197x171_32",
+    "block_197x171_33",
+    "block_232x297_54",
+    "block_2456x1746_322",
+    "block_2456x1746_322f",
+    "block_2456x1755_322",
+    "block_2456x6183_356",
+    "block_2456x6183_356f",
+    "block_294x270_66",
+    "block_2953x3276_1641",
+    "block_323x801_41",
+    "block_3369x4428_2245",
+    "block_336x333_85",
+    "block_336x333_86",
+    "block_341x369_68",
+    "block_341x369_71",
+    "block_341x369_72",
+    "block_341x369_74",
+    "block_341x369_75",
+    "block_341x369_76",
+    "block_341x369_77",
+    "block_341x369_80",
+    "block_341x369_82",
+    "block_341x369_84",
+    "block_345x378_86",
+    "block_414x1035_170",
+    "block_414x1431_246",
+    "block_414x1431_246f",
+    "block_414x1620_282",
+    "block_414x1665_290",
+    "block_414x1701_298",
+    "block_414x1962_350",
+    "block_414x2565_462",
+    "block_414x3519_618",
+    "block_414x3519_618f",
+    "block_414x4230_750",
+    "block_414x5220_934",
+    "block_414x6129_1110",
+    "block_414x6129_1110f",
+    "block_416x432_108",
+    "block_416x441_104",
+    "block_416x441_105",
+    "block_416x441_108",
+    "block_416x441_112",
+    "block_416x441_120",
+    "block_533x1125_122",
+    "block_533x1188_205",
+    "block_533x1215_91",
+    "block_533x3717_657",
+    "block_535x549_106",
+    "block_535x549_99",
+    "block_535x747_156",
+    "block_535x801_170",
+    "block_535x846_184",
+    "block_535x945_130",
+    "block_546x675_72",
+    "block_546x675_73",
+    "block_546x675_77",
+    "block_546x675_78",
+    "block_546x675_82",
+    "block_546x675_83",
+    "block_546x675_87",
+    "block_546x675_88",
+    "block_575x441_31",
+    "block_644x666_90",
+    "block_644x666_91",
+    "block_644x666_92",
+    "block_646x2655_74",
+    "block_716x810_89",
+    "block_73x72_14",
+    "block_7596x3465_370",
+    "block_779x1125_90",
+    "block_779x1296_98",
+    "block_779x1386_102",
+    "block_779x1467_106",
+    "block_779x2844_174",
+    "block_779x5265_948",
+    "block_779x5571_1004",
+    "block_779x5571_1004f"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue4",
+  "archive_manifest": [
+   "superblue4.v",
+   "superblue4.sdc",
+   "superblue4.lef",
+   "superblue4.def",
+   "superblue4_Early.lib",
+   "superblue4_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue4.def": 63495910,
+   "superblue4.iccad2015": 99,
+   "superblue4.lef": 2711048,
+   "superblue4.sdc": 773887,
+   "superblue4.sdc.bk": 1003741,
+   "superblue4.v": 83454588,
+   "superblue4_Early.lib": 4276400,
+   "superblue4_Late.lib": 4304804
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 262,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 50
+   },
+   "block_macros": {
+    "block_3700x3771_401": [
+     1406.0,
+     716.49
+    ],
+    "block_646x2655_73": [
+     245.48,
+     504.45
+    ],
+    "block_3700x3771_400": [
+     1406.0,
+     716.49
+    ],
+    "block_646x2655_75": [
+     245.48,
+     504.45
+    ],
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_533x1962_353": [
+     202.54,
+     372.78
+    ],
+    "block_341x369_78": [
+     129.58,
+     70.11
+    ],
+    "block_323x441_29": [
+     122.74,
+     83.79
+    ],
+    "block_533x1341_233": [
+     202.54,
+     254.79
+    ],
+    "block_546x675_77": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_737x900_317": [
+     280.06,
+     171.0
+    ],
+    "block_644x666_89": [
+     244.72,
+     126.54
+    ],
+    "block_321x315_66": [
+     121.98,
+     59.85
+    ],
+    "block_315x1440_102": [
+     119.7,
+     273.6
+    ],
+    "block_1009x900_389": [
+     383.42,
+     171.0
+    ],
+    "block_644x666_99": [
+     244.72,
+     126.54
+    ],
+    "block_294x270_66": [
+     111.72,
+     51.3
+    ],
+    "block_737x900_321": [
+     280.06,
+     171.0
+    ],
+    "block_779x1467_106": [
+     296.02,
+     278.73
+    ],
+    "block_546x675_78": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_412x7650_1002": [
+     156.56,
+     1453.5
+    ],
+    "block_716x810_113": [
+     272.08,
+     153.9
+    ],
+    "block_292x351_81": [
+     110.96,
+     66.69
+    ],
+    "block_412x7650_1002f": [
+     156.56,
+     1453.5
+    ],
+    "block_292x351_82": [
+     110.96,
+     66.69
+    ],
+    "block_189x2592_176": [
+     71.82,
+     492.48
+    ],
+    "block_189x1107_82": [
+     71.82,
+     210.33
+    ],
+    "block_189x1107_78": [
+     71.82,
+     210.33
+    ],
+    "block_315x1197_86": [
+     119.7,
+     227.43
+    ],
+    "block_189x2529_172": [
+     71.82,
+     480.51
+    ],
+    "block_315x1737_122": [
+     119.7,
+     330.03
+    ],
+    "block_644x666_100": [
+     244.72,
+     126.54
+    ],
+    "block_126x927_65": [
+     47.88,
+     176.13
+    ],
+    "block_404x2097_294": [
+     153.52,
+     398.43
+    ],
+    "block_217x207_40": [
+     82.46,
+     39.33
+    ],
+    "block_404x7794_1023": [
+     153.52,
+     1480.86
+    ],
+    "block_716x810_93": [
+     272.08,
+     153.9
+    ],
+    "block_484x4959_606": [
+     183.92,
+     942.21
+    ],
+    "block_292x351_73": [
+     110.96,
+     66.69
+    ],
+    "block_484x4959_606f": [
+     183.92,
+     942.21
+    ],
+    "block_292x351_74": [
+     110.96,
+     66.69
+    ],
+    "block_126x2376_160": [
+     47.88,
+     451.44
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_7x9_0": [
+     2.66,
+     1.71
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 795645,
+    "PINS": 6623,
+    "SPECIALNETS": 2
+   },
+   "rows": 1840,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 6748,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 1841,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3315,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 6748,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20244,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3315,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 11051,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20244,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20244,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 11051,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20244,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29834,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29834,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29834,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16578,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "FIXED": 38666,
+    "PLACED": 756979
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    11336920,
+    6299640
+   ],
+   "die_um": [
+    5668.46,
+    3149.82
+   ],
+   "distinct_cell_types": 254,
+   "block_macro_instances": 3471,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 4792,
+    "set_input_transition": 4792,
+    "set_output_delay": 1831,
+    "set_load": 1831
+   },
+   "clocks": [
+    {
+     "period": 6000.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 257,
+   "late_cells": 257,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1009x900_389",
+    "block_126x2376_160",
+    "block_126x927_65",
+    "block_189x1107_78",
+    "block_189x1107_82",
+    "block_189x2529_172",
+    "block_189x2592_176",
+    "block_217x207_40",
+    "block_292x351_73",
+    "block_292x351_74",
+    "block_292x351_81",
+    "block_292x351_82",
+    "block_294x270_66",
+    "block_315x1197_86",
+    "block_315x1440_102",
+    "block_315x1737_122",
+    "block_321x315_66",
+    "block_323x441_29",
+    "block_341x369_74",
+    "block_341x369_76",
+    "block_341x369_78",
+    "block_3700x3771_400",
+    "block_3700x3771_401",
+    "block_404x2097_294",
+    "block_404x7794_1023",
+    "block_412x7650_1002",
+    "block_412x7650_1002f",
+    "block_484x4959_606",
+    "block_484x4959_606f",
+    "block_533x1341_233",
+    "block_533x1962_353",
+    "block_546x675_77",
+    "block_546x675_78",
+    "block_644x666_100",
+    "block_644x666_89",
+    "block_644x666_99",
+    "block_646x2655_73",
+    "block_646x2655_75",
+    "block_716x810_113",
+    "block_716x810_93",
+    "block_737x900_317",
+    "block_737x900_321",
+    "block_73x72_14",
+    "block_73x72_15",
+    "block_779x1467_106"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue5",
+  "archive_manifest": [
+   "superblue5.v",
+   "superblue5.sdc",
+   "superblue5.lef",
+   "superblue5.def",
+   "superblue5_Early.lib",
+   "superblue5_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue5.def": 87951305,
+   "superblue5.iccad2015": 99,
+   "superblue5.lef": 6849442,
+   "superblue5.sdc": 475685,
+   "superblue5.v": 112903147,
+   "superblue5_Early.lib": 6773041,
+   "superblue5_Late.lib": 6801445
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 338,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 126
+   },
+   "block_macros": {
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_414x1962_350": [
+     157.32,
+     372.78
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_671x702_95": [
+     254.98,
+     133.38
+    ],
+    "block_197x171_32": [
+     74.86,
+     32.49
+    ],
+    "block_189x891_64": [
+     71.82,
+     169.29
+    ],
+    "block_189x414_32": [
+     71.82,
+     78.66
+    ],
+    "block_533x5436_977": [
+     202.54,
+     1032.84
+    ],
+    "block_416x441_106": [
+     158.08,
+     83.79
+    ],
+    "block_5572x6435_643": [
+     2117.36,
+     1222.65
+    ],
+    "block_646x2664_73": [
+     245.48,
+     506.16
+    ],
+    "block_3700x6435_640": [
+     1406.0,
+     1222.65
+    ],
+    "block_646x2664_74": [
+     245.48,
+     506.16
+    ],
+    "block_2456x4212_423": [
+     933.28,
+     800.28
+    ],
+    "block_416x441_112": [
+     158.08,
+     83.79
+    ],
+    "block_414x2160_386": [
+     157.32,
+     410.4
+    ],
+    "block_414x2160_386_1": [
+     157.32,
+     410.4
+    ],
+    "block_1338x2592_114": [
+     508.44,
+     492.48
+    ],
+    "block_341x369_82": [
+     129.58,
+     70.11
+    ],
+    "block_779x2592_111": [
+     296.02,
+     492.48
+    ],
+    "block_341x369_80": [
+     129.58,
+     70.11
+    ],
+    "block_535x648_127": [
+     203.3,
+     123.12
+    ],
+    "block_197x180_32": [
+     74.86,
+     34.2
+    ],
+    "block_535x648_127_1": [
+     203.3,
+     123.12
+    ],
+    "block_2305x2763_1381": [
+     875.9,
+     524.97
+    ],
+    "block_336x333_86": [
+     127.68,
+     63.27
+    ],
+    "block_644x675_97": [
+     244.72,
+     128.25
+    ],
+    "block_607x549_108": [
+     230.66,
+     104.31
+    ],
+    "block_607x549_108_1": [
+     230.66,
+     104.31
+    ],
+    "block_535x549_99": [
+     203.3,
+     104.31
+    ],
+    "block_546x684_108": [
+     207.48,
+     129.96
+    ],
+    "block_575x315_26": [
+     218.5,
+     59.85
+    ],
+    "block_96x2439_162": [
+     36.48,
+     463.41
+    ],
+    "block_96x1980_132": [
+     36.48,
+     376.2
+    ],
+    "block_1338x3105_126": [
+     508.44,
+     589.95
+    ],
+    "block_341x360_82": [
+     129.58,
+     68.4
+    ],
+    "block_1338x1728_121": [
+     508.44,
+     328.32
+    ],
+    "block_341x369_78": [
+     129.58,
+     70.11
+    ],
+    "block_535x702_148": [
+     203.3,
+     133.38
+    ],
+    "block_535x693_148": [
+     203.3,
+     131.67
+    ],
+    "block_197x180_31": [
+     74.86,
+     34.2
+    ],
+    "block_2456x2844_180": [
+     933.28,
+     540.36
+    ],
+    "block_341x369_84": [
+     129.58,
+     70.11
+    ],
+    "block_1338x2844_177": [
+     508.44,
+     540.36
+    ],
+    "block_414x1035_170": [
+     157.32,
+     196.65
+    ],
+    "block_341x369_68": [
+     129.58,
+     70.11
+    ],
+    "block_2456x5499_316": [
+     933.28,
+     1044.81
+    ],
+    "block_546x675_108": [
+     207.48,
+     128.25
+    ],
+    "block_416x432_112": [
+     158.08,
+     82.08
+    ],
+    "block_2456x2799_291": [
+     933.28,
+     531.81
+    ],
+    "block_414x1575_274": [
+     157.32,
+     299.25
+    ],
+    "block_341x369_72": [
+     129.58,
+     70.11
+    ],
+    "block_189x648_48": [
+     71.82,
+     123.12
+    ],
+    "block_414x3861_682": [
+     157.32,
+     733.59
+    ],
+    "block_416x441_104": [
+     158.08,
+     83.79
+    ],
+    "block_546x675_88": [
+     207.48,
+     128.25
+    ],
+    "block_1338x1728_90": [
+     508.44,
+     328.32
+    ],
+    "block_341x360_78": [
+     129.58,
+     68.4
+    ],
+    "block_535x549_99_1": [
+     203.3,
+     104.31
+    ],
+    "block_533x1251_217": [
+     202.54,
+     237.69
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_779x2160_225": [
+     296.02,
+     410.4
+    ],
+    "block_1829x2160_231": [
+     695.02,
+     410.4
+    ],
+    "block_341x360_84": [
+     129.58,
+     68.4
+    ],
+    "block_1338x2583_268": [
+     508.44,
+     490.77
+    ],
+    "block_779x1467_260": [
+     296.02,
+     278.73
+    ],
+    "block_533x1251_134": [
+     202.54,
+     237.69
+    ],
+    "block_1338x1899_98": [
+     508.44,
+     360.81
+    ],
+    "block_546x675_72": [
+     207.48,
+     128.25
+    ],
+    "block_414x6183_1122": [
+     157.32,
+     1174.77
+    ],
+    "block_779x1107_192": [
+     296.02,
+     210.33
+    ],
+    "block_546x675_107": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_75": [
+     129.58,
+     70.11
+    ],
+    "block_414x3366_590": [
+     157.32,
+     639.54
+    ],
+    "block_414x3438_602": [
+     157.32,
+     653.22
+    ],
+    "block_533x1062_181": [
+     202.54,
+     201.78
+    ],
+    "block_414x1071_178": [
+     157.32,
+     203.49
+    ],
+    "block_126x1134_79": [
+     47.88,
+     215.46
+    ],
+    "block_96x1134_78": [
+     36.48,
+     215.46
+    ],
+    "block_96x1134_76": [
+     36.48,
+     215.46
+    ],
+    "block_533x1062_181_1": [
+     202.54,
+     201.78
+    ],
+    "block_414x1062_178": [
+     157.32,
+     201.78
+    ],
+    "block_126x1134_78": [
+     47.88,
+     215.46
+    ],
+    "block_533x1062_181_2": [
+     202.54,
+     201.78
+    ],
+    "block_546x684_97": [
+     207.48,
+     129.96
+    ],
+    "block_2456x2763_176": [
+     933.28,
+     524.97
+    ],
+    "block_546x675_92": [
+     207.48,
+     128.25
+    ],
+    "block_414x1962_350_1": [
+     157.32,
+     372.78
+    ],
+    "block_341x378_76": [
+     129.58,
+     71.82
+    ],
+    "block_414x1908_342": [
+     157.32,
+     362.52
+    ],
+    "block_341x360_76": [
+     129.58,
+     68.4
+    ],
+    "block_546x684_98": [
+     207.48,
+     129.96
+    ],
+    "block_533x1296_225": [
+     202.54,
+     246.24
+    ],
+    "block_533x1701_301": [
+     202.54,
+     323.19
+    ],
+    "block_341x378_73": [
+     129.58,
+     71.82
+    ],
+    "block_414x1215_206": [
+     157.32,
+     230.85
+    ],
+    "block_535x747_156": [
+     203.3,
+     141.93
+    ],
+    "block_197x171_33": [
+     74.86,
+     32.49
+    ],
+    "block_575x315_27": [
+     218.5,
+     59.85
+    ],
+    "block_779x2223_404": [
+     296.02,
+     422.37
+    ],
+    "block_779x1701_304": [
+     296.02,
+     323.19
+    ],
+    "block_779x1701_304_1": [
+     296.02,
+     323.19
+    ],
+    "block_1004x2529_626": [
+     381.52,
+     480.51
+    ],
+    "block_546x675_103": [
+     207.48,
+     128.25
+    ],
+    "block_232x297_54": [
+     88.16,
+     56.43
+    ],
+    "block_414x1035_170_1": [
+     157.32,
+     196.65
+    ],
+    "block_414x3672_646": [
+     157.32,
+     697.68
+    ],
+    "block_416x441_103": [
+     158.08,
+     83.79
+    ],
+    "block_567x648_52": [
+     215.46,
+     123.12
+    ],
+    "block_567x648_53": [
+     215.46,
+     123.12
+    ],
+    "block_1829x4383_264": [
+     695.02,
+     832.77
+    ],
+    "block_416x441_111": [
+     158.08,
+     83.79
+    ],
+    "block_1829x4383_264_1": [
+     695.02,
+     832.77
+    ],
+    "block_1829x6012_340": [
+     695.02,
+     1142.28
+    ],
+    "block_546x675_109": [
+     207.48,
+     128.25
+    ],
+    "block_96x2466_164": [
+     36.48,
+     468.54
+    ],
+    "block_323x801_40": [
+     122.74,
+     152.19
+    ],
+    "block_323x864_42": [
+     122.74,
+     164.16
+    ],
+    "block_29x9_0": [
+     11.02,
+     1.71
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_23x9_0": [
+     8.74,
+     1.71
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_7x9_0": [
+     2.66,
+     1.71
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 1086888,
+    "PINS": 4129,
+    "SPECIALNETS": 2
+   },
+   "rows": 2528,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 11194,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 2529,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 4553,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 11194,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 33582,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 4553,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 15179,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 33582,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 33582,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 15179,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 22770,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 33582,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 49490,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 22770,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 22770,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 49490,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 49490,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 22770,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 1014341,
+    "FIXED": 72547
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    18806200,
+    8652600
+   ],
+   "die_um": [
+    9403.1,
+    4326.3
+   ],
+   "distinct_cell_types": 330,
+   "block_macro_instances": 1872,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 2827,
+    "set_input_transition": 2827,
+    "set_output_delay": 1302,
+    "set_load": 1302
+   },
+   "clocks": [
+    {
+     "period": 9000.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 331,
+   "late_cells": 331,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1004x2529_626",
+    "block_126x1134_78",
+    "block_126x1134_79",
+    "block_1338x1728_121",
+    "block_1338x1728_90",
+    "block_1338x1899_98",
+    "block_1338x2583_268",
+    "block_1338x2592_114",
+    "block_1338x2844_177",
+    "block_1338x3105_126",
+    "block_1829x2160_231",
+    "block_1829x4383_264",
+    "block_1829x4383_264_1",
+    "block_1829x6012_340",
+    "block_189x414_32",
+    "block_189x648_48",
+    "block_189x891_64",
+    "block_197x171_32",
+    "block_197x171_33",
+    "block_197x180_31",
+    "block_197x180_32",
+    "block_2305x2763_1381",
+    "block_232x297_54",
+    "block_2456x2763_176",
+    "block_2456x2799_291",
+    "block_2456x2844_180",
+    "block_2456x4212_423",
+    "block_2456x5499_316",
+    "block_323x801_40",
+    "block_323x864_42",
+    "block_336x333_86",
+    "block_341x360_76",
+    "block_341x360_78",
+    "block_341x360_82",
+    "block_341x360_84",
+    "block_341x369_68",
+    "block_341x369_72",
+    "block_341x369_74",
+    "block_341x369_75",
+    "block_341x369_76",
+    "block_341x369_78",
+    "block_341x369_80",
+    "block_341x369_82",
+    "block_341x369_84",
+    "block_341x378_73",
+    "block_341x378_76",
+    "block_3700x6435_640",
+    "block_414x1035_170",
+    "block_414x1035_170_1",
+    "block_414x1062_178",
+    "block_414x1071_178",
+    "block_414x1215_206",
+    "block_414x1575_274",
+    "block_414x1908_342",
+    "block_414x1962_350",
+    "block_414x1962_350_1",
+    "block_414x2160_386",
+    "block_414x2160_386_1",
+    "block_414x3366_590",
+    "block_414x3438_602",
+    "block_414x3672_646",
+    "block_414x3861_682",
+    "block_414x6183_1122",
+    "block_416x432_112",
+    "block_416x441_103",
+    "block_416x441_104",
+    "block_416x441_106",
+    "block_416x441_111",
+    "block_416x441_112",
+    "block_533x1062_181",
+    "block_533x1062_181_1",
+    "block_533x1062_181_2",
+    "block_533x1251_134",
+    "block_533x1251_217",
+    "block_533x1296_225",
+    "block_533x1701_301",
+    "block_533x5436_977",
+    "block_535x549_99",
+    "block_535x549_99_1",
+    "block_535x648_127",
+    "block_535x648_127_1",
+    "block_535x693_148",
+    "block_535x702_148",
+    "block_535x747_156",
+    "block_546x675_103",
+    "block_546x675_107",
+    "block_546x675_108",
+    "block_546x675_109",
+    "block_546x675_72",
+    "block_546x675_88",
+    "block_546x675_92",
+    "block_546x684_108",
+    "block_546x684_97",
+    "block_546x684_98",
+    "block_5572x6435_643",
+    "block_567x648_52",
+    "block_567x648_53",
+    "block_575x315_26",
+    "block_575x315_27",
+    "block_607x549_108",
+    "block_607x549_108_1",
+    "block_644x675_97",
+    "block_646x2664_73",
+    "block_646x2664_74",
+    "block_671x702_95",
+    "block_73x72_14",
+    "block_73x72_15",
+    "block_779x1107_192",
+    "block_779x1467_260",
+    "block_779x1701_304",
+    "block_779x1701_304_1",
+    "block_779x2160_225",
+    "block_779x2223_404",
+    "block_779x2592_111",
+    "block_96x1134_76",
+    "block_96x1134_78",
+    "block_96x1980_132",
+    "block_96x2439_162",
+    "block_96x2466_164"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue7",
+  "archive_manifest": [
+   "superblue7.v",
+   "superblue7.sdc",
+   "superblue7.lef",
+   "superblue7.def",
+   "superblue7_Early.lib",
+   "superblue7_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue7.def": 151032270,
+   "superblue7.iccad2015": 99,
+   "superblue7.lef": 4263240,
+   "superblue7.sdc": 678353,
+   "superblue7.v": 207230840,
+   "superblue7_Early.lib": 5397283,
+   "superblue7_Late.lib": 5425687
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 302,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 90
+   },
+   "block_macros": {
+    "block_126x981_68": [
+     47.88,
+     186.39
+    ],
+    "block_533x4743_849": [
+     202.54,
+     901.17
+    ],
+    "block_416x441_106": [
+     158.08,
+     83.79
+    ],
+    "block_1024x1296_101": [
+     389.12,
+     246.24
+    ],
+    "block_341x369_78": [
+     129.58,
+     70.11
+    ],
+    "block_533x1791_321": [
+     202.54,
+     340.29
+    ],
+    "block_779x3546_628": [
+     296.02,
+     673.74
+    ],
+    "block_416x441_108": [
+     158.08,
+     83.79
+    ],
+    "block_1829x2628_275": [
+     695.02,
+     499.32
+    ],
+    "block_341x369_84": [
+     129.58,
+     70.11
+    ],
+    "block_1338x2115_224": [
+     508.44,
+     401.85
+    ],
+    "block_341x369_82": [
+     129.58,
+     70.11
+    ],
+    "block_1338x2799_288": [
+     508.44,
+     531.81
+    ],
+    "block_546x675_103": [
+     207.48,
+     128.25
+    ],
+    "block_4656x6120_609": [
+     1769.28,
+     1162.8
+    ],
+    "block_646x2655_74": [
+     245.48,
+     504.45
+    ],
+    "block_779x2529_460": [
+     296.02,
+     480.51
+    ],
+    "block_341x369_80": [
+     129.58,
+     70.11
+    ],
+    "block_1338x4491_807": [
+     508.44,
+     853.29
+    ],
+    "block_416x441_110": [
+     158.08,
+     83.79
+    ],
+    "block_1338x6147_608": [
+     508.44,
+     1167.93
+    ],
+    "block_416x441_118": [
+     158.08,
+     83.79
+    ],
+    "block_779x1467_106": [
+     296.02,
+     278.73
+    ],
+    "block_546x675_107": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_414x1071_178": [
+     157.32,
+     203.49
+    ],
+    "block_341x369_72": [
+     129.58,
+     70.11
+    ],
+    "block_535x747_102": [
+     203.3,
+     141.93
+    ],
+    "block_197x171_32": [
+     74.86,
+     32.49
+    ],
+    "block_671x747_104": [
+     254.98,
+     141.93
+    ],
+    "block_546x675_83": [
+     207.48,
+     128.25
+    ],
+    "block_197x171_33": [
+     74.86,
+     32.49
+    ],
+    "block_779x1125_90": [
+     296.02,
+     213.75
+    ],
+    "block_159x2349_160": [
+     60.42,
+     446.31
+    ],
+    "block_252x2349_162": [
+     95.76,
+     446.31
+    ],
+    "block_348x2349_165": [
+     132.24,
+     446.31
+    ],
+    "block_414x1917_342": [
+     157.32,
+     364.23
+    ],
+    "block_546x675_77": [
+     207.48,
+     128.25
+    ],
+    "block_414x2007_358": [
+     157.32,
+     381.33
+    ],
+    "block_546x675_97": [
+     207.48,
+     128.25
+    ],
+    "block_414x2007_358f": [
+     157.32,
+     381.33
+    ],
+    "block_575x801_42": [
+     218.5,
+     152.19
+    ],
+    "block_737x900_321": [
+     280.06,
+     171.0
+    ],
+    "block_644x675_89": [
+     244.72,
+     128.25
+    ],
+    "block_321x324_66": [
+     121.98,
+     61.56
+    ],
+    "block_567x774_60": [
+     215.46,
+     147.06
+    ],
+    "block_575x801_43": [
+     218.5,
+     152.19
+    ],
+    "block_567x774_62": [
+     215.46,
+     147.06
+    ],
+    "block_575x558_34": [
+     218.5,
+     106.02
+    ],
+    "block_126x2196_149": [
+     47.88,
+     417.24
+    ],
+    "block_126x2196_148": [
+     47.88,
+     417.24
+    ],
+    "block_575x315_26": [
+     218.5,
+     59.85
+    ],
+    "block_575x315_27": [
+     218.5,
+     59.85
+    ],
+    "block_414x1746_310": [
+     157.32,
+     331.74
+    ],
+    "block_341x369_75": [
+     129.58,
+     70.11
+    ],
+    "block_533x1125_87": [
+     202.54,
+     213.75
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_535x747_102f": [
+     203.3,
+     141.93
+    ],
+    "block_546x675_88": [
+     207.48,
+     128.25
+    ],
+    "block_1100x1125_93": [
+     418.0,
+     213.75
+    ],
+    "block_315x2349_162": [
+     119.7,
+     446.31
+    ],
+    "block_737x1152_453": [
+     280.06,
+     218.88
+    ],
+    "block_321x315_66": [
+     121.98,
+     59.85
+    ],
+    "block_737x1845_682": [
+     280.06,
+     350.55
+    ],
+    "block_644x666_102": [
+     244.72,
+     126.54
+    ],
+    "block_535x801_109": [
+     203.3,
+     152.19
+    ],
+    "block_1338x6831_672": [
+     508.44,
+     1297.89
+    ],
+    "block_416x441_117": [
+     158.08,
+     83.79
+    ],
+    "block_535x945_130": [
+     203.3,
+     179.55
+    ],
+    "block_533x1125_122": [
+     202.54,
+     213.75
+    ],
+    "block_546x675_102": [
+     207.48,
+     128.25
+    ],
+    "block_1829x2160_148": [
+     695.02,
+     410.4
+    ],
+    "block_1338x2160_145": [
+     508.44,
+     410.4
+    ],
+    "block_1829x2502_263": [
+     695.02,
+     475.38
+    ],
+    "block_1338x1773_192": [
+     508.44,
+     336.87
+    ],
+    "block_315x1863_130": [
+     119.7,
+     353.97
+    ],
+    "block_414x2520_454": [
+     157.32,
+     478.8
+    ],
+    "block_737x810_273": [
+     280.06,
+     153.9
+    ],
+    "block_779x1035_113": [
+     296.02,
+     196.65
+    ],
+    "block_546x675_94": [
+     207.48,
+     128.25
+    ],
+    "block_315x558_44": [
+     119.7,
+     106.02
+    ],
+    "block_222x1926_135": [
+     84.36,
+     365.94
+    ],
+    "block_222x1926_134": [
+     84.36,
+     365.94
+    ],
+    "block_222x2349_162": [
+     84.36,
+     446.31
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_23x9_0": [
+     8.74,
+     1.71
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 1931639,
+    "PINS": 6501,
+    "SPECIALNETS": 2
+   },
+   "rows": 3163,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 7203,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 3164,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 5696,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 7203,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 21610,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 5696,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 18989,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 21610,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 21610,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 18989,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 28485,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 21610,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 31848,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 28485,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 28485,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 31848,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 31848,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 28485,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 1865884,
+    "FIXED": 65755
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    12102240,
+    10824300
+   ],
+   "die_um": [
+    6051.12,
+    5412.15
+   ],
+   "distinct_cell_types": 295,
+   "block_macro_instances": 4910,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 1791,
+    "set_input_transition": 1791,
+    "set_output_delay": 4710,
+    "set_load": 4710
+   },
+   "clocks": [
+    {
+     "period": 5500.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 298,
+   "late_cells": 298,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1024x1296_101",
+    "block_1100x1125_93",
+    "block_126x2196_148",
+    "block_126x2196_149",
+    "block_126x981_68",
+    "block_1338x1773_192",
+    "block_1338x2115_224",
+    "block_1338x2160_145",
+    "block_1338x2799_288",
+    "block_1338x4491_807",
+    "block_1338x6147_608",
+    "block_1338x6831_672",
+    "block_159x2349_160",
+    "block_1829x2160_148",
+    "block_1829x2502_263",
+    "block_1829x2628_275",
+    "block_197x171_32",
+    "block_197x171_33",
+    "block_222x1926_134",
+    "block_222x1926_135",
+    "block_222x2349_162",
+    "block_252x2349_162",
+    "block_315x1863_130",
+    "block_315x2349_162",
+    "block_315x558_44",
+    "block_321x315_66",
+    "block_321x324_66",
+    "block_341x369_72",
+    "block_341x369_74",
+    "block_341x369_75",
+    "block_341x369_76",
+    "block_341x369_78",
+    "block_341x369_80",
+    "block_341x369_82",
+    "block_341x369_84",
+    "block_348x2349_165",
+    "block_414x1071_178",
+    "block_414x1746_310",
+    "block_414x1917_342",
+    "block_414x2007_358",
+    "block_414x2007_358f",
+    "block_414x2520_454",
+    "block_416x441_106",
+    "block_416x441_108",
+    "block_416x441_110",
+    "block_416x441_117",
+    "block_416x441_118",
+    "block_4656x6120_609",
+    "block_533x1125_122",
+    "block_533x1125_87",
+    "block_533x1791_321",
+    "block_533x4743_849",
+    "block_535x747_102",
+    "block_535x747_102f",
+    "block_535x801_109",
+    "block_535x945_130",
+    "block_546x675_102",
+    "block_546x675_103",
+    "block_546x675_107",
+    "block_546x675_77",
+    "block_546x675_83",
+    "block_546x675_88",
+    "block_546x675_94",
+    "block_546x675_97",
+    "block_567x774_60",
+    "block_567x774_62",
+    "block_575x315_26",
+    "block_575x315_27",
+    "block_575x558_34",
+    "block_575x801_42",
+    "block_575x801_43",
+    "block_644x666_102",
+    "block_644x675_89",
+    "block_646x2655_74",
+    "block_671x747_104",
+    "block_737x1152_453",
+    "block_737x1845_682",
+    "block_737x810_273",
+    "block_737x900_321",
+    "block_73x72_14",
+    "block_73x72_15",
+    "block_779x1035_113",
+    "block_779x1125_90",
+    "block_779x1467_106",
+    "block_779x2529_460",
+    "block_779x3546_628"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue10",
+  "archive_manifest": [
+   "superblue10.v",
+   "superblue10.sdc",
+   "superblue10.lef",
+   "superblue10.def",
+   "superblue10_Early.lib",
+   "superblue10_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue10.def": 147275217,
+   "superblue10.iccad2015": 105,
+   "superblue10.lef": 1216485,
+   "superblue10.sdc": 1449234,
+   "superblue10.v": 197759671,
+   "superblue10_Early.lib": 3917388,
+   "superblue10_Late.lib": 3945792
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 237,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 25
+   },
+   "block_macros": {
+    "block_4449x4239_2703": [
+     1690.62,
+     805.41
+    ],
+    "block_423x405_126": [
+     160.74,
+     76.95
+    ],
+    "block_644x666_97": [
+     244.72,
+     126.54
+    ],
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_1100x1746_319": [
+     418.0,
+     331.74
+    ],
+    "block_546x675_72": [
+     207.48,
+     128.25
+    ],
+    "block_341x369_81": [
+     129.58,
+     70.11
+    ],
+    "block_341x369_82": [
+     129.58,
+     70.11
+    ],
+    "block_1100x1746_319f": [
+     418.0,
+     331.74
+    ],
+    "block_546x675_77": [
+     207.48,
+     128.25
+    ],
+    "block_546x675_73": [
+     207.48,
+     128.25
+    ],
+    "block_2953x4239_2403": [
+     1122.14,
+     805.41
+    ],
+    "block_336x333_86": [
+     127.68,
+     63.27
+    ],
+    "block_533x1080_118": [
+     202.54,
+     205.2
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_546x675_108": [
+     207.48,
+     128.25
+    ],
+    "block_644x666_98": [
+     244.72,
+     126.54
+    ],
+    "block_533x1080_118f": [
+     202.54,
+     205.2
+    ],
+    "block_341x369_73": [
+     129.58,
+     70.11
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_23x9_0": [
+     8.74,
+     1.71
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_7x9_0": [
+     2.66,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 1876103,
+    "PINS": 12257,
+    "SPECIALNETS": 2
+   },
+   "rows": 3437,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 9848,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 3438,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 6190,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 9848,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 29544,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 6190,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 20633,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 29544,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 29544,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 20633,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 30951,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 29544,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 43540,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 30951,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 30951,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 43540,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 43540,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 30951,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 1786523,
+    "FIXED": 89580
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    16545200,
+    11761380
+   ],
+   "die_um": [
+    8272.6,
+    5880.69
+   ],
+   "distinct_cell_types": 229,
+   "block_macro_instances": 1696,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 9531,
+    "set_input_transition": 9531,
+    "set_output_delay": 2726,
+    "set_load": 2726
+   },
+   "clocks": [
+    {
+     "period": 10000.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 232,
+   "late_cells": 232,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1100x1746_319",
+    "block_1100x1746_319f",
+    "block_2953x4239_2403",
+    "block_336x333_86",
+    "block_341x369_73",
+    "block_341x369_74",
+    "block_341x369_81",
+    "block_341x369_82",
+    "block_423x405_126",
+    "block_4449x4239_2703",
+    "block_533x1080_118",
+    "block_533x1080_118f",
+    "block_546x675_108",
+    "block_546x675_72",
+    "block_546x675_73",
+    "block_546x675_77",
+    "block_644x666_97",
+    "block_644x666_98",
+    "block_73x72_14",
+    "block_73x72_15"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue16",
+  "archive_manifest": [
+   "superblue16.v",
+   "superblue16.sdc",
+   "superblue16.lef",
+   "superblue16.def",
+   "superblue16_Early.lib",
+   "superblue16_Late.lib"
+  ],
+  "file_bytes": {
+   "superblue16.def": 83476597,
+   "superblue16.iccad2015": 105,
+   "superblue16.lef": 2230015,
+   "superblue16.sdc": 488149,
+   "superblue16.v": 103322349,
+   "superblue16_Early.lib": 3977964,
+   "superblue16_Late.lib": 4006367
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal5",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    },
+    {
+     "name": "metal6",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 238,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 26
+   },
+   "block_macros": {
+    "block_2305x900_671": [
+     875.9,
+     171.0
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_336x333_86": [
+     127.68,
+     63.27
+    ],
+    "block_644x666_104": [
+     244.72,
+     126.54
+    ],
+    "block_336x324_86": [
+     127.68,
+     61.56
+    ],
+    "block_644x666_105": [
+     244.72,
+     126.54
+    ],
+    "block_2305x891_671": [
+     875.9,
+     169.29
+    ],
+    "block_644x675_104": [
+     244.72,
+     128.25
+    ],
+    "block_644x675_105": [
+     244.72,
+     128.25
+    ],
+    "block_441x927_71": [
+     167.58,
+     176.13
+    ],
+    "block_452x7749_1016": [
+     171.76,
+     1472.31
+    ],
+    "block_452x7749_1016f": [
+     171.76,
+     1472.31
+    ],
+    "block_716x810_103": [
+     272.08,
+     153.9
+    ],
+    "block_292x342_82": [
+     110.96,
+     64.98
+    ],
+    "block_292x360_82": [
+     110.96,
+     68.4
+    ],
+    "block_420x7605_987": [
+     159.6,
+     1444.95
+    ],
+    "block_420x7605_987f": [
+     159.6,
+     1444.95
+    ],
+    "block_292x351_73": [
+     110.96,
+     66.69
+    ],
+    "block_292x360_74": [
+     110.96,
+     68.4
+    ],
+    "block_716x810_113": [
+     272.08,
+     153.9
+    ],
+    "block_292x351_74": [
+     110.96,
+     66.69
+    ],
+    "block_420x7605_985": [
+     159.6,
+     1444.95
+    ],
+    "block_441x2133_150": [
+     167.58,
+     405.27
+    ],
+    "block_315x927_69": [
+     119.7,
+     176.13
+    ],
+    "block_441x1044_78": [
+     167.58,
+     198.36
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 981559,
+    "PINS": 4449,
+    "SPECIALNETS": 2
+   },
+   "rows": 1788,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 6716,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 1789,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3221,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 6716,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20149,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3221,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10739,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20149,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20149,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10739,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 20149,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29694,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29694,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 29694,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 981140,
+    "FIXED": 419
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    11283720,
+    6121800
+   ],
+   "die_um": [
+    5641.86,
+    3060.9
+   ],
+   "distinct_cell_types": 229,
+   "block_macro_instances": 101,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 2210,
+    "set_input_transition": 2210,
+    "set_output_delay": 2239,
+    "set_load": 2239
+   },
+   "clocks": [
+    {
+     "period": 5500.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 238,
+   "late_cells": 238,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_2305x891_671",
+    "block_2305x900_671",
+    "block_292x342_82",
+    "block_292x351_73",
+    "block_292x351_74",
+    "block_292x360_74",
+    "block_292x360_82",
+    "block_315x927_69",
+    "block_336x324_86",
+    "block_336x333_86",
+    "block_420x7605_985",
+    "block_420x7605_987",
+    "block_420x7605_987f",
+    "block_441x1044_78",
+    "block_441x2133_150",
+    "block_441x927_71",
+    "block_452x7749_1016",
+    "block_452x7749_1016f",
+    "block_644x666_104",
+    "block_644x666_105",
+    "block_644x675_104",
+    "block_644x675_105",
+    "block_716x810_103",
+    "block_716x810_113",
+    "block_73x72_14",
+    "block_73x72_15"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "no SPEF: timing must use estimated (placement/global-route) parasitics",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ },
+ {
+  "design": "superblue18",
+  "archive_manifest": [
+   "superblue18.v",
+   "superblue18.sdc",
+   "superblue18.lef",
+   "superblue18.def",
+   "superblue18_Early.lib",
+   "superblue18_Late.lib"
+  ],
+  "file_bytes": {
+   "rc.spef": 354136188,
+   "superblue18.def": 63477105,
+   "superblue18.iccad2015": 105,
+   "superblue18.lef": 3148111,
+   "superblue18.sdc": 435349,
+   "superblue18.v": 85867040,
+   "superblue18_Early.lib": 4525819,
+   "superblue18_Late.lib": 4554222
+  },
+  "lef": {
+   "database_units_per_micron": 2000.0,
+   "routing_layers": [
+    {
+     "name": "metal1",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.065"
+    },
+    {
+     "name": "metal2",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal3",
+     "type": "ROUTING",
+     "direction": "HORIZONTAL",
+     "pitch": "0.19",
+     "width": "0.07"
+    },
+    {
+     "name": "metal4",
+     "type": "ROUTING",
+     "direction": "VERTICAL",
+     "pitch": "0.285",
+     "width": "0.14"
+    }
+   ],
+   "cut_layer_count": 0,
+   "via_definitions": 0,
+   "layers_with_resistance": 0,
+   "layers_with_capacitance": 0,
+   "sites": [
+    {
+     "name": "core",
+     "size": "0.19 BY 1.71",
+     "class": "CORE"
+    }
+   ],
+   "macro_count": 278,
+   "macro_classes": {
+    "CORE": 212,
+    "BLOCK": 66
+   },
+   "block_macros": {
+    "block_9x9_0": [
+     3.42,
+     1.71
+    ],
+    "block_414x2007_358": [
+     157.32,
+     381.33
+    ],
+    "block_341x369_76": [
+     129.58,
+     70.11
+    ],
+    "block_737x1845_682": [
+     280.06,
+     350.55
+    ],
+    "block_644x666_92": [
+     244.72,
+     126.54
+    ],
+    "block_321x315_66": [
+     121.98,
+     59.85
+    ],
+    "block_779x1431_153": [
+     296.02,
+     271.89
+    ],
+    "block_546x675_104": [
+     207.48,
+     128.25
+    ],
+    "block_533x1044_173": [
+     202.54,
+     198.36
+    ],
+    "block_341x369_70": [
+     129.58,
+     70.11
+    ],
+    "block_779x2502_158": [
+     296.02,
+     475.38
+    ],
+    "block_341x369_80": [
+     129.58,
+     70.11
+    ],
+    "block_1024x2502_161": [
+     389.12,
+     475.38
+    ],
+    "block_341x369_82": [
+     129.58,
+     70.11
+    ],
+    "block_414x1746_310": [
+     157.32,
+     331.74
+    ],
+    "block_341x369_75": [
+     129.58,
+     70.11
+    ],
+    "block_533x1125_87": [
+     202.54,
+     213.75
+    ],
+    "block_341x369_74": [
+     129.58,
+     70.11
+    ],
+    "block_126x648_46": [
+     47.88,
+     123.12
+    ],
+    "block_535x945_130": [
+     203.3,
+     179.55
+    ],
+    "block_546x675_105": [
+     207.48,
+     128.25
+    ],
+    "block_197x171_33": [
+     74.86,
+     32.49
+    ],
+    "block_2456x4626_834": [
+     933.28,
+     878.94
+    ],
+    "block_416x441_112": [
+     158.08,
+     83.79
+    ],
+    "block_126x351_27": [
+     47.88,
+     66.69
+    ],
+    "block_533x1539_269": [
+     202.54,
+     292.41
+    ],
+    "block_671x801_111": [
+     254.98,
+     152.19
+    ],
+    "block_197x180_33": [
+     74.86,
+     34.2
+    ],
+    "block_1338x2160_145": [
+     508.44,
+     410.4
+    ],
+    "block_533x1125_122": [
+     202.54,
+     213.75
+    ],
+    "block_1829x2160_148": [
+     695.02,
+     410.4
+    ],
+    "block_341x369_84": [
+     129.58,
+     70.11
+    ],
+    "block_779x1467_106": [
+     296.02,
+     278.73
+    ],
+    "block_1829x2502_263": [
+     695.02,
+     475.38
+    ],
+    "block_1338x1773_192": [
+     508.44,
+     336.87
+    ],
+    "block_546x684_100": [
+     207.48,
+     129.96
+    ],
+    "block_737x1152_453": [
+     280.06,
+     218.88
+    ],
+    "block_644x666_91": [
+     244.72,
+     126.54
+    ],
+    "block_321x324_66": [
+     121.98,
+     61.56
+    ],
+    "block_315x1863_130": [
+     119.7,
+     353.97
+    ],
+    "block_96x2070_138": [
+     36.48,
+     393.3
+    ],
+    "block_737x3078_1192": [
+     280.06,
+     584.82
+    ],
+    "block_644x675_93": [
+     244.72,
+     128.25
+    ],
+    "block_321x324_65": [
+     121.98,
+     61.56
+    ],
+    "block_779x1557_110": [
+     296.02,
+     295.83
+    ],
+    "block_315x558_44": [
+     119.7,
+     106.02
+    ],
+    "block_414x3978_702": [
+     157.32,
+     755.82
+    ],
+    "block_416x441_104": [
+     158.08,
+     83.79
+    ],
+    "block_414x3969_702": [
+     157.32,
+     754.11
+    ],
+    "block_737x819_279": [
+     280.06,
+     155.61
+    ],
+    "block_1100x1557_168": [
+     418.0,
+     295.83
+    ],
+    "block_341x369_78": [
+     129.58,
+     70.11
+    ],
+    "block_315x981_72": [
+     119.7,
+     186.39
+    ],
+    "block_535x756_102": [
+     203.3,
+     143.64
+    ],
+    "block_197x180_32": [
+     74.86,
+     34.2
+    ],
+    "block_533x4428_789": [
+     202.54,
+     841.32
+    ],
+    "block_533x4428_789f": [
+     202.54,
+     841.32
+    ],
+    "block_416x450_106": [
+     158.08,
+     85.5
+    ],
+    "block_416x441_106": [
+     158.08,
+     83.79
+    ],
+    "block_315x2106_146": [
+     119.7,
+     400.14
+    ],
+    "block_73x72_14": [
+     27.74,
+     13.68
+    ],
+    "block_73x72_15": [
+     27.74,
+     13.68
+    ],
+    "block_7x9_0": [
+     2.66,
+     1.71
+    ],
+    "block_100x144_0": [
+     38.0,
+     27.36
+    ],
+    "block_26x9_0": [
+     9.88,
+     1.71
+    ],
+    "block_43x63_0": [
+     16.34,
+     11.97
+    ]
+   }
+  },
+  "def": {
+   "sections": {
+    "COMPONENTS": 768068,
+    "PINS": 3978,
+    "SPECIALNETS": 2
+   },
+   "rows": 1788,
+   "tracks": [
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 5497,
+     "step": 1680,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 3610,
+     "count": 1789,
+     "step": 3420,
+     "layer": "metal9"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3221,
+     "step": 1900,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 1870,
+     "count": 5497,
+     "step": 1680,
+     "layer": "metal8"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 16493,
+     "step": 560,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 2090,
+     "count": 3221,
+     "step": 1900,
+     "layer": "metal7"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10739,
+     "step": 570,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 16493,
+     "step": 560,
+     "layer": "metal6"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 16493,
+     "step": 560,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 760,
+     "count": 10739,
+     "step": 570,
+     "layer": "metal5"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 750,
+     "count": 16493,
+     "step": 560,
+     "layer": "metal4"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 24306,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal3"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 24306,
+     "step": 380,
+     "layer": "metal2"
+    },
+    {
+     "axis": "X",
+     "start": 190,
+     "count": 24306,
+     "step": 380,
+     "layer": "metal1"
+    },
+    {
+     "axis": "Y",
+     "start": 190,
+     "count": 16110,
+     "step": 380,
+     "layer": "metal1"
+    }
+   ],
+   "gcellgrid_lines": 6,
+   "component_status": {
+    "PLACED": 744947,
+    "FIXED": 23121
+   },
+   "units_per_micron": 2000.0,
+   "diearea_dbu": [
+    0,
+    0,
+    9236280,
+    6121800
+   ],
+   "die_um": [
+    4618.14,
+    3060.9
+   ],
+   "distinct_cell_types": 260,
+   "block_macro_instances": 653,
+   "track_layers": [
+    "metal1",
+    "metal2",
+    "metal3",
+    "metal4",
+    "metal5",
+    "metal6",
+    "metal7",
+    "metal8",
+    "metal9"
+   ]
+  },
+  "sdc": {
+   "commands": {
+    "create_clock": 1,
+    "set_input_delay": 1952,
+    "set_input_transition": 1952,
+    "set_output_delay": 2026,
+    "set_load": 2026
+   },
+   "clocks": [
+    {
+     "period": 7000.0,
+     "port": "iccad_clk"
+    }
+   ]
+  },
+  "liberty": {
+   "early_cells": 273,
+   "late_cells": 273,
+   "units": {
+    "time_unit": "\"1ps\"",
+    "voltage_unit": "\"1V\"",
+    "current_unit": "\"1mA\"",
+    "capacitive_load_unit": "(1,ff)",
+    "pulling_resistance_unit": "\"1kohm\""
+   },
+   "wire_load_models": 0,
+   "operating_conditions": [
+    "typical_1.00"
+   ],
+   "block_macros_with_timing": [
+    "block_1024x2502_161",
+    "block_1100x1557_168",
+    "block_126x351_27",
+    "block_126x648_46",
+    "block_1338x1773_192",
+    "block_1338x2160_145",
+    "block_1829x2160_148",
+    "block_1829x2502_263",
+    "block_197x171_33",
+    "block_197x180_32",
+    "block_197x180_33",
+    "block_2456x4626_834",
+    "block_315x1863_130",
+    "block_315x2106_146",
+    "block_315x558_44",
+    "block_315x981_72",
+    "block_321x315_66",
+    "block_321x324_65",
+    "block_321x324_66",
+    "block_341x369_70",
+    "block_341x369_74",
+    "block_341x369_75",
+    "block_341x369_76",
+    "block_341x369_78",
+    "block_341x369_80",
+    "block_341x369_82",
+    "block_341x369_84",
+    "block_414x1746_310",
+    "block_414x2007_358",
+    "block_414x3969_702",
+    "block_414x3978_702",
+    "block_416x441_104",
+    "block_416x441_106",
+    "block_416x441_112",
+    "block_416x450_106",
+    "block_533x1044_173",
+    "block_533x1125_122",
+    "block_533x1125_87",
+    "block_533x1539_269",
+    "block_533x4428_789",
+    "block_533x4428_789f",
+    "block_535x756_102",
+    "block_535x945_130",
+    "block_546x675_104",
+    "block_546x675_105",
+    "block_546x684_100",
+    "block_644x666_91",
+    "block_644x666_92",
+    "block_644x675_93",
+    "block_671x801_111",
+    "block_737x1152_453",
+    "block_737x1845_682",
+    "block_737x3078_1192",
+    "block_737x819_279",
+    "block_73x72_14",
+    "block_73x72_15",
+    "block_779x1431_153",
+    "block_779x1467_106",
+    "block_779x1557_110",
+    "block_779x2502_158",
+    "block_96x2070_138"
+   ]
+  },
+  "issues": [
+   "DEF TRACKS reference layers absent from LEF: ['metal5', 'metal6', 'metal7', 'metal8', 'metal9']",
+   "LEF has no cut layers/vias: detailed routing and via-aware layer assignment are impossible; only global-route metrics are attainable",
+   "LEF has no per-layer RC: STA parasitics need explicit set_wire_rc",
+   "DEF has no NETS section: connectivity must come from the Verilog netlist"
+  ]
+ }
+]

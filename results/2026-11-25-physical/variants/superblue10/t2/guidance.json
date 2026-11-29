@@ -1,0 +1,12 @@
+{
+ "guidance_dir": "/home/aditya_birari121_gmail_com/work/guidance/superblue10",
+ "timing_coeff": 2,
+ "congestion_coeff": 0,
+ "timing_mode": "sta",
+ "layer_adjustment": 0.5,
+ "max_net_pins": 64,
+ "reference_wns_ps": -294222.1328794403,
+ "timing_terms": 20480,
+ "timing_terms_negative_slack": 20480,
+ "macros_with_timing_terms": 82
+}

@@ -1,0 +1,50 @@
+Signal 6 received
+Stack trace:
+ 0# 0x0000000000B95FBB in openroad
+ 1# 0x00007EAC18845330 in /lib/x86_64-linux-gnu/libc.so.6
+ 2# pthread_kill in /lib/x86_64-linux-gnu/libc.so.6
+ 3# gsignal in /lib/x86_64-linux-gnu/libc.so.6
+ 4# abort in /lib/x86_64-linux-gnu/libc.so.6
+ 5# 0x0000000000B80454 in openroad
+ 6# grt::FastRouteCore::copyGrids(grt::TreeNode const*, int, int, grt::TreeEdge const*, int, std::vector<int, std::allocator<int> >&, std::vector<int, std::allocator<int> >&) in openroad
+ 7# grt::FastRouteCore::updateRouteType1(int, grt::TreeNode const*, int, int, int, int, int, grt::TreeEdge*, int, int) in openroad
+ 8# grt::FastRouteCore::mazeRouteMSMD(int, int, float, int, int, bool, int, float, int, int, int, float&) in openroad
+ 9# grt::FastRouteCore::run() in openroad
+10# grt::GlobalRouter::findRouting(std::vector<grt::Net*, std::allocator<grt::Net*> >&, int, int) in openroad
+11# grt::GlobalRouter::globalRoute(bool, bool, bool) in openroad
+12# 0x0000000001191714 in openroad
+13# TclNRRunCallbacks in /home/aditya_birari121_gmail_com/mamba/envs/or23/bin/../lib/libtcl8.6.so
+14# 0x00007EAC1A663A42 in /home/aditya_birari121_gmail_com/mamba/envs/or23/bin/../lib/libtcl8.6.so
+15# Tcl_EvalEx in /home/aditya_birari121_gmail_com/mamba/envs/or23/bin/../lib/libtcl8.6.so
+16# Tcl_Eval in /home/aditya_birari121_gmail_com/mamba/envs/or23/bin/../lib/libtcl8.6.so
+17# sta::sourceTclFile(char const*, bool, bool, Tcl_Interp*) in openroad
+18# ord::tclAppInit(Tcl_Interp*) in openroad
+19# Tcl_MainEx in /home/aditya_birari121_gmail_com/mamba/envs/or23/bin/../lib/libtcl8.6.so
+20# main in openroad
+21# 0x00007EAC1882A1CA in /lib/x86_64-linux-gnu/libc.so.6
+22# __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+23# 0x0000000000B80042 in openroad
+Command exited with non-zero status 134
+	Command being timed: "/home/aditya_birari121_gmail_com/.local/bin/micromamba run -n or23 openroad -exit -no_init /home/aditya_birari121_gmail_com/work/scripts/physical_v2/flow_superblue.tcl"
+	User time (seconds): 79048.54
+	System time (seconds): 6.78
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 21:57:46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5343128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1434510
+	Voluntary context switches: 72
+	Involuntary context switches: 126252
+	Swaps: 0
+	File system inputs: 792
+	File system outputs: 328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 134
